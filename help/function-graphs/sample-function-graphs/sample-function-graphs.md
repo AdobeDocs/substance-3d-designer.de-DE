@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/function-graphs/sample-function-graphs.html"
+helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/function-graphs/sample-function-graphs.html"
 breadcrumb-title: ""
 description: Entdecken Sie Beispiel-Grafen für Funktionen in Substance 3D Designer , um erweiterte Techniken und Best Practices zu erlernen.
 helpx_creative_field: ""
@@ -20,7 +20,7 @@ ht-degree: 10%
 
 ## Überblick
 
-Auf dieser Seite werden die [Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html)-Beispieldateien aufgelistet, die heruntergeladen werden können. Diese Projekte enthalten Grafen mit Anmerkungen, die grundlegende Tools und Konzepte von [Funktions-Grafen](../../function-graphs/function-graphs.md) darstellen.
+Auf dieser Seite werden die [Substance 3D Designer](https://www.adobe.com/de/products/substance3d-designer.html)-Beispieldateien aufgelistet, die heruntergeladen werden können. Diese Projekte enthalten Grafen mit Anmerkungen, die grundlegende Tools und Konzepte von [Funktions-Grafen](../../function-graphs/function-graphs.md) darstellen.
 
 <table>
 {{sample-functions-in-sbs-Grafen}}

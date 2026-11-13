@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/output-size.html"
+helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/output-size.html"
 breadcrumb-title: ""
 description: Konfigurieren Sie die Einstellungen der Ausgabegröße für Substance-Compositing-Grafen, um die Auflösung und Qualität der Textur zu steuern.
 helpx_creative_field: ""
@@ -100,7 +100,7 @@ Zeigen Sie die Eigenschaften eines Knotens oder Grafen an, indem Sie auf dieses 
 
 ## Beispielprobleme
 
-Wenn Sie ein neuer [Adobe Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html)-Benutzer sind, treten möglicherweise einige häufige Probleme auf. Im Folgenden finden Sie einige Beispiele sowie Lösungen.
+Wenn Sie ein neuer [Adobe Substance 3D Designer](https://www.adobe.com/de/products/substance3d-designer.html)-Benutzer sind, treten möglicherweise einige häufige Probleme auf. Im Folgenden finden Sie einige Beispiele sowie Lösungen.
 
 +++Problem 1
 **![(Fehler)](output-size.resources/error.svg) Problem**
