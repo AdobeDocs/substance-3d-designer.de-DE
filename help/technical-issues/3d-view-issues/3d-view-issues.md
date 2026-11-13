@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/technical-issues/3d-view-issues.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/technical-issues/3d-view-issues.html"
 breadcrumb-title: ""
 description: Beheben Sie Probleme mit der 3D-Ansicht in Substance 3D Designer, einschließlich Rendering-, Anzeige- und Leistungsproblemen.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Probleme mit 3D-Ansichten
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1723'
 ht-degree: 0%
@@ -52,7 +52,7 @@ Wenn Sie die neuen 3D-Renderer (Rasterprogramm und GPU-Pathtracer) verwenden, is
 ![(tick)](3d-view-issues.resources/check.svg) **Empfohlene Schritte**
 
 Die in der 3D-Ansicht verfügbare Tessellation-Technik, die Mesh unterteilt, um bei der Verwendung von Versatz mehr Details anzubieten, umfasst einen Vorbereitungsschritt, der unabhängig von der tatsächlich angewendeten Tessellation ausgeführt wird.
-Der [Tipp in diesem Abschnitt &#x200B;](../../interface/3d-view/displacement/displacement.md#per-mesh) behebt das Leistungsproblem, indem der Tessellation-Prozess für `Mesh` Objekte in der Szene deaktiviert wird.
+Der [Tipp in diesem Abschnitt ](../../interface/3d-view/displacement/displacement.md#per-mesh) behebt das Leistungsproblem, indem der Tessellation-Prozess für `Mesh` Objekte in der Szene deaktiviert wird.
 
 ## 3D-Objekt ist flach
 
@@ -104,7 +104,7 @@ Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) hat unsere n
 
 Zu den unterstützten GPUs gehören die NVIDIA RTX 20-Serie (Turing) oder höher gemäß den [Systemanforderungen von Designer](../../getting-started/system-requirements/system-requirements.md).
 
-Sie können den OpenGL-Renderer standardmäßig weiterhin verwenden, indem Sie die Option [neu in den Projekteinstellungen &#x200B;](../../interface/preferences-window/project-settings/project-settings.md) verwenden:
+Sie können den OpenGL-Renderer standardmäßig weiterhin verwenden, indem Sie die Option [neu in den Projekteinstellungen ](../../interface/preferences-window/project-settings/project-settings.md) verwenden:
 
 1. Gehen Sie zu Bearbeiten > Voreinstellungen > Projekte .
 2. Die letzte Projektdatei in der Liste auswählen
@@ -231,7 +231,7 @@ Die Schattierung von Objekten beruht auf ihren Normal-, Tangente- und binormal-V
 
 Beispiel: Eine Skala von 2 und ein Bias von -1 passen den x-Wert von `[0, 1]` an `[-1, 1]` an: `x * 2 - 1`
 
-Designer wendet keine Standardskala und -abweichung an, es sei denn, sie werden von einem 3D-Mesh angegeben. Wenn diese Informationen fehlen, wird in der Konsole eine Warnung ausgelöst, wenn [eines der Material überschrieben wird](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md):
+Designer wendet keine Standardskala und -abweichung an, es sei denn, sie werden von einem 3D-Mesh angegeben. Wenn diese Informationen fehlen, wird in der Konsole eine Warnung ausgelöst, wenn [eines der Material überschrieben wird](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md):
 
 ```
 [SceneGraph]No 'scale' or 'bias' defined on the UsdUVTexture shader '/root/material/<materialName>' (the rendering may be incorrect)
@@ -242,7 +242,7 @@ Designer wendet keine Standardskala und -abweichung an, es sei denn, sie werden 
 
 Für Szenen, die vor einiger Zeit in USD exportiert wurden: Exportieren Sie die Szene erneut mit einer aktuellen Version von USD, die die erforderlichen Daten enthält. Achten Sie auf Eigenschaften im Zusammenhang mit der normalen Skalierung und der Voreinstellung, sofern vorhanden, die von der Software abhängen, die zum Exportieren der Szene verwendet wird.
 
-Wenn [&#x200B; ein Material &#x200B;](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) überschreibt, verarbeitet Designer den Mesh und berechnet alle fehlenden Daten, die sich auf seine Normalen, Tangenten und Binormalitäten beziehen. Wenn Designers Standardskalierung und -abweichung zufällig mit den für den Mesh erforderlichen übereinstimmen, sieht der Mesh richtig aus, wenn er überschrieben wird.
+Wenn [ ein Material ](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) überschreibt, verarbeitet Designer den Mesh und berechnet alle fehlenden Daten, die sich auf seine Normalen, Tangenten und Binormalitäten beziehen. Wenn Designers Standardskalierung und -abweichung zufällig mit den für den Mesh erforderlichen übereinstimmen, sieht der Mesh richtig aus, wenn er überschrieben wird.
 
 ## Absturz beim Starten der 3D-Ansicht
 

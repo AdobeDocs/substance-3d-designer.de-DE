@@ -3,36 +3,16 @@ user-guide-title: Substance 3D Designer
 breadcrumb-title: Substance 3D Designer
 user-guide-description: Substance 3D Designer
 nudge: true
-source-git-commit: 44076f66b3e266dc57516b743f7cfe35c2ff82d1
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
-source-wordcount: '1915'
+source-wordcount: '1905'
 ht-degree: 22%
 ---
 
 # Substance 3D Designer {#using}
 
 + [Benutzerhandbuch](/help/home/home.md)
-+ Lernprogramme und Tutorials{#learning-tutorials}
-  + Essentials{#essentials}
-    + Best Practices{#best-practices}
-      + [Best Practices](/help/learning-tutorials/essentials/best-practices/best-practices.md)
-      + [Richtlinien zur Dateigrößenreduzierung](/help/learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)
-      + [Etikette zur Erstellung von Grafen](/help/learning-tutorials/essentials/best-practices/graph-creation-etiquette/graph-creation-etiquette.md)
-      + [Richtlinien zur Leistungsoptimierung](/help/learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)
-    + Wichtige Konzepte{#key-concepts}
-      + [Grundlagen zu Substance-Graphen](/help/learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
-    + [Glossar](/help/learning-tutorials/essentials/glossary/glossary.md)
-  + [Erste Schritte](../learning-tutorials/getting-started/getting-started.md)
-  + Knoten{#nodes}
-    + [Arbeiten mit Splines](/help/learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md)
-    + [Arbeiten mit SDF-Funktionen](/help/learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
-  + 3D-Ansicht{#3d-view}
-    + Arbeiten mit 3D-Szenen{#working-with-3d-scenes}
-      + [Arbeiten mit 3D-Szenen](/help/learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md)
-      + [Überschreiben von Szene-Materialien](/help/learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)
-      + [Extrahieren der Werte und Texturen von Materialien](/help/learning-tutorials/3d-view/working-with-3d-scenes/extracting-materials/extracting-materials.md)
-      + [Exportieren von Szenen](/help/learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
-  + [Alle Beispiele](../learning-tutorials/all-samples/all-samples.md)
++ [Glossar](/help/glossary/glossary.md)
 + Erste Schritte{#getting-started}
   + [Erste Schritte](/help/getting-started/getting-started.md)
   + [Aktivierung und Lizenzen](/help/getting-started/activation-and-licenses/activation-and-licenses.md)
@@ -100,6 +80,7 @@ ht-degree: 22%
   + [Warnungen von Abhängigkeiten](/help/resources/warnings-from-dep/warnings-from-dependencies.md)
 + Substance-Graphen{#substance-graphs}
   + [Substance-Graphen](/help/compositing-graphs/substance-compositing-graphs.md)
+  + [Grundlagen zu Substance-Graphen](/help/compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md)
   + Erstellen von Substance-Graphen{#creating-a-substance-graph}
     + [Erstellen von Substance-Graphen](/help/compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
     + [Material-Samples](/help/compositing-graphs/creating-compositing-gra/material-samples/material-samples.md)
@@ -560,6 +541,7 @@ ht-degree: 22%
           + [Triplanar](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/utilities-mesh-based-gen/tri-planar/tri-planar.md)
       + Spline-Pfad-Werkzeuge{#spline-path-tools}
         + [Spline-Pfad-Werkzeuge](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-paths-tools.md)
+        + [Arbeiten mit Pfad-Spline-Werkzeugen](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)
         + [Spline-Pfade](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md)
         + Pfadwerkzeuge{#path-tools}
           + [Pfadwerkzeuge](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-tools.md)
@@ -664,6 +646,7 @@ ht-degree: 22%
     + Funktionsknoten Library{#function-node-library}
       + [Funktionsknoten Library](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-node-library.md)
       + SDF-Funktionen{#sdf-functions}
+        + [Arbeiten mit SDF-Funktionen](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md)
         + Volumengrundkörper{#sdf-functions-primitives}
           + [Kegelkegel](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capped-cone/3d-sdf-capped-cone.md)
           + [Kegelstumpf (2 Punkte)](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capped-cone-2-points/3d-sdf-capped-cone-2-points.md)
@@ -719,9 +702,19 @@ ht-degree: 22%
       + Zufallswert{#random}
         + [Zufallswert](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/function-nodes-random.md)
         + [Hash-Funktionen](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
++ Arbeiten mit 3D-Szenen{#working-with-3d-scenes}
+  + [Arbeiten mit 3D-Szenen](/help/working-with-3d-scenes/working-with-3d-scenes.md)
+  + [Überschreiben von Szene-Materialien](/help/working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)
+  + [Extrahieren der Werte und Texturen von Materialien](/help/working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md)
+  + [Exportieren von Szenen](/help/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
 + Baker{#bakers}
   + [Baker](/help/bakers/bakers.md)
   + [Ältere Benutzeroberfläche für Baker](/help/bakers/bakers-legacy-interface/bakers-legacy-interface.md)
++ Best Practices{#best-practices}
+  + [Best Practices](/help/best-practices/best-practices.md)
+  + [Richtlinien zur Dateigrößenreduzierung](/help/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)
+  + [Etikette zur Erstellung von Grafen](/help/best-practices/graph-creation-etiquette/graph-creation-etiquette.md)
+  + [Richtlinien zur Leistungsoptimierung](/help/best-practices/performance-optimization/performance-optimization-guidelines.md)
 + Pipeline- und Projektkonfiguration{#pipeline-and-project-configuration}
   + [Pipeline- und Projektkonfiguration](/help/pipeline-and-project-con/pipeline-and-project-configuration.md)
   + [Projektkonfigurationsdateien (SBSPRJ)](/help/pipeline-and-project-con/project-configuration-fil/project-configuration-files-sbsprj.md)

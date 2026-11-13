@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/svg.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/svg.html"
 breadcrumb-title: ""
 description: Verwenden Sie den SVG -Knoten, um SVG-Vektorgrafiken als Texturen zum Erstellen skalierbarer Grafikelemente zu importieren und zu rendern.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -57,12 +57,12 @@ Sie können den Knoten entweder von Grund auf neu erstellen oder indem Sie eine 
 > Dieser Knoten ist von einer externen Ressource abhängig. Daher müssen bei der Arbeit mit diesen Knoten einige Punkte beachtet werden:
 > 
 > * SVG-Knoten können entweder Farbe oder Graustufen zurückgeben, aber standardmäßig Farbe, selbst wenn die Ressource ein Graustufenvektor ist. Dies kann sich auf die Leistung und Komplexität des Grafen auswirken. Stellen Sie daher immer sicher, dass Sie bei Bedarf zum [Graustufen-Farbmodus](#parameters) wechseln.
-> * Durch das Löschen eines SVG-Knotens wird die [SVG-Ressource](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) in Ihrem [Paket](../../../../learning-tutorials/essentials/glossary/glossary.md#package) nicht gelöscht. Sie müssen dies manuell im [Explorer](../../../../interface/the-explorer-window/the-explorer-window.md) tun.
-> * SVG-Formen werden [in Geometrie/Polygone tesseliert](../../../../learning-tutorials/essentials/glossary/glossary.md#tessellation) und anschließend *gerastert*, um in Substance-Grafen als Bitmaps verwendet zu werden. Die für diese Vorgänge verwendete Technologie unterstützt nicht mehrere Vektoreigenschaften wie Konturen. Weitere Informationen zu diesen Einschränkungen [finden Sie hier](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md).
+> * Durch das Löschen eines SVG-Knotens wird die [SVG-Ressource](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) in Ihrem [Paket](../../../../glossary/glossary.md) nicht gelöscht. Sie müssen dies manuell im [Explorer](../../../../interface/the-explorer-window/the-explorer-window.md) tun.
+> * SVG-Formen werden [in Geometrie/Polygone tesseliert](../../../../glossary/glossary.md) und anschließend *gerastert*, um in Substance-Grafen als Bitmaps verwendet zu werden. Die für diese Vorgänge verwendete Technologie unterstützt nicht mehrere Vektoreigenschaften wie Konturen. Weitere Informationen zu diesen Einschränkungen [finden Sie hier](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md).
 
 >[!WARNING]
 >
-> SVG-Formen werden [in Geometrie/Polygone tesseliert](../../../../learning-tutorials/essentials/glossary/glossary.md#tessellation) und anschließend *gerastert*, um in Substance-Grafen als Bitmaps verwendet zu werden.
+> SVG-Formen werden [in Geometrie/Polygone tesseliert](../../../../glossary/glossary.md) und anschließend *gerastert*, um in Substance-Grafen als Bitmaps verwendet zu werden.
 > 
 > Die für diese Vorgänge verwendete Technologie unterstützt nicht mehrere Vektoreigenschaften wie Konturen.
 > 

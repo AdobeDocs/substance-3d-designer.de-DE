@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/inheritance-in-substance-compositing-graphs.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/inheritance-in-substance-compositing-graphs.html"
 breadcrumb-title: ""
 description: Erfahre, wie du in Substance-Compositing-Grafen mit Vererbung wiederverwendbare Graf-Hierarchien und -Varianten gestalten kannst.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Vererbung bei Substance-Graphen
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1681'
 ht-degree: 0%
@@ -18,7 +18,7 @@ ht-degree: 0%
 
 # Vererbung bei Substance-Graphen
 
-Auf dieser Seite wird beschrieben, wie die Vererbung in [Substance-Grafen](../../compositing-graphs/substance-compositing-graphs.md) innerhalb von [Substance 3D Designer](https://www.adobe.com/de/products/substance3d-designer.html) angewendet wird und welche Auswirkungen sie auf die Ausgabe des Grafen hat.
+Auf dieser Seite wird beschrieben, wie die Vererbung in [Substance-Grafen](../../compositing-graphs/substance-compositing-graphs.md) innerhalb von [Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html) angewendet wird und welche Auswirkungen sie auf die Ausgabe des Grafen hat.
 
 ![Methoden zur Vererbung](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.jpg "Methoden zur Vererbung"){width="1400px"}
 
@@ -45,7 +45,7 @@ Keine Vererbung, der Wert ist *willkürlich und lokal* für den Parameter defini
 </td>
 <td style="border: 0;" valign="top">
 
-![Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; &#x200B;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; "){width="128px"}
+![Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; ](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; "){width="128px"}
 
 <b>Relativ zur Eingabe </b>
 
@@ -128,7 +128,7 @@ Das übergeordnete Element eines Grafen ist der *Kontext*, in dem er vorhanden i
 >[!WARNING]
 >
 > Die Elternschaft wird *wie vorhanden angewendet*, wenn ein Paket in Substance 3D-Elementdateien (SBSAR) veröffentlicht wird. Das bedeutet, dass beim Festlegen eines beliebigen Parameters für die *Absolute*-Vererbung dieser Parameter *gesperrt* wird, um den aktuellen Wert im veröffentlichten Asset zu erhalten.\
-> Dies ist zwar für [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)-Knoten oder [Optimierungszwecke](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) wünschenswert, aber wir empfehlen *dringend*, *Relative zu...*-Vererbungen beim Arbeiten in Substance-Grafen zu verwenden, es sei denn, es gibt einen *eindeutigen, absichtlichen Zweck*, etwas Anderes zu tun.
+> Dies ist zwar für [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)-Knoten oder [Optimierungszwecke](../../best-practices/performance-optimization/performance-optimization-guidelines.md) wünschenswert, aber wir empfehlen *dringend*, *Relative zu...*-Vererbungen beim Arbeiten in Substance-Grafen zu verwenden, es sei denn, es gibt einen *eindeutigen, absichtlichen Zweck*, etwas Anderes zu tun.
 
 ### KONTEXTBEARBEITUNG.
 
@@ -144,7 +144,7 @@ Wenn ein Graf über mehrere Eingänge verfügt, kann jede Eingabe je nach Vererb
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; &#x200B;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; "){width="128px"}
+![Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; ](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; "){width="128px"}
 
 <b>Relativ zur Eingabe </b>
 

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/technical-issues/parameters-not-working-as-expected.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/technical-issues/parameters-not-working-as-expected.html"
 breadcrumb-title: ""
 description: Beheben Sie Probleme mit Substance Graf-Parametern, die nicht wie erwartet funktionieren, und finden Sie Lösungen.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Parameter funktionieren nicht wie erwartet
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '295'
 ht-degree: 6%
@@ -28,7 +28,7 @@ Einige freigelegte Parameter für einen Graf sind *nicht aufgelistet*, wenn Sie 
 
 ![(tick)](parameters-not-working-as-expected.resources/check.svg) <b>Empfohlene Schritte</b>
 
-Bei den fehlenden Parametern handelt es sich wahrscheinlich um [statische Parameter](../../learning-tutorials/essentials/glossary/glossary.md#static-parameter), die *nicht sofort bearbeitet werden können*, nachdem der Graf *gekocht* wurde - d. h. verarbeitet wurde, um den Algorithmus schnell und effizient auszuführen. In Designer wird jedes Mal gekocht, wenn der Graf *bearbeitet* oder *veröffentlicht* ist. Die von diesen Einschränkungen betroffenen Parameter sind im Abschnitt [Einschränkungen](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) der Seite [Leg eines Parameters](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) dieser Dokumentation aufgelistet.
+Bei den fehlenden Parametern handelt es sich wahrscheinlich um [statische Parameter](../../glossary/glossary.md), die *nicht sofort bearbeitet werden können*, nachdem der Graf *gekocht* wurde - d. h. verarbeitet wurde, um den Algorithmus schnell und effizient auszuführen. In Designer wird jedes Mal gekocht, wenn der Graf *bearbeitet* oder *veröffentlicht* ist. Die von diesen Einschränkungen betroffenen Parameter sind im Abschnitt [Einschränkungen](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) der Seite [Leg eines Parameters](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) dieser Dokumentation aufgelistet.
 
 Daher sind statische Parameter in Designer sichtbar und bearbeitbar, in einem veröffentlichten Substance 3D-Asset jedoch *ausgeblendet*. Sie können den [Vorschaumodus](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) verwenden, um diese Einschränkungen vor der Veröffentlichung auf einem Substance 3D-Asset zu sehen.
 

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library.html"
 breadcrumb-title: ""
 description: Greifen Sie auf vorgefertigte Substance-Funktions-Grafen als Instanzknoten zu, um Arbeitsabläufe zu beschleunigen und Funktionen zu verbessern.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Funktionsknoten Library
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '689'
 ht-degree: 6%
@@ -30,7 +30,7 @@ Mit diesen Knoten können Sie SDF-Funktionen erstellen, die zum Generieren von 3
 
 >[!INFO]
 > 
-> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
+> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](function-nodes-sdf-functions/working-with-sdf-functions.md)
 
 <table>
 <tr style="border: 0;">
@@ -463,15 +463,15 @@ Globaler Zufall
 
 Normalverteilung
 
-Zufällige Uniform &lbrack;-1, 1&lbrack;
+Zufällige Uniform [-1, 1[
 
-Zufällige Uniform &lbrack;a, b&lbrack;
+Zufällige Uniform [a, b[
 
-Gleichmäßiger zufälliger Float2 &lbrack;a, b&lbrack;
+Gleichmäßiger zufälliger Float2 [a, b[
 
-Gleichmäßiger zufälliger Float3 &lbrack;a, b&lbrack;
+Gleichmäßiger zufälliger Float3 [a, b[
 
-Zufallsgleichmäßiges Float4 &lbrack;a, b&lbrack;
+Zufallsgleichmäßiges Float4 [a, b[
 
 </td>
 </tr>

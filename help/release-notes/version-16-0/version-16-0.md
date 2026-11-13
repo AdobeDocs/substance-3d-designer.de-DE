@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Version 16.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '2246'
 ht-degree: 0%
@@ -76,7 +76,7 @@ Dadurch werden Streuungen ermöglicht, die dynamischer, vielfältiger und glaubw
 [Shape-Splatter v2 Mapper](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2-mapper-color/shape-splatter-v2-mapper-color.md)-Knoten ermöglichen die Projektion von Texturen für die gestreuten 3D-Formen, mit Unterstützung für *triplanare Projektion* und *Material-IDs* für die Zuordnung mehrerer Texturen. Die Ergebnisse können global oder pro Form angepasst werden, um Textur-Offsets und Farbvariationen zu ermöglichen.\
 Auch hier können erweiterte Benutzer *benutzerdefinierte Funktionszuordnungen* einrichten, die durch einen Graf definiert sind.
 
-[Der Formspritzer v2 zum Maskieren von &#x200B;](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2-to-mask/shape-splatter-v2-to-mask.md) erstellt Masken für eine bestimmte Auswahl von Formen und/oder Material-IDs, wodurch eine granularere Verwendung von Formen im Graf nachgelagert ermöglicht wird.
+[Der Formspritzer v2 zum Maskieren von ](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2-to-mask/shape-splatter-v2-to-mask.md) erstellt Masken für eine bestimmte Auswahl von Formen und/oder Material-IDs, wodurch eine granularere Verwendung von Formen im Graf nachgelagert ermöglicht wird.
 
 <table style="margin-top: 32px; margin-bottom: 32px; border: none">
     <tr style="border: 0">
@@ -115,7 +115,7 @@ Auch hier können erweiterte Benutzer *benutzerdefinierte Funktionszuordnungen* 
             <p>Das <b>Rusty bolts</b> <a href="../../compositing-graphs/creating-compositing-gra/material-samples/material-samples.md">Material sample</a> ist verfügbar, um die Shape splatter v2-Knotenfamilie und ihre Features zu springen.</p><p>Der Graf ist so strukturiert und mit Anmerkungen versehen, dass er Sie durch die Knoteneinstellungen und -techniken führt.</p><p>Es ist auch <i>vollständig bearbeitbar</i>, sodass es als Sandbox verwendet werden kann, um ein praktischeres Verständnis der Werkzeuggruppe Shape Splater v2 zu erhalten. Du kannst beliebig viele Graf erstellen, also kannst du ruhig herumspielen!</p>
         </td>
         <td style="border: none; width: 20%; vertical-align: top; text-align: right">
-            <img src="../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-functions-material-sample.png" alt="Bounding Rahmen-Funktion des 3D-Viewer-Knotens für SDF-Funktionen." />
+            <img src="../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-functions-material-sample.png" alt="Bounding Rahmen-Funktion des 3D-Viewer-Knotens für SDF-Funktionen." />
         </td>
     </tr>
 </table>
@@ -144,9 +144,9 @@ SDF-Funktionen umfassen eine [neue Knotenfamilie](../../function-graphs/nodes-re
 
 >[!INFO]
 > 
-> Wechseln Sie zur Seite [Arbeiten mit SDF-Funktionen](../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md), um mit der Arbeit mit diesen Knoten zu beginnen.
+> Wechseln Sie zur Seite [Arbeiten mit SDF-Funktionen](../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md), um mit der Arbeit mit diesen Knoten zu beginnen.
 
-<img style="display: block; margin: auto" src="../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-mograph.gif" alt="SDF-Funktion" />
+<img style="display: block; margin: auto" src="../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-mograph.gif" alt="SDF-Funktion" />
 
 Leichte Knotenpunkte mit übersichtlichen und gut lesbaren Icons machen das Erstellen von 3D-SDF-Funktionen leichter, als du vielleicht denkst, vor allem mit dieser nächsten Erweiterung des Toolsets...
 

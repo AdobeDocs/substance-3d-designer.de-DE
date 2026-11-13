@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/transformation-2d.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/transformation-2d.html"
 breadcrumb-title: ""
 description: Verwenden Sie den Knoten "2D-Transformation", um 2D-Transformationen auf Texturen anzuwenden, einschließlich Transformation, Drehung und Skalierung.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: 2D-Transformation
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '375'
 ht-degree: 5%
@@ -54,7 +54,7 @@ Es kann jedoch für bestimmte Anwendungen nicht perfekt geeignet sein, sodass di
 >
 > Deaktivieren der Kachelung
 > 
-> Legen Sie die [Vererbung-Methode](../../../../learning-tutorials/essentials/glossary/glossary.md#inheritance) des [Basisparameters &#x200B;](../../../../learning-tutorials/essentials/glossary/glossary.md#base-parameter) für den &#39;Kachelung-Modus&#39; auf &#39;Absolut&#39; fest. Dann können Sie den Parameterwert auf &#39;Keine Kachelung&#39; festlegen:
+> Legen Sie die [Vererbung-Methode](../../../../glossary/glossary.md) des [Basisparameters ](../../../../glossary/glossary.md) für den &#39;Kachelung-Modus&#39; auf &#39;Absolut&#39; fest. Dann können Sie den Parameterwert auf &#39;Keine Kachelung&#39; festlegen:
 > 
 > ![](transformation-2d.resources/tilingmode.png)
 
@@ -69,8 +69,8 @@ Es kann jedoch für bestimmte Anwendungen nicht perfekt geeignet sein, sodass di
 | --- | --- |
 | <b>Transformationsmatrix</b> *Fließkommazahl4* | Öffne die zugrunde liegende Transformationsmatrix zur direkten Bearbeitung. Ermöglicht es Ihnen, die Drehung und Skalierung zu ändern. Kann auch durch das Gizmo in der 2D-Ansicht angepasst werden.   Warnung: Sie korrelieren nicht direkt mit der Ansicht und sind relative Anpassungen, die in Schritten angewendet werden können. |
 | <b>Offset</b> *Fließkommazahl2* | Definiert den 2D-Versatz des Bilds. Ermöglicht das Ändern der Position oder des Versatzes. Kann auch über das Gizmo in der 2D-Ansicht angepasst werden.   Bezieht sich direkt auf die 2D-Ansicht-Ausgabe. |
-| <b>Mipmap-Modus</b> *Ganzzahl* | Ermöglicht den Wechsel zu einer manuellen [Mipmap](../../../../learning-tutorials/essentials/glossary/glossary.md#mipmap)-Ebene, die Artefakte in einem Bild mithilfe von Filterungen zur Textur reduziert. |
-| <b>Mipmap-Stufe</b> *Ganzzahl* | Legt die zu verwendende [Mipmap](../../../../learning-tutorials/essentials/glossary/glossary.md#mipmap)-Ebene fest.     *Verfügbar, wenn &#39;Mipmap mode&#39; auf &#39;Manual&#39; festgelegt ist* |
+| <b>Mipmap-Modus</b> *Ganzzahl* | Ermöglicht den Wechsel zu einer manuellen [Mipmap](../../../../glossary/glossary.md)-Ebene, die Artefakte in einem Bild mithilfe von Filterungen zur Textur reduziert. |
+| <b>Mipmap-Stufe</b> *Ganzzahl* | Legt die zu verwendende [Mipmap](../../../../glossary/glossary.md)-Ebene fest.     *Verfügbar, wenn &#39;Mipmap mode&#39; auf &#39;Manual&#39; festgelegt ist* |
 | <b>Matte Farbe</b> *Fließkommazahl4* | Die Farbe, die als Hintergrund verwendet wird, wenn die Kachelung der Transformation deaktiviert ist. Legt also die Farbe fest, die verwendet wird, wenn die transformieren Eingabe einen Bereich der Ausgabe nicht abdeckt.   Kann transparent gemacht werden, wenn mit RGBA-Farbe gearbeitet wird. |
 | <b>Filterung</b> *Ganzzahl* | Legt die verwendete Neuberechnungsmethode fest. Funktioniert nicht besonders gut, wenn die Mipmap-Stufe reduziert wird. |
 

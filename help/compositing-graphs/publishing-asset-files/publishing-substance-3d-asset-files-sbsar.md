@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/publishing-substance-3d-asset-files-sbsar.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/publishing-substance-3d-asset-files-sbsar.html"
 breadcrumb-title: ""
 description: Erfahren Sie, wie Sie Substance 3D-Asset-Dateien (SBSAR) aus Designer für die Verwendung in anderen Anwendungen und Enginen veröffentlichen.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Exportieren in Substance 3D-Asset-Dateien (SBSAR)
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1238'
 ht-degree: 2%
@@ -20,7 +20,7 @@ ht-degree: 2%
 
 Auf dieser Seite wird erläutert, wie Substance 3D Designer Pakete als <b>Substance 3D-Asset-Dateien</b> veröffentlichen kann. Dabei handelt es sich um ein spezielles Dateiformat mit der Erweiterung <b>SBSAR</b>, das sowohl im Substance-Ökosystem als auch in anderen Anwendungen, die es unterstützen, verwendet wird.
 
-In der Regel ist es besser, ein Substance 3D-Element anstelle von Bitmaps zu verwenden, da es viel flexibler und leichter ist. Wenn Sie sie in Substance 3D [Painter](https://experienceleague.adobe.com/de/docs/substance-3d-painter/using/home), [Sampler](https://experienceleague.adobe.com/de/docs/substance-3d-sampler/using/home) oder [Player](https://helpx.adobe.com/substance-3d-player/home.html) verwenden, ist es schneller, [&#x200B; &quot;Senden an...&quot; zu verwenden. feature](../../interface/the-explorer-window/send-to-interoperability/send-to-interoperability.md).
+In der Regel ist es besser, ein Substance 3D-Element anstelle von Bitmaps zu verwenden, da es viel flexibler und leichter ist. Wenn Sie sie in Substance 3D [Painter](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/home), [Sampler](https://experienceleague.adobe.com/en/docs/substance-3d-sampler/using/home) oder [Player](https://helpx.adobe.com/substance-3d-player/home.html) verwenden, ist es schneller, [ &quot;Senden an...&quot; zu verwenden. feature](../../interface/the-explorer-window/send-to-interoperability/send-to-interoperability.md).
 
 ![Veröffentlichen von SBSAR-Dateien vereinfacht](publishing-substance-3d-asset-files-sbsar.resources/exportflow.png "Veröffentlichen von SBSAR-Dateien vereinfacht")
 
@@ -28,17 +28,17 @@ In der Regel ist es besser, ein Substance 3D-Element anstelle von Bitmaps zu ver
 
 Beim Veröffentlichen eines Substance-Grafen sollten Sie Folgendes beachten:
 
-* Sie <b> veröffentlichen ein Paket </b> mit dem gesamten Inhalt, nicht einen individuellen [Substance-Graf &#x200B;](../../compositing-graphs/substance-compositing-graphs.md). Mit einem Substance 3D-Element können Sie dann Inhalte aus allen Substance-Grafen innerhalb dieses Pakets generieren.
+* Sie <b> veröffentlichen ein Paket </b> mit dem gesamten Inhalt, nicht einen individuellen [Substance-Graf ](../../compositing-graphs/substance-compositing-graphs.md). Mit einem Substance 3D-Element können Sie dann Inhalte aus allen Substance-Grafen innerhalb dieses Pakets generieren.
 * Veröffentlichte Pakete sind <b>vollständig eigenständig</b>: alle erforderlichen Ressourcen in die Datei eingebettet sind. Das bedeutet, dass sie viel einfacher zu teilen sind als SBS Dateien.
-* Die Ausgabe aus Substance 3D-Assets kann <b>vollständig dynamisch</b> sein. [Die Auflösung ist nicht festgelegt. freigelegte Parameter können geändert werden.](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md) Die Bearbeitung des Grafen ist jedoch nicht mehr möglich.
-* Substance 3D-Medienelemente können außerhalb von Designer in allen Adobe Substance 3D-Produkten, Adobe Dimension sowie in jeder anderen Anwendung mit [Substance-Integration](https://experienceleague.adobe.com/de/docs/substance-3d/ecosystem/home) verwendet werden.
+* Die Ausgabe aus Substance 3D-Assets kann <b>vollständig dynamisch</b> sein. [Die Auflösung ist nicht festgelegt. freigelegte Parameter können geändert werden.](../../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md) Die Bearbeitung des Grafen ist jedoch nicht mehr möglich.
+* Substance 3D-Medienelemente können außerhalb von Designer in allen Adobe Substance 3D-Produkten, Adobe Dimension sowie in jeder anderen Anwendung mit [Substance-Integration](https://experienceleague.adobe.com/en/docs/substance-3d/ecosystem/home) verwendet werden.
 * Das Veröffentlichen unterscheidet sich von [Exportieren](../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md). Vergewissern Sie sich, dass Sie den Unterschied gut verstehen.
 
 ## Veröffentlichung wird vorbereitet
 
 Das Veröffentlichen erfordert etwas mehr Vorbereitung als das Exportieren von Bitmaps. Das liegt daran, dass Ihre veröffentlichten Substance 3D-Elemente dynamische Tools sind und nicht nur eine statische Momentaufnahme des aktuellen Status Ihrer Texturen. Insbesondere sollten Sie Folgendes beachten:
 
-* Stellen Sie sicher, dass die Graf-Auflösungen ([Ausgabegröße](../../compositing-graphs/output-size/output-size.md)) auf die *Relativ zum übergeordneten Element* [Vererbung &#x200B;](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) festgelegt sind. Das bedeutet, dass sie dynamisch sind und umgehend geändert werden können.
+* Stellen Sie sicher, dass die Graf-Auflösungen ([Ausgabegröße](../../compositing-graphs/output-size/output-size.md)) auf die *Relativ zum übergeordneten Element* [Vererbung ](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) festgelegt sind. Das bedeutet, dass sie dynamisch sind und umgehend geändert werden können.
 * Stellen Sie sicher, dass [Graphausgaben](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) korrekt mit Namen, Beschriftungen und Verwendungs-Tags eingerichtet sind.
 * Stellen Sie sicher, dass [Parameter, falls erforderlich, organisiert und ordnungsgemäß benannt sind](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md).
 * Wenn ein Graf ein Material beschreibt, legen Sie das [Materialmodell](../graph-parameters/graph-parameters.md)-Attribut auf das Modell dieses Materials fest.

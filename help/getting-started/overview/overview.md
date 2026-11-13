@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/getting-started/overview.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/overview.html"
 breadcrumb-title: ""
 description: Verschaffen Sie sich einen Überblick über Substance 3D Designer und erfahren Sie mehr über die Funktionen zum Erstellen prozeduraler Materials und Texturen.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Überblick
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 44076f66b3e266dc57516b743f7cfe35c2ff82d1
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '923'
 ht-degree: 2%
@@ -18,7 +18,7 @@ ht-degree: 2%
 
 # Überblick
 
-[Substance 3D Designer](https://www.adobe.com/de/products/substance3d-designer.html) ist eine Anwendung zum Erstellen von 2D-Texturen, -Materialien und -Filtern in einer knotenbasierten Oberfläche mit Schwerpunkt auf prozeduraler Generierung, Parametrisierung und nicht-destruktiven Arbeitsabläufen. Es ist die Anwendung mit der längsten Laufzeit im Substance 3D-Ökosystem. Die damit erstellten Ressourcen sind so vielseitig und dynamisch wie möglich.
+[Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html) ist eine Anwendung zum Erstellen von 2D-Texturen, -Materialien und -Filtern in einer knotenbasierten Oberfläche mit Schwerpunkt auf prozeduraler Generierung, Parametrisierung und nicht-destruktiven Arbeitsabläufen. Es ist die Anwendung mit der längsten Laufzeit im Substance 3D-Ökosystem. Die damit erstellten Ressourcen sind so vielseitig und dynamisch wie möglich.
 
 Im Folgenden wird der Vergleich mit anderen Anwendungen erläutert:
 
@@ -44,7 +44,7 @@ Substance 3D Designer ist ein knotenbasierter Editor, mit dem Sie Inhalte auf vi
 
 **[Nicht linear](../../compositing-graphs/substance-compositing-graphs.md):** können Sie eine Vielzahl von Textur-Ausgaben gleichzeitig erstellen. Bearbeiten Sie eine Maske oder einen Schieberegler, und automatisch wird jede verknüpfte Ausgabe neu berechnet. Es ist nicht mehr erforderlich, Maps wie Grundfarbe, Rauheit, Normal usw. separat zu erstellen.
 
-**[Nicht destruktiv](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md):** Sie können jede Aktion *rückgängig machen, ohne* Ihre Arbeit zu verlieren. Das Iterieren und Experimentieren wird viel schneller, da es noch effizientere Workflows ermöglicht.
+**[Nicht destruktiv](../../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md):** Sie können jede Aktion *rückgängig machen, ohne* Ihre Arbeit zu verlieren. Das Iterieren und Experimentieren wird viel schneller, da es noch effizientere Workflows ermöglicht.
 
 **[Integriertes Baking](../../bakers/bakers.md):** greifen Sie direkt in der Software auf erweiterte, extrem schnelle Mesh-Baking-Tools zu. Sie müssen nicht mehr in einer separaten Software Baking geführt und langwierige Import- und Exportprozesse durchgeführt werden.
 
@@ -76,7 +76,7 @@ Substance-Dateien sind die **Hauptquelldateien** für Designer. Wenn Sie eine Su
 
 `\*.sbsar`
 
-Substance-Archive sind <b> kompilierte, optimierte </b> Substance-Dateien. Sie sind viel schneller zu berechnen und können ohne Referenzprobleme leicht geteilt werden. Die Parameter können noch angepasst werden, aber die Bearbeitung des Grafen ist <b>gesperrt</b>. Substance-Archive können in allen Substance 3D-Anwendungen und allen Anwendungen verwendet werden, die über eine [Substance 3D-Integration](https://experienceleague.adobe.com/de/docs/substance-3d/ecosystem/home) verfügen (einige mit einem externen Plug-in), z. B. Autodesk 3DS Max &amp; Maya, Unreal Engine oder Unity Engine.
+Substance-Archive sind <b> kompilierte, optimierte </b> Substance-Dateien. Sie sind viel schneller zu berechnen und können ohne Referenzprobleme leicht geteilt werden. Die Parameter können noch angepasst werden, aber die Bearbeitung des Grafen ist <b>gesperrt</b>. Substance-Archive können in allen Substance 3D-Anwendungen und allen Anwendungen verwendet werden, die über eine [Substance 3D-Integration](https://experienceleague.adobe.com/en/docs/substance-3d/ecosystem/home) verfügen (einige mit einem externen Plug-in), z. B. Autodesk 3DS Max &amp; Maya, Unreal Engine oder Unity Engine.
 
 </td>
 <td style="border: 0;">
