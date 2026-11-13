@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-blur.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/directional-blur.html"
 breadcrumb-title: ""
 description: Verwenden Sie den Richtungsknoten, um Unschärfe-Effekt in einer bestimmten Richtungsunschärfe anzuwenden, um Bewegungsunschärfe- und Stricheffekte zu erstellen.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Richtungsunschärfe
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '200'
 ht-degree: 8%
@@ -83,7 +83,7 @@ Diese Bilder unten zeigen die Richtungsunschärfe und die [Anisotrope Unschärfe
 
 |  |  |
 | --- | --- |
-| <b>Eingabe</b> *Graustufen/Farbe* [PRIMÄR](../../../../glossary/glossary.md) | Das zu verarbeitende Bild. |
+| <b>Eingabe</b> *Graustufen/Farbe* [PRIMÄR](../../../../learning-tutorials/essentials/glossary/glossary.md#primary-input) | Das zu verarbeitende Bild. |
 
 
 ## Beispiele

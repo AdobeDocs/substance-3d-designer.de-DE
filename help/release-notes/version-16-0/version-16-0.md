@@ -1,6 +1,6 @@
 ---
 helpx_url: ""
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Lesen Sie die Versionshinweise für Substance 3D Designer 16.0, um mehr über neue Funktionen, Verbesserungen und Fehlerbehebungen zu erfahren.
 helpx_creative_field: ""
 helpx_description: Designer > Release Notes > Version 16.0
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Version 16.0
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 824d0741467f908abf5aa8fd658cebe5b5c70b61
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '2246'
 ht-degree: 0%
-
 ---
-
 
 # Version 16.0
 
@@ -75,10 +73,10 @@ Dadurch werden Streuungen ermöglicht, die dynamischer, vielfältiger und glaubw
 
 Ähnlich wie die Shape-Splatter v1-Knotenfamilie verfügt Shape-Splatter v2 über eine eigene Kohorte von Begleitknoten.
 
-[Shape Splater v2 Mapper](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2-mapper-color/shape-splatter-v2-mapper-color.md) Knoten ermöglichen die Projektion von Texturen auf die gestreuten 3D-Formen, mit Unterstützung für *triplanare Projektion* und *Material-IDs* für die Zuordnung mehrerer Texturen. Die Ergebnisse können global oder pro Form angepasst werden, um Textur-Offsets und Farbvariationen zu erreichen.\
-Auch hier können erweiterte Benutzer *benutzerdefinierte Texturzuordnungen* einrichten, die durch ein Funktionsdiagramm definiert sind.
+[Shape-Splatter v2 Mapper](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2-mapper-color/shape-splatter-v2-mapper-color.md)-Knoten ermöglichen die Projektion von Texturen für die gestreuten 3D-Formen, mit Unterstützung für *triplanare Projektion* und *Material-IDs* für die Zuordnung mehrerer Texturen. Die Ergebnisse können global oder pro Form angepasst werden, um Textur-Offsets und Farbvariationen zu ermöglichen.\
+Auch hier können erweiterte Benutzer *benutzerdefinierte Funktionszuordnungen* einrichten, die durch einen Graf definiert sind.
 
-[Der Formspritzer v2 zum Maskieren von &#x200B;](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2-to-mask/shape-splatter-v2-to-mask.md) erstellt Masken für eine bestimmte Auswahl von Formen und/oder Material-IDs, wodurch eine granularere Verwendung von Formen im Graphen nachgelagert ermöglicht wird.
+[Der Formspritzer v2 zum Maskieren von ](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2-to-mask/shape-splatter-v2-to-mask.md) erstellt Masken für eine bestimmte Auswahl von Formen und/oder Material-IDs, wodurch eine granularere Verwendung von Formen im Graf nachgelagert ermöglicht wird.
 
 <table style="margin-top: 32px; margin-bottom: 32px; border: none">
     <tr style="border: 0">
@@ -109,15 +107,15 @@ Auch hier können erweiterte Benutzer *benutzerdefinierte Texturzuordnungen* ein
 
 <a name="3d-sdf-nodes"></a>
 
-### Materialprobe
+### Material
 
 <table style="border: none">
     <tr style="border: none">
         <td style="border: none; vertical-align: top">
-            <p>Die <b>rostigen Bolzen</b> <a href="../../compositing-graphs/creating-compositing-gra/material-samples/material-samples.md">Materialprobe</a> ist verfügbar, um die Shape-Splater v2-Familie von Knoten und deren Funktionen zu springen.</p><p>Das Diagramm ist organisiert und mit Anmerkungen versehen, um Sie durch die Struktur, die Knoteneinstellungen und die Techniken zu führen.</p><p>Es ist auch <i>vollständig bearbeitbar</i>, sodass es als Sandbox verwendet werden kann, um ein praktischeres Verständnis der Werkzeuggruppe Shape Splater v2 zu erhalten. Du kannst beliebig viele Beispieldiagramme erstellen. Experimentiere einfach mit den Beispieldiagrammen.</p>
+            <p>Das <b>Rusty bolts</b> <a href="../../compositing-graphs/creating-compositing-gra/material-samples/material-samples.md">Material sample</a> ist verfügbar, um die Shape splatter v2-Knotenfamilie und ihre Features zu springen.</p><p>Der Graf ist so strukturiert und mit Anmerkungen versehen, dass er Sie durch die Knoteneinstellungen und -techniken führt.</p><p>Es ist auch <i>vollständig bearbeitbar</i>, sodass es als Sandbox verwendet werden kann, um ein praktischeres Verständnis der Werkzeuggruppe Shape Splater v2 zu erhalten. Du kannst beliebig viele Graf erstellen, also kannst du ruhig herumspielen!</p>
         </td>
         <td style="border: none; width: 20%; vertical-align: top; text-align: right">
-            <img src="../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-functions-material-sample.png" alt="Begrenzungsrahmenfunktion des 3D-Anzeigeknotens für SDF-Funktionen." />
+            <img src="../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-functions-material-sample.png" alt="Bounding Rahmen-Funktion des 3D-Viewer-Knotens für SDF-Funktionen." />
         </td>
     </tr>
 </table>
@@ -127,7 +125,7 @@ Auch hier können erweiterte Benutzer *benutzerdefinierte Texturzuordnungen* ein
 <table>
     <tr style="vertical-align: top; width: 75%; border: 0">
         <td style="border: 0">
-            <p>Designer 16.0 bietet eine leistungsstarke Methode zum Generieren von 3D-Formen in einem Funktionsdiagramm mithilfe eines umfangreichen Knotenkatalogs für Authoring-SDF-Funktionen.</p><p>Vorzeichenbehaftete Abstandsfelder sind Darstellungen des Raums als Abstand zu mathematisch definierten Flächen. Sie können verwendet werden, um Formen mit zunehmender Komplexität zu definieren, da diese Flächen mit verschiedenen Operatoren transformiert und kombiniert werden.</p>
+            <p>Designer 16.0 bietet eine leistungsstarke Methode zum Generieren von 3D-Formen in einem Funktionskatalog unter Verwendung eines umfangreichen Graf-Katalogs für Authoring-SDF-Funktionen.</p><p>Vorzeichenbehaftete Abstandsfelder sind Darstellungen des Raums als Abstand zu mathematisch definierten Flächen. Sie können verwendet werden, um Formen mit zunehmender Komplexität zu definieren, da diese Flächen mit verschiedenen Bedienern transformieren und kombiniert werden.</p>
         </td>
         <td style="text-align: right; width: 25%; margin-left: 32px; border: 0">
             <img src="./version-16-0.resources/version-16-0-SDFFunctionsBreakdown.gif" alt="Formen mithilfe von SDF-Funktionen erstellen" />
@@ -140,23 +138,23 @@ Auch hier können erweiterte Benutzer *benutzerdefinierte Texturzuordnungen* ein
 SDF-Funktionen umfassen eine [neue Knotenfamilie](../../function-graphs/nodes-reference-for-fun/function-node-library/function-node-library.md#sdf-functions), die in vier Kategorien unterteilt ist:
 
 * **Primitive** sind die grundlegenden Bausteine. Sie generieren einfache, anpassbare Formen mit einigen Steuerelementen, mit denen Sie sie nach Bedarf anpassen können.
-* **Operatoren** kombinieren oder replizieren Formen auf einfache oder komplexe Weise, je nach Knoten: von einfachen booleschen Operatoren bis hin zu Morphen, Schalen und Symmetrien erweitern sie die Möglichkeiten, welche Art von 3D-Form erreicht werden kann, um ein Vielfaches
-* Mit **Transformationen** können Sie Position, Drehung und Größe der Formen anpassen, wie Sie es erwarten und darüber hinaus mit Biegung, Verdrillung und Dehnung.
-* Mit **Material**-Knoten können Sie einige grundlegende Materialattribute festlegen, z. B. Farbe und Material-ID, die von der [Shape-Splatter v2](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md)-Familie von Knoten zum Maskieren oder Färben von Formen verwendet werden können.
+* **Operatoren** kombinieren oder replizieren Formen auf einfache oder komplexe Weise, je nach Knoten: von einfachen booleschen Operatoren bis hin zu Morphen, Shell und Symmetrien - sie eröffnen enorme Möglichkeiten, welche Art von 3D-Form möglich ist
+* Mit **Transformieren** können Sie Position, Drehung und Größe der Formen anpassen, wie Sie es erwarten und darüber hinaus mit Biegung, Verdrillung und Dehnung.
+* Mithilfe von **Material**-Knoten können Sie einige grundlegende Material-Attribute festlegen, z. B. Farb- und Material-ID, die von der [Shape-Splatter v2](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md)-Knotenfamilie zum Maskieren oder Färben von Formen verwendet werden können.
 
 >[!INFO]
 > 
-> Wechseln Sie zur Seite [Arbeiten mit SDF-Funktionen](../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md), um mit der Arbeit mit diesen Knoten zu beginnen.
+> Wechseln Sie zur Seite [Arbeiten mit SDF-Funktionen](../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md), um mit der Arbeit mit diesen Knoten zu beginnen.
 
-<img style="display: block; margin: auto" src="../../function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-mograph.gif" alt="SDF-Funktion" />
+<img style="display: block; margin: auto" src="../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.resources/working-with-sdf-mograph.gif" alt="SDF-Funktion" />
 
 Leichte Knotenpunkte mit übersichtlichen und gut lesbaren Icons machen das Erstellen von 3D-SDF-Funktionen leichter, als du vielleicht denkst, vor allem mit dieser nächsten Erweiterung des Toolsets...
 
 ### 3D-Anzeigeknoten
 
-Beim Erstellen von 3D-SDF-Funktionen müssen Sie die resultierenden Formen im 3D-Raum visualisieren. Der [3D-Betrachterknoten](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/3d-viewer/3d-viewer.md) rendert 3D-SDF oder Schnittfunktionen als 3D-Szene mit anpassbaren Kamerasteuerungselementen, benutzerdefiniertem Umgebungslicht und Unterstützung für das Rendern von Basismaterialien. (Farbe, Raueit und Metallität)
+Beim Erstellen von 3D-SDF-Funktionen müssen Sie die resultierenden Formen im 3D-Raum visualisieren. Der [3D-Anzeigeknoten](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/3d-viewer/3d-viewer.md) rendert 3D-SDF- oder Schnittfunktionen als 3D-Szene mit anpassbaren Steuerelementen für die Kamera, benutzerdefiniertem Umgebungslicht und Unterstützung für das Rendern einfacher Material. (Farbe, Rauheit und Metallisierung)
 
-Der Knoten enthält außerdem Features zum detaillierten Überprüfen der generierten Formen und zum Debuggen von Problemen: Separate Renderingdurchläufe (AOV), SDF-Isolinien und visuelle Helfer. (E.g. B. Anschnittfarben, Raster und Drehbögen)
+Der Knoten enthält außerdem Features zum detaillierten Überprüfen der generierten Formen und zum Debuggen von Problemen: Separate Renderdurchläufe (AOV), SDF-Isolinien und visuelle Helfer. (E.g. B. Anschnittfarben, Raster- und Rotationsbögen)
 
 <table style="margin-top: 32px; margin-bottom: 32px">
     <tr style="width: 50%; border: 0">
@@ -306,38 +304,38 @@ Die Anforderung für die minimale unterstützte Version von macOS wurde auf macO
 * [Content] 3D-Viewer-Knoten
 * [Content] 3D SDF-Operatorknoten
 * [Content] 3D SDF primitive Knoten
-* [Content] 3D SDF-Transformationsknoten
-* [Content] 3D SDF-Materialknoten
+* [Content] 3D SDF transformieren Nodes
+* [Content] 3D SDF Material Nodes
 * [Inhalt] Winkel zum Vektorknoten
 * [Content] Knoten mit konstanten Werten
-* [3D-Ansicht] OpenPBR-Shader für OpenGL-Renderer
-* [3D-Ansicht] OpenPBR-Shader für Rasterizer und GPU-Pathtracer-Renderer
-* [3D-Ansicht] Versatz-Fenster zum Festlegen der Height-Skalierung, der Height-Ebene und der Tesselierung
+* [3D-Ansicht] OpenPBR Shader für OpenGL-Renderer
+* [3D-Ansicht] OpenPBR Shader für Rasterizer und GPU-Pathtracer-Renderer
+* [3D-Ansicht] Versatz-Fenster, um Height-Skalierung, Height-Ebene und Tessellation festzulegen
 * [3D-Ansicht] Neuorganisieren der Symbolleistenelemente
-* [3D-Ansicht] Legen Sie in der 3D-Ansicht OpenPBR als Standardansicht für das Materialmodell fest.
-* [3D-Ansicht] Lassen Sie die 3D-Ansicht das Grafikattribut &quot;Materialmodell&quot; berücksichtigen.
+* [3D-Ansicht] Legen Sie OpenPBR als Standard-Materialmodell in der 3D-Ansicht fest.
+* [3D-Ansicht] Lassen Sie die 3D-Ansicht das Attribut &quot;Materialmodell&quot;-Graf berücksichtigen.
 * [3D-Ansicht] Synchronisieren von Materialmodellen beim Wechsel zwischen Rasterbildern/GPU-Pathtracer und OpenGL-Renderern
 * [3D-Ansicht] Vergewissern Sie sich, dass das Materialmodell beim Wechseln von 3D-Renderern und Änderungen an der Material-Definition dauerhaft ist
 werden synchronisiert
-* [3D-Ansicht] GPU-Pathtracer: Pixelwiederholung für blaues Rauschen aktivieren
-* [3D-Ansicht] Deckkraftsteuerung &quot;Umgebungs-Verdeckung belichten&quot;
-* [3D-Ansicht] Stellen Sie den Parameterbereich &quot;Kacheln&quot; für alle Shader auf [0, 10] ein.
-* [3D-Ansicht] Benennen Sie die Aktion &quot;Fokus&quot; in &quot;Frame&quot; um
+* [3D-Ansicht] GPU-Pathtracer: Blauer Rauschen-Pixelzyklus aktivieren
+* [3D-Ansicht] Ambient occlusion-Deckkraftsteuerung Gelegt
+* [3D-Ansicht] Stellen Sie den Parameterbereich &quot;Kachelung&quot; für alle Shader auf [0, 10] ein.
+* [3D-Ansicht] Umbenennen der Aktion &quot;Fokus&quot; in &quot;Rahmen&quot;
 * [3D-Ansicht] Verarbeiten Sie den neuen Parameter refineLevel, der tesselationFactor ersetzt.
 * [3D-Ansicht] FPS-Zähler hinzufügen
-* [3D-Ansicht] Verschieben Sie den Fortschrittsbalken in derselben horizontalen Symbolleiste wie den Farbraum unten
-* [Bäcker] Anzeigen der UV-Werte des ausgewählten Bäckers in der Vorschau
-* [Graph] Neues Materialmodell-Attribut zu Substance-Graphen hinzufügen
+* [3D-Ansicht] Bewegen Sie den Fortschrittsbalken in derselben horizontalen Symbolleiste wie den Farbraum am unteren Rand.
+* [Baker] Zeigt die UV des markierten Bakers in der Vorschau an.
+* [Graf] Neues Materialmodell-Attribut zu Substance-Grafen hinzufügen
 * [NewGraph] Hinzufügen von Trennlinien in der Miniaturansicht
-* [Parameter] Definieren Sie einen standardmäßigen konstanten Wert für Eingabeparameter mit dem Editor &quot;Funktion&quot;
+* [Parameter] Definieren des Standardkonstanten für Eingabeparameter mit dem Editor &quot;Funktion&quot;
 * [Parameter] Kombinationsfeld aus `Set` und `Is defined` Knotenparametern mit verfügbaren Variablen auffüllen
 * [Voreinstellungen] Entfernen der veralteten Option &quot;Skalierungsfaktor deaktivieren&quot; auf der Registerkarte &quot;3D-Ansicht&quot;
-* [Publish] Dialogfeld &quot;Publish&quot;: Materialmodell in Diagramminformationen einbeziehen
+* [Publish] Dialogfeld &quot;Publish&quot;: Materialmodell in Graf-Informationen einschließen
 * [Python] Fügen Sie die neue Klasse SDMaterialModelDescription hinzu, um die Informationen eines Materialmodells abzurufen.
 * [Python] Erlaubt das Abrufen/Festlegen der Materialmodell-Eigenschaft von SDSBSCompGraph-Objekten.
 * [Python-Editor] Erhöhung der Schriftgröße auf 12
 * [Vorlagen] OpenPBR-Vorlagen hinzufügen
-* [Vorlagen] Materialproben in OpenPBR konvertieren
+* [Vorlagen] Konvertieren von Material-Beispielen in OpenPBR
 * [Drittanbieter] Update Boost auf Version 1.88
 * [Drittanbieter] C++-API auf C++20 aktualisieren
 * [Drittanbieter] NGL-Aktualisierung auf 1.42
@@ -346,41 +344,41 @@ werden synchronisiert
 * [Drittanbieter] Update OpenEXR auf Version 3.4.x
 * [Drittanbieter] Update Qt &amp; QtForPython auf 6.8.x und Python auf 3.13.x
 * [Drittanbieter] Update TBB auf oneTBB 2021.x
-* [Deprecation] Entfernen Sie Iray und den MDL-Editor.
+* [Verworfen] Entfernen von Iray und MDL-Editor
 
 ### Fehlerbehebungen
 
 * [2D-Ansicht] Der Histogrammauswahlbereich wird nicht beibehalten, wenn die Breite des Widgets klein wird
-* [3D-Export] Aus Designer exportierte Gitter werden in usdview nicht gleich gerendert
-* [3D-Ansicht] Wenn der 3D-Ansicht Nicht-Audiomaterial zugewiesen wird, bleibt der Einzelkachel-Rendermodus erhalten.
-* [3D-Ansicht] Eingeklemmtes Ergebnis bei Verwendung von OCIO
-* [3D-Ansicht] Absturz beim Anwenden einer Diagrammtextur auf ein nicht überschriebenes Material für eine bestimmte Szene
-* [3D-Ansicht] Absturz beim Erstellen von Frame-Puffern
+* [3D-Export] Aus Designer exportierte Meshs werden in usdview nicht gleich gerendert
+* [3D-Ansicht] Das Zuweisen von Nicht-Audiomaterial zur 3D-Ansicht verlässt den Einzelkachel-Rendermodus.
+* [3D-Ansicht] Beschränkt Ergebnis bei Verwendung von OCIO
+* [3D-Ansicht] Absturz beim Anwenden einer Graf-Textur auf ein nicht überschriebenes Material für eine bestimmte Szene
+* [3D-Ansicht] Absturz beim Erstellen von Rahmen-Puffern
 * [3D-Ansicht] Eclair-GPU-Pathtracer: Fehlerhafte Geometrie und geringe Leistung beim Rendern eines bestimmten Modells
-* [3D-Ansicht] Falsche Texturtransformation für bestimmte Szenen
+* [3D-Ansicht] Falsche Textur-Transformation für bestimmte Szene(en)
 * [3D-Ansicht] Inkonsistentes Framing von Szene/Auswahl bei Verwendung einer festen Renderauflösung
-* [3D-Ansicht] Falsche diffuse Farbe beim Rendern bestimmter GLTF-Datei
+* [3D-Ansicht] Falsche diffuse Farbe beim Rendern bestimmter GLTF-Dateien
 * [3D-Ansicht] Unsichtbare Umgebung beim Wechseln von Renderern in einem bestimmten Fall
-* [3D-Ansicht] Materialien werden beim Importieren einiger .fbx-Dateien nicht korrekt erkannt
-* [3D-Ansicht] mehrmaliges Überschreiben von Materialien setzt die Kachelung auf 1 zurück
+* [3D-Ansicht] Materials werden beim Importieren einiger .fbx-Dateien nicht korrekt erkannt
+* [3D-Ansicht] Beim mehrmaligen Überschreiben von Materialien wird die Kachelung auf 1 zurückgesetzt.
 * [3D-Ansicht] Eigenschaften in der Kategorie &quot;UVs&quot; werden nicht in SBSSCN-Dateien gespeichert
-* [3D-Ansicht] &quot;Ausgaben in 3D-Ansicht zurücksetzen und anzeigen&quot; aus Diagrammen mit einer Ausgabe setzt Materialien nicht zurück
+* [3D-Ansicht] &quot;Zurücksetzen und Anzeigen von Ausgaben in der 3D-Ansicht&quot; von Grafen mit einer Ausgabe setzt Materialien nicht zurück
 * [3D-Ansicht] &quot;Rendering speichern&quot;: Das bearbeitete Bildformat bleibt nicht erhalten
 * [3D-Ansicht] Auswahl funktioniert nicht auf AMD-GPUs
-* [3D-Ansicht] Die eigenständige 3D-Szene wird nicht aktualisiert, wenn sie auf der Festplatte geändert wird
-* [3D-Ansicht] Einige Farbmaterialeigenschaften werden beim Überschreiben nicht korrekt farbverwaltet
-* [3D-Ansicht] UDIM-Texturen werden auf ein bestimmtes Gitter nicht korrekt angewendet
-* [3D-Ansicht] USD-Szene mit Material aus MaterialX wird nicht mehr korrekt gerendert
-* [Bäcker] Abstürze mit einigen Netzen
-* [Bäcker] Texturübertragung: Absturz in bkBufferViewCopy
+* [3D-Ansicht] Abgeschlossene 3D-Szenen werden nicht aktualisiert, wenn sie auf der Festplatte geändert werden
+* [3D-Ansicht] Einige Color-Material-Eigenschaften werden beim Überschreiben nicht ordnungsgemäß farbverwaltet.
+* [3D-Ansicht] UDIM-Texturen werden auf einem bestimmten Mesh nicht korrekt angewendet
+* [3D-Ansicht] USD Szene mit MaterialX-Material wird nicht mehr korrekt gerendert
+* [Baker] Absturz mit einigen Meshs
+* [Baker] Textur: Absturz in bkBufferViewCopy
 * [Cooker] Endlose Schleife im While-Schleifen-Knoten in einem Fall, der verhindert werden konnte
-* [Engine] Beenden Sie die Substance-Engine beim Schließen der Anwendung.
-* [Allgemein] Vermeiden von zufälligen Abstürzen beim Beenden der Anwendung (nur Windows)
-* [Diagramm] Funktionsdiagramm: Typweitergabe funktioniert in einigen Situationen nicht richtig
-* [Graph] Graph-Links werden gelöscht, wenn ein Bildeingabeknoten umbenannt wird
-* [Diagramm] Verknüpfungen und Pins zeigen manchmal Artefakte an
+* [Engine] Beenden des Substance von Engine beim Schließen der Anwendung
+* [Allgemein] Vermeiden Sie zufällige Absturz beim Beenden der Anwendung (nur Windows)
+* [Graf] Funktions-Graf: Typweitergabe funktioniert in einigen Situationen nicht richtig
+* [Graf] Graf-Links werden gelöscht, wenn ein Bild-Eingabeknoten umbenannt wird
+* [Graf] Verknüpfungen und Nadeln zeigen manchmal Artefakte an.
 * [Voreinstellungen] &quot;Viewport-Skalierung&quot; ist invertiert
-* [Eigenschaften] Absturz beim Ändern der Diagrammeingabe-Optimierung beim Anzeigen der Instanzparameter
+* [Eigenschaften] Absturz beim Ändern der Graf-Eingabetaste beim Anzeigen der Instanzparameter
 * [Python] PySide6-Module können nicht importiert werden (möglicher Konflikt mit der vorhandenen PySide6-Installation)
 * [Python] Bestehende PySide- und Shiboken-Module stehen im Konflikt mit Designers
 * [UI] Hover-Stil verschwindet bei Schaltflächen in bestimmten Fällen (nur Windows)
@@ -389,7 +387,7 @@ werden synchronisiert
 
 ### BEKANNTE FRAGEN
 
-* [Graph] Generierte Symbole für OpenPBR-Graphen sind ungenau
-* [3D-Ansicht] Szenen mit animierten Grundelementen werden nicht ordnungsgemäß unterstützt.
+* [Graf] Generierte Symbole für OpenPBR-Graf sind nicht korrekt
+* [3D-Ansicht] Szenen mit animierten Grundformen werden nicht ordnungsgemäß unterstützt.
 * [3D-Ansicht] Pathtracer wird nicht auf allen AMD-Grafikkarten unterstützt
 

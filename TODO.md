@@ -1,7 +1,7 @@
 ---
-source-git-commit: d52b7765f51d2f7702d9a6d1b590e24db76c7d9d
+source-git-commit: 44076f66b3e266dc57516b743f7cfe35c2ff82d1
 workflow-type: tm+mt
-source-wordcount: '243'
+source-wordcount: '259'
 ht-degree: 4%
 ---
 # TODO
@@ -41,6 +41,10 @@ ht-degree: 4%
 
 * [WIP] Aktualisierung und Abschluss der Seite &quot;Tastaturbefehle&quot;
 
+## Änderungen
+
+* Umstrukturierung [Arbeiten mit Splines](help/learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md), um Splines zu priorisieren
+
 ## Fehlerbehebungen
 
 * Größe der Symbole in [overview.md](help/getting-started/overview/overview.md) korrigieren
@@ -53,14 +57,20 @@ ht-degree: 4%
 
 ## Lernhub (`learning` Verzweigung)
 
-- Erfahren Sie, welche Blöcke das Herunterladen SBS Dateien blockieren (hier [&#x200B; gefragt](https://adobe-3di.slack.com/archives/CMF1JGMLY/p1790005804708379)).
+- Erfahren Sie, welche Blöcke das Herunterladen SBS Dateien blockieren (hier [ gefragt](https://adobe-3di.slack.com/archives/CMF1JGMLY/p1790005804708379)).
 - Erfahren Sie, wie wir Seiten live testen können, ohne öffentlich zugänglich oder in das Inhaltsverzeichnis aufgenommen zu werden
-- Optionen für die Filterung von Explorer für die Beispielliste: Microsite? ([Beispiel](https://experienceleague.adobe.com/de/tools/campaign-error-codes))
+- Optionen für die Filterung von Explorer für die Beispielliste: Microsite? ([Beispiel](https://experienceleague.adobe.com/en/tools/campaign-error-codes))
 - Musterartikel automatisieren
   - Metadaten aus Datei importieren (JSON, YAML, ...)
   - Inline-Miniaturansicht (zum Vergrößern klicken)
   - Komplexitätsmarker in Beispielelementen
 - Beispiel-Autoren SBS Validierungstool zur Verfügung stellen
 - Erwähnen Sie herunterladbare SBS aus 3D-Stockmedien (mit aktivem Abonnement)
+
+### Ergänzungen
+
+* Landingpage
+* Abschnitt &quot;Neue Funktionen&quot;
+* Abschnitt &quot;Funktionen&quot; (?)
 
 Microsite für Glossar?

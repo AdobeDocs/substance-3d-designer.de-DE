@@ -1,13 +1,11 @@
 ---
 title: Material festlegen
 description: Legen Sie die Grundfarbe, Rauheit und Metallität des Materials einer SDF-Szene fest.
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '111'
 ht-degree: 5%
-
 ---
-
 
 # Material festlegen
 
@@ -34,13 +32,13 @@ Diese Werte können dann für alle verstreuten SDF-Formen in den Ausgaben des [S
 
 >[!INFO]
 > 
-> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](../../working-with-sdf-functions.md)
+> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Eingaben
 
 |                            |                                  |
 |----------------------------|----------------------------------|
-| <b>SDF-Szene</b> *Gleitend* | Die Eingabe-SDF-Szene. |
-| <b>Grundfarbe</b> *Float3* | Der festzulegende Wert für die RGB-Grundfarbe. |
-| <b>Metalität</b> *Gleitend* | Der festzulegende Metalitätswert. |
-| <b>Raueit</b> *Gleitend* | Der festzulegende Wert für die Rauheit. |
+| <b>SDF-Szene</b> *Fließkommazahl* | Die Eingabe-SDF-Szene. |
+| <b>Grundfarbe</b> *Fließkommazahl3* | Der festzulegende Wert für die RGB-Grundfarbe. |
+| <b>Metalität</b> *Fließkommazahl* | Der festzulegende Metalitätswert. |
+| <b>Rauheit</b> *Fließkommazahl* | Der festzulegende Wert für die Rauheit. |

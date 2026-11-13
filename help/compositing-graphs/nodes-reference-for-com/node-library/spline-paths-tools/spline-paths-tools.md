@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools.html"
+breadcrumb-title: ""
 description: Greifen Sie auf Spline- und Pfadwerkzeugknoten zu, um prozedurale Muster, Kurven und organische Formen in Substance-Grafen zu erstellen.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Spline-Pfadwerkzeuge
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 5b9c9d12e2ccd76f75ec2a74815f9c68c43c06a2
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '158'
 ht-degree: 0%
-
 ---
-
 
 # Spline- und Pfadwerkzeuge
 
@@ -36,4 +34,4 @@ Sehen Sie sich diese Tutorials an, um gleich loszulegen:
 
 >[!TIP]
 >
-> Es wird empfohlen, [mit Pfad und Spline-Werkzeugen](../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md) zu arbeiten, um die Toolset optimal zu nutzen.
+> Es wird empfohlen, [mit Pfad und Spline-Werkzeugen](../../../../learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md) zu arbeiten, um die Toolset optimal zu nutzen.

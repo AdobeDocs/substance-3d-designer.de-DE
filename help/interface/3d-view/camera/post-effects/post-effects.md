@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/interface/3d-view/camera/post-effects.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view/camera/post-effects.html"
 breadcrumb-title: ""
 description: Wenden Sie Nachbearbeitungseffekte auf die Kamera der 3D-Ansicht an, um eine verbesserte Material-Vorschau und -Visualisierung zu ermöglichen.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Post-Effekte
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '726'
 ht-degree: 4%
@@ -24,7 +24,7 @@ In den Eigenschaften für die Kamera können Sie Post-Effekten das Verbessern de
 
 Diese Effekte werden intern entwickelt und sind nur für die Rasterizer- und GPU-Pathtracer [renderers](../../../../interface/3d-view/3d-renderers/3d-renderers.md) verfügbar.
 
-Alle Nachbearbeitungseffekte, die zum Zeitpunkt des Speicherns von [3D-Szene-Ressourcen](../../../../resources/3d-scene-resource/3d-scene-resource.md) oder [Szene-Statusdateien](../../../../working-with-3d-scenes/working-with-3d-scenes.md) aktiviert sind, werden als Teil des Status der Szene gespeichert.
+Alle Nachbearbeitungseffekte, die zum Zeitpunkt des Speicherns von [3D-Szene-Ressourcen](../../../../resources/3d-scene-resource/3d-scene-resource.md) oder [Szene-Statusdateien](../../../../learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md) aktiviert sind, werden als Teil des Status der Szene gespeichert.
 
 ## Ton-Mapping
 
@@ -495,7 +495,7 @@ Dadurch wirkt der Weichzeichnungseffekt gleichmäßiger verteilt.
 +++Katzenaugeneffekt
 Aktiviert den Augeneffekt der Katze in der Szene. Damit wird simuliert, wie schräg einfallendes Licht nicht auf die Scheibe einfällt, sondern in ein unebenes Oval, was zu Verzerrung führt.
 
-Dieser Effekt ist bei höheren Blendenwerten, d. h. bei niedrigeren Blendenwerten, ausgeprägter.
+Dieser Effekt ist bei höheren Blenden, d. h. bei niedrigeren F-Stopp-Werten, ausgeprägter.
 
 *Links: Wahr/Rechts: False*
 

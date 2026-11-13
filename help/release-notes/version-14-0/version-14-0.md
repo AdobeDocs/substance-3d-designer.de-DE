@@ -1,26 +1,24 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/release-notes/version-14-0.html"
-breadcrumb-title: ''
-description: Lesen Sie die Versionshinweise für Substance 3D Designer 14.0, um mehr über neue Knoten, die Diagrammnavigation und Leistungsverbesserungen zu erfahren.
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/release-notes/version-14-0.html"
+breadcrumb-title: ""
+description: Lesen Sie die Versionshinweise für Substance 3D Designer 14.0, um mehr über neue Graf, Knotennavigation und Leistungsverbesserungen zu erfahren.
 helpx_creative_field: ""
 helpx_description: Designer > Release Notes > Version 14.0
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Version 14.0
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: e540abf8ed046d72f116e9e43ae0743c5ae39c24
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1626'
 ht-degree: 0%
-
 ---
-
 
 # Version 14.0
 
-<b>Substance 3D Designer 14.0 </b> bietet verschiedene Verbesserungen der Lebensqualität (Diagrammnavigation, Leistung, ...) aber vor allem enthält es eine Menge neuer Knotenpunkte (Farbbearbeitung, Kuwahara-Filter, Histogramm-Tools, weiche Abschrägung, Richtungsabstand, ...). Weitere Informationen zu diesen Änderungen finden Sie unten.
+<b>Substance 3D Designer 14.0 </b> bietet verschiedene Verbesserungen der Lebensqualität (Navigation auf dem Graf, Leistung, ...) aber vor allem enthält es eine Menge neuer Knotenpunkte (Farbbearbeitung, Kuwahara-Filter, Histogramm-Tools, weiche Abschrägung, Richtungsabstand, ...). Weitere Informationen zu diesen Änderungen finden Sie unten.
 
 *Freigabedatum: 30. Juli 2024*
 
@@ -30,7 +28,7 @@ ht-degree: 0%
 
 Diese Version 14.0 bringt viele neue Inhalte mit den unten aufgeführten neuen Knoten:
 
-* <b>Knoten für Farbbearbeitung: </b>ein Knoten <b>(</b>[Farbe quantisieren](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/quantize-color/quantize-color.md)<b>) </b>bis<b> </b>Reduzieren Sie die Anzahl der Farben in einem Bild und extrahieren Sie eine Palette daraus, eine Familie von Werkzeugknoten, um Ihre eigene Farbpalette zu erstellen ([Ansicht](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/view-color-palette/view-color-palette.md) / [Erstellen](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/create-color-palette-16/create-color-palette-16.md) / [Ändern](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/modify-color-palette/modify-color-palette.md)<b> </b>Farbpalette) und eine, um sie mithilfe einer ID-Map auf ein anderes Bild anzuwenden ([Farbpalette anwenden](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/apply-color-palette/apply-color-palette.md)). Sie finden auch den Knoten [ID to mask grayscale](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/id-to-mask/id-to-mask.md), mit dem Sie Ihre ID-Zuordnung - berechnet durch Quantize color - in eine Graustufenmaske konvertieren können. Mit diesem vollständigen Satz von Knoten haben Sie alles, was Sie benötigen, um Stilisierungseffekte mit Farben zu erstellen.
+* <b>Knoten für Farbbearbeitung: </b>ein Knoten <b>(</b>[Farbe quantisieren](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/quantize-color/quantize-color.md)<b>) </b>bis<b> </b>Reduzieren Sie die Anzahl der Farben in einem Bild und extrahieren Sie eine Palette daraus, eine Familie von Werkzeugknoten, um Ihre eigene Farbpalette zu erstellen ([Ansicht](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/view-color-palette/view-color-palette.md) / [Erstellen](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/create-color-palette-16/create-color-palette-16.md) / [Ändern](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/modify-color-palette/modify-color-palette.md)<b> </b>Farbpalette) und eine zum Anwenden auf ein anderes Bild mithilfe einer ID-Map ([Farbpalette anwenden](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/apply-color-palette/apply-color-palette.md)). Sie finden auch den Knoten [ID to mask grayscale](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/id-to-mask/id-to-mask.md), mit dem Sie Ihren ID-Map - berechnet nach Farbquantisierung - in eine Graustufenmaske konvertieren können. Mit diesem vollständigen Satz von Knoten haben Sie alles, was Sie benötigen, um Stilisierungseffekte mit Farben zu erstellen.
 
 ![](version-14-0.resources/GIF2_2.gif){zoomable="yes"}
 
@@ -38,12 +36,12 @@ Diese Version 14.0 bringt viele neue Inhalte mit den unten aufgeführten neuen K
 
 * <b>Kuwahara-Filter</b>: Wenn du noch mehr mit der Stilisierung erreichen willst, kannst du mithilfe der [Anisotropischen Kuwahara-Farbe](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/anisotropic-kuwahara/anisotropic-kuwahara.md) / [Graustufen](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/anisotropic-kuwahara-gra/anisotropic-kuwahara-grayscale.md)-Filter einige malerische Effekte erzeugen. Im Detail wendet es eine anisotrope Richtungsunschärfe an, die den Details des Bildes entspricht. Das Ergebnis ist ein Bild, das so aussieht, als würde es in Richtung der darin enthaltenen Formen fließen.
 
-Diese Knoten (Quantize color und Anisotropic Kuwahara) werden in [diesem Tutorial](https://www.adobe.com/go/designer-tutorial-quantize_de) erläutert. Es zeigt, wie man damit Materialien stilisiert und Farben effizienter und intuitiver handhabt!
+Diese Knoten (Quantize color und Anisotropic Kuwahara) werden in [diesem Tutorial](https://www.adobe.com/go/designer-tutorial-quantize) erläutert. Es zeigt, wie Sie damit Materialien stilisieren und Farben effizienter und intuitiver handhaben können!
 
 Weitere leistungsstarke Knoten nehmen an der Party teil:
 
-* [<b>Kurvenglättung</b>](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/curvature-smooth/curvature-smooth.md): Diese neue Version unterstützt jetzt alle Kachelmodi korrekt, fügt zwei neue Ausgaben hinzu (Konvexität und Konkavität) und verbessert sowohl die Genauigkeit als auch die Leistung.
-* <b>[Histogramm equalize](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-equalize/histogram-equalize.md):</b> Dieser Knoten gleicht das Histogramm für ein Graustufenbild aus, indem Werte angepasst werden, um eine gleiche Verteilung zu erhalten. Dieser Knoten verfügt über zwei Begleit-Knoten: [Histogramm rendern](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-render/histogram-render.md), um das Histogramm des Bildes auszugeben, und [Histogramm berechnen](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-compute/histogram-compute.md)<b> </b>, um ein Histogramm als Pixelzeile zu kodieren.
+* [<b>Krümmung glatt</b>](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/curvature-smooth/curvature-smooth.md): Diese neue Kachelung unterstützt nun alle Ausgabemodi korrekt, fügt zwei neue Ausgaben hinzu (Konvexität und Konkavität) und verbessert sowohl die Genauigkeit als auch die Leistung.
+* <b>[Histogramm equalize](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-equalize/histogram-equalize.md):</b> Dieser Knoten gleicht das Histogramm für ein Graustufenbild aus, indem Werte angepasst werden, um eine Gleichverteilung zu erhalten. Dieser Knoten verfügt über zwei Begleit-Knoten: [Histogramm rendern](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-render/histogram-render.md), um das Histogramm des Bildes auszugeben, und [Histogramm berechnen](../../compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/histogram-compute/histogram-compute.md)<b> </b>, um ein Histogramm als Pixelzeile zu kodieren.
 * <b>[Weiche Abschrägung](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/bevel-smooth/bevel-smooth.md):</b> Dank dieser Vorlage können Sie einen Verlauf oder eine Flächenfarbe von den Rändern einer Maske zeichnen (nach außen, nach innen oder beides). Der Knoten [Richtungsabstand](../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/directional-distance/directional-distance.md)<b> </b> zeichnet auch einen Verlauf, jedoch in eine bestimmte Richtung.
 * <b>[Normal uncombine](../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-uncombine/normal-uncombine.md):</b> Dieser Knoten ist das Gegenteil des [Normal combine](../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-combine/normal-combine.md)-Knotens. Die Oberflächendetails, die durch einen Höhen-Map beschrieben werden, werden von einer Normalen-Map entfernt.
 
@@ -131,16 +129,16 @@ Normales Aufheben der Kombinationsfunktion
 
 ## Verbesserung der Lebensqualität
 
-* <b>Die Leistung </b> und die Reaktionsfähigkeit <b></b> bei der Arbeit an großen Projekten wurden verbessert. Das Entfernen von Knoten kann beispielsweise bis zu 75 Mal schneller sein. Die [Zeit für das Kochen](../../glossary/glossary.md) wurde auch für Diagramme, die mehrmals auf dieselbe Bitmap verweisen, verringert.
-* <b>Geerbte Parameter</b>: Wenn ein Parameter [geerbt](../../glossary/glossary.md) ist, wird jetzt der geerbte Wert angezeigt, sodass Sie den aktuell verwendeten Wert kennen, anstatt den Standardwert anzuzeigen. Weitere Informationen zur Vererbung in [dieser dedizierten Seite unserer Dokumentation](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md).
-* Die <b>Unterstützung für Trackpad</b> auf MacOS wurde vollständig überarbeitet, um natürlicher zu sein und mit anderer Software in Einklang zu stehen. Das Verschieben von Knoten über die Grenzen der [Graph-Ansicht](../../interface/the-graph-view/the-graph-view.md) hinaus wurde ebenfalls überdacht, um auf allen Betriebssystemen reibungsloser und konsistenter zu sein.
+* <b>Die Leistung </b> und die Reaktionsfähigkeit <b></b> bei der Arbeit an großen Projekten wurden verbessert. Das Entfernen von Knoten kann beispielsweise bis zu 75 Mal schneller sein. Die [Zeit für das Kochen](../../learning-tutorials/essentials/glossary/glossary.md#cooking) wurde für Graf, die mehrmals auf dieselbe Bitmap verweisen, ebenfalls verringert.
+* <b>Geerbte Parameter</b>: Wenn ein Parameter [geerbt](../../learning-tutorials/essentials/glossary/glossary.md#inheritance) ist, wird jetzt der geerbte Wert angezeigt, sodass Sie den aktuell verwendeten Wert kennen, anstatt den Standardwert anzuzeigen. Weitere Informationen zur Vererbung in [dieser speziellen Seite unserer Dokumentation](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md).
+* Die <b>Unterstützung für Trackpad</b> auf MacOS wurde vollständig überarbeitet, um natürlicher zu sein und mit anderer Software in Einklang zu stehen. Das Verschieben von Knoten über die Grenzen der [Graphansicht](../../interface/the-graph-view/the-graph-view.md) hinaus wurde ebenfalls überdacht, um auf allen Betriebssystemen reibungsloser und konsistenter zu sein.
 
-* <b>2D-Ansicht: </b>Wenn die Kachelanzeige in der [2D-Ansicht](../../interface/2d-view/2d-view.md) aktiviert ist, können Sie jetzt Werte auch für Pixel abrufen, die sich nicht auf der ursprünglichen Kachel befinden: Es hilft sehr dabei, [Sampling](../../glossary/glossary.md) und Wertübergänge zwischen Kacheln zu überprüfen.
+* <b>2D-Ansicht: </b>Wenn die gekachelte Anzeige in der [2D-Ansicht](../../interface/2d-view/2d-view.md) aktiviert ist, können Sie jetzt Werte auch für Pixel abrufen, die sich nicht in der Originalkachel befinden: Es hilft sehr dabei, [Sampling](../../learning-tutorials/essentials/glossary/glossary.md#texture-sampling) und Wertübergänge zwischen Kacheln zu überprüfen.
 
 ![2d Ansicht](version-14-0.resources/2dview.gif){width="320px" zoomable="yes"}
 
-* <b>Verlaufsumsetzung</b>: Mit dem mittleren Mausklick verschieben Sie alle [Verlaufstasten](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md) nach links oder rechts (und bewahren so die Lücken zwischen allen Tasten auf).
-* <b>Parameter</b>: um benutzerdefinierte Funktionen über Parameter einzuschleusen, können Sie jetzt das Widget &quot;Funktion bearbeiten&quot; verwenden. Es ist eine leistungsstarke Lösung zum Erstellen benutzerdefinierter Tools, bei denen Sie Parameter mithilfe eines [Substance-Funktionsdiagramms](../../function-graphs/the-function-graph/the-function-graph.md) steuern möchten.
+* <b>Verlaufsumsetzung</b>: Mit dem mittleren Mausklick verschieben Sie alle [Verlaufs-Key](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md) nach links oder rechts (und bewahren so die Lücken zwischen allen Tasten auf).
+* <b>Parameter</b>: um benutzerdefinierte Funktionen über Parameter einzuschleusen, können Sie jetzt das Widget &quot;Funktion bearbeiten&quot; verwenden. Es ist eine leistungsstarke Lösung zum Erstellen benutzerdefinierter Tools, bei denen Sie Parameter mit einem [Substance-Funktions-Graf](../../function-graphs/the-function-graph/the-function-graph.md) steuern möchten.
 
 <table>
 <tr style="border: 0;">
@@ -161,10 +159,10 @@ Normales Aufheben der Kombinationsfunktion
 
 Die Skript-API enthält vier neue Methoden:
 
-* Methoden zum Abrufen und Festlegen des Diagrammtyps eines Substance-Compositing-Diagramms: myGraph.setGraphType(&quot;newType&quot;); myGraph.getGraphType()
-* Methode zum Öffnen einer Paketressource in ihrem Editor (z. B. ein Substance-Diagramm in der Diagrammansicht): myUIManager.openResourceInEditor(myResource)
-* Methode zum Auswählen einer Paketressource im Explorer (z. B. ein Substance-Diagramm): myUIManager.setExplorerSelection(myResource)
-* Methode zum Framing eines bestimmten Knotens in der Diagrammansicht: myUIManager.focusGraphNode(myGraphViewID, myNode)
+* Methoden zum Abrufen und Festlegen des Graf-Typs eines Substance-Compositing-Grafen: myGraph.setGraphType(&quot;newType&quot;); myGraph.getGraphType()
+* Methode zum Öffnen einer Paketressource in ihrem Editor (z. B. ein Substance-Graf in der Graphansicht): myUIManager.openResourceInEditor(myResource)
+* Methode zum Auswählen einer Paketressource im Explorer (z. B. ein Substance-Graf): myUIManager.setExplorerSelection(myResource)
+* Verfahren zum Rahmen eines bestimmten Knotens in der Graphansicht: myUIManager.focusGraphNode(myGraphViewID, myNode)
 
 ## VFX-Plattformanforderungen
 
@@ -198,7 +196,7 @@ Beachten Sie, dass diese Aktualisierungen zwei wichtige Folgen haben:
 * [Inhalt] Veralteter Knoten &quot;Negate Fließkommazahl1&quot; im Substance-Funktions-Graf
 * [Inhalt] Benennen Sie &quot;Farbe quantisieren&quot; in &quot;Farbe quantisieren (einfach)&quot; um.
 * [2D-Ansichten] Zeigt Werte im Informationenbedienfeld für Pixel außerhalb des Bereichs 0-1 an.
-* [Engine]&#x200B;[Text] Neues Kerning für einige Schriftarten
+* [Engine][Text] Neues Kerning für einige Schriftarten
 * [Graf] Verbessern Sie die Invalidierungszeit bei der Bearbeitung umfangreicher Untergraph mit der In-Kontext-Edition
 * [Linker] Bitmaps in SBSASM nicht duplizieren
 * [Parameters] Fügen Sie ein neues Funktions-Widget für alle Eingabeparameter-Typen hinzu.
@@ -257,6 +255,6 @@ Beachten Sie, dass diese Aktualisierungen zwei wichtige Folgen haben:
 * [Eigenschaften] Leistungsproblem beim Bearbeiten eines mehrmals instanziierten Funktions-Grafen mit geöffneten Eigenschaften
 * [SVG] Bearbeitungen an Formen werden nicht auf gerasterte Bilder angewendet
 * [UI] Beheben einiger Fehler/Inkonsistenzen mit scrollbaren Widgets (nur Windows)
-* [UI] Inkonsistente Reihenfolge der 3D-Szenendateiformate in Import-/Exportlisten
+* [UI] Inkonsistente Reihenfolge der 3D-Szene-Dateiformate in Import-/Exportlisten
 * [UI] Fensteraktionen werden in der Benutzeroberfläche dupliziert
-* [Versionskontrolle] Das Skript &quot;perforce.py&quot; funktioniert nicht auf Python 3
+* [Versionskontrolle] Das Skript &quot;perforce.py&quot; funktioniert nicht unter Python 3

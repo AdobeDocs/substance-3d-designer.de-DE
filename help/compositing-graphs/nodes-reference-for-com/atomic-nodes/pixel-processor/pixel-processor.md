@@ -1,7 +1,7 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
 breadcrumb-title: ""
-description: Verwenden Sie den Knoten Pixelprozessor , um einzelne Pixel mit benutzerdefinierten Expressions für eine erweiterte Texturbearbeitung zu verarbeiten.
+description: Verwenden Sie den Pixelknoten, um individuelle Pixelprozessor mit benutzerdefinierten Expressions für die erweiterte Bearbeitung von Texturen zu verarbeiten.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Pixel processor
 helpx_experience_level: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Pixelprozessor
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '353'
 ht-degree: 1%
@@ -22,18 +22,18 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomknoten: Pixelprozessor](pixel-processor.resources/comp_pixelprocessor_1.png "Atomknoten: Pixelprozessor "){width="100%"}
+![Elementare Knoten: Pixelprozessor](pixel-processor.resources/comp_pixelprocessor_1.png "Elementare Knoten: Pixelprozessor"){width="100%"}
 
-<b>In:</b> Atomknoten
+<b>In:</b> Elementare Knoten
 
 </td>
 <td style="border: 0; width:66.66%; vertical-align:top" width="66.66%" valign="top">
 
-Generiert ein Bild, bei dem der Wert jedes Pixels das Ergebnis des angegebenen [Substance-Funktionsdiagramms &#x200B;](../../../../function-graphs/the-function-graph/the-function-graph.md) ist.
+Generiert ein Bild, bei dem der Wert jedes Pixels das Ergebnis des angegebenen [Substance-Funktions-Grafen ](../../../../function-graphs/the-function-graph/the-function-graph.md) ist.
 
-Mit dem Pixelprozessor können Sie eine benutzerdefinierte Funktion für jedes Pixel ausführen, das als Ausgabe zurückgegeben wird, und zwar an einer optionalen Eingabe.
+Mit dem Pixelprozessor können Sie eine benutzerdefinierte Funktion für jeden Pixel ausführen, der als Ausgabe zurückgegeben wird, und zwar an einer optionalen Eingabe.
 
-Es ist bei weitem der vielseitigste Knoten, da er es ermöglicht, jede mathematische Operation auszuführen und Ergebnisse innerhalb Ihres Diagramms zurückzugeben.
+Es ist bei weitem der vielseitigste Knoten, da er es ermöglicht, jede mathematische Operation auszuführen und Ergebnisse innerhalb Ihres Grafen zurückzugeben.
 
 </td>
 </tr>
@@ -47,32 +47,32 @@ Es ist bei weitem der vielseitigste Knoten, da er es ermöglicht, jede mathemati
 </tr>
 </table>
 
-Ähnlich wie [FX-Map](../../../../function-graphs/fxmaps/fxmaps.md) muss die interne Funktionalität eingerichtet werden, damit irgendetwas ausgeführt werden kann. Der Unterschied zwischen Pixel-Prozessor und FX-Map liegt darin, dass der Fokus nicht auf der Platzierung von Mustern liegt, da mehrere Funktionen die Form und Platzierung von Mustern steuern. Stattdessen wird für jedes Pixel eine einzige Funktion parallel ausgeführt, bei der jedes Pixel die Berechnungsergebnisse seiner Nachbarn nicht kennt.
+Ähnlich wie bei [FX-Map](../../../../function-graphs/fxmaps/fxmaps.md) muss die interne Funktionalität eingerichtet werden, damit irgendetwas ausgeführt werden kann. Der Unterschied zwischen dem Pixelprozessor und FX-Map liegt darin, dass der Fokus nicht auf der Platzierung von Mustern liegt. Mehrere Funktionen steuern die Form und Platzierung von Mustern. Stattdessen wird für jedes Pixel eine einzige Funktion parallel ausgeführt, bei der jedes Pixel die Berechnungsergebnisse seiner Nachbarn nicht kennt.
 
-Der Pixelprozessor ähnelt dem [Werteprozessor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md), der nur mit einzelnen Werten ausgeführt wird und eine gute Optimierung im Vergleich zum Pixelprozessor bietet.
+Der Pixelprozessor ähnelt dem [Wertprozessor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md), der nur mit Einzelwerten ausgeführt wird und im Vergleich zum Pixelprozessor eine gute Optimierung bieten kann.
 
-Für alle, die es gewohnt sind, [Shader](../../../../glossary/glossary.md)-Funktionen in knotenbasierten Editoren zu erstellen, sollte der Pixelprozessor eine vertraute Umgebung bieten.
+Für alle, die es gewohnt sind, [Shader](../../../../learning-tutorials/essentials/glossary/glossary.md#shader)-Funktionen in knotenbasierten Editoren zu erstellen, sollte der Pixelprozessor eine vertraute Umgebung bieten.
 
 
 >[!TIP]
 >
-> Eine mit Anmerkungen versehene Projektdatei, die die einfache Verwendung des Pixelprozessorknotens veranschaulicht, ist im Abschnitt [Beispiele für Substance-Grafiken](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) dieser Dokumentation verfügbar.
+> Eine kommentierte Projektdatei, die die einfache Verwendung des Pixelprozessor-Knotens veranschaulicht, ist im Abschnitt [Beispiel-Substance-Graf](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) dieser Dokumentation verfügbar.
 > 
-> Der Knoten [Wertprozessor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) ist ein guter Ausgangspunkt für das Erlernen von [Substance-Funktionsdiagrammen](../../../../function-graphs/the-function-graph/the-function-graph.md).
+> Der Knoten [Wertprozessor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) ist ein guter Ausgangspunkt für das Erlernen von [Substance-Grafen](../../../../function-graphs/the-function-graph/the-function-graph.md).
 > 
-> Beachten Sie auch, dass die Arbeit mit dieser Art von Graphen und die Durchführung mathematischer Operationen zwingend erforderlich ist, um alles aus diesem Knoten herauszuholen.
+> Beachten Sie außerdem, dass die Arbeit mit diesem Knotentyp und die Durchführung mathematischer Operationen zwingend erforderlich sind, um diesen Graf vollständig zu entfernen.
 > 
-> Wir empfehlen außerdem, mit dem Konzept von [UVs](../../../../glossary/glossary.md), [Textursampling](../../../../glossary/glossary.md) und Vektoren vertraut zu sein.
+> Wir empfehlen außerdem, mit dem Konzept von [UVs](../../../../learning-tutorials/essentials/glossary/glossary.md#uv), [Textur Sampling](../../../../learning-tutorials/essentials/glossary/glossary.md#texture-sampling) und Vektoren vertraut zu sein.
 
 
 ## Parameter
 
 |  |  |
 | --- | --- |
-| <b>Farbmodus</b> *Boolescher Wert* | Schaltet zwischen einem Graustufen- und einem Farbausgabebild um. |
-| <b>Pro Pixelfunktion</b> *Gleitend/Gleitend4* | [Substance-Funktionsdiagramm &#x200B;](../../../../function-graphs/the-function-graph/the-function-graph.md) wird pro Pixel im Ausgabebild ausgewertet.   Verwenden Sie den Knoten [Get Float2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md), der auf die Variable <b>$pos</b> festgelegt ist, um auf die [normalisierte](../../../../glossary/glossary.md) Position des aktuellen Pixels zuzugreifen. |
+| <b>Farbmodus</b> *Boolesche Wert* | Schaltet zwischen einem Graustufen- und einem Farbausgabebild um. |
+| <b>Pro Pixelfunktion</b> *Fließkommazahl/Fließkommazahl4* | [Graf der Substance-Funktion ](../../../../function-graphs/the-function-graph/the-function-graph.md) pro Pixel im Ausgabebild ausgewertet.   Verwenden Sie den Knoten [Get Fließkommazahl2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md), der auf die Variable <b>$pos</b> festgelegt ist, um auf die [normalisierte](../../../../learning-tutorials/essentials/glossary/glossary.md#normalization) Position des aktuellen Pixels zuzugreifen. |
 
-## Eingangsanschlüsse
+## Eingabe-Verbindungen
 
 |  |  |
 | --- | --- |

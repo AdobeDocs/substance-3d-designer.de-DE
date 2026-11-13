@@ -1,13 +1,11 @@
 ---
 title: Morph
 description: Designer > Substance-Compositing-Grafen > Knotenreferenz für Substance-Compositing-Grafen > Knotenbibliothek > SDF-Funktion > Operator > Morph
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '102'
 ht-degree: 1%
-
 ---
-
 
 # Morph
 
@@ -34,12 +32,12 @@ Gibt die lineare Interpolation zwischen einer Basis-SDF-Form und einer Ziel-SDF-
 
 >[!INFO]
 > 
-> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](../../working-with-sdf-functions.md)
+> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Eingaben
 
 |  |  |
 | :--- | :--- |
-| <b>Basis-SDF</b> *Gleitend* | Die Basis-SDF-Form. |
-| <b>Ziel-SDF</b> *Gleitend* | Die SDF-Zielform. |
-| <b>Mischfaktor</b> *Gleitend* | Der Mischfaktor, der zum Morph der Eingangsformen verwendet wird, wobei 0 die Grundform und 1 die Zielform ist. |
+| <b>Basis-SDF</b> *Fließkommazahl* | Die Basis-SDF-Form. |
+| <b>Ziel-SDF</b> *Fließkommazahl* | Die SDF-Zielform. |
+| <b>Mischfaktor</b> *Fließkommazahl* | Der Mischfaktor, der zum Morph der Eingangsformen verwendet wird, wobei 0 die Grundform und 1 die Zielform ist. |

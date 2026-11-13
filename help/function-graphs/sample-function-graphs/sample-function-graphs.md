@@ -1,44 +1,27 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/function-graphs/sample-function-graphs.html"
-breadcrumb-title: ''
-description: Entdecke Funktionsdiagramme in Substance 3D Designer, um erweiterte Techniken und Best Practices zu lernen.
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/function-graphs/sample-function-graphs.html"
+breadcrumb-title: ""
+description: Entdecken Sie Beispiel-Grafen für Funktionen in Substance 3D Designer , um erweiterte Techniken und Best Practices zu erlernen.
 helpx_creative_field: ""
 helpx_description: Designer > Function graphs > Sample function graphs
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
-title: Funktionsdiagramme mit Beispielen
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 81c39001686736d41614fd59247d53e6d8438def
+title: Beispiel für Funktions-Graf
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 086466bd981890770ccb8158433c58ce6706eaaa
 workflow-type: tm+mt
-source-wordcount: '102'
-ht-degree: 5%
-
+source-wordcount: '57'
+ht-degree: 10%
 ---
 
-
-# Funktionsdiagramme mit Beispielen
+# Beispiel für Funktions-Graf
 
 ## Überblick
 
-Auf dieser Seite werden die [Substance 3D Designer](https://www.adobe.com/de/products/substance3d-designer.html)-Beispieldateien aufgelistet, die heruntergeladen werden können. Diese Projekte enthalten mit Anmerkungen versehene Diagramme, die grundlegende Werkzeuge und Konzepte von [Funktionsdiagrammen](../../function-graphs/function-graphs.md) darstellen.
+Auf dieser Seite werden die [Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html)-Beispieldateien aufgelistet, die heruntergeladen werden können. Diese Projekte enthalten Grafen mit Anmerkungen, die grundlegende Tools und Konzepte von [Funktions-Grafen](../../function-graphs/function-graphs.md) darstellen.
 
 <table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
-## Funktionen in Substance Compositing-Graphen
-
-Dieses Projekt dient als allgemeine Einführung in Funktionsdiagramme und wie sie verwendet werden können, um das Steuerelement zu erweitern, das Sie für Ihre Knotenparameter in [Substance Compositing Graphs](../../compositing-graphs/substance-compositing-graphs.md) haben.
-
-[![Symbol für Beispieldatei für Funktionsdiagramm für Substance](sample-function-graphs.resources/sbs-1.png){width="64px"}](https://shared-assets.adobe.com/link/c5aa6fa1-b72e-488b-60b2-eda2c85e5515)
-
-</td>
-<td style="border: 0;" valign="top">
-
-![](sample-function-graphs.resources/demo-functions.png){width="512px"}
-
-</td>
-</tr>
+{{sample-functions-in-sbs-Grafen}}
 </table>

@@ -1,13 +1,11 @@
 ---
 title: Muschel
 description: Designer > Substance-Compositing-Graf > Knotenreferenz für Substance-Compositing-Graf > Knotenbibliothek > SDF-Funktion > Operator > Shell
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: 3f5ca55e459e04f5b81755565c6f674dbc3c845c
 workflow-type: tm+mt
 source-wordcount: '84'
 ht-degree: 4%
-
 ---
-
 
 # Muschel
 
@@ -34,11 +32,11 @@ Lässt eine SDF-Form leer, mit anpassbarer Thickness für die resultierende Hül
 
 >[!INFO]
 > 
-> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](../../working-with-sdf-functions.md)
+> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Eingaben
 
 |  |  |
 | :--- | :--- |
-| <b>SDF</b> *Gleitend* | Die Eingabe-SDF-Form. |
-| <b>Thickness</b> *Gleitend* | Die Thickness der Schale, sowohl nach innen als auch nach außen aufgetragen.<br>Die Shell wird abgerundet, wenn die Thickness erhöht wird.<br><br><i>Standard: 0,02</i> |
+| <b>SDF</b> *Fließkommazahl* | Die Eingabe-SDF-Form. |
+| <b>Thickness</b> *Fließkommazahl* | Die Thickness der Schale, sowohl nach innen als auch nach außen aufgetragen.<br>Die Shell wird abgerundet, wenn die Thickness erhöht wird.<br><br><i>Standard: 0,02</i> |
