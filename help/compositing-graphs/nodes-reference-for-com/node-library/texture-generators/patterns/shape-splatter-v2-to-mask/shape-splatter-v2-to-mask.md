@@ -38,7 +38,7 @@ Berechnet eine Maske aus einer Auswahl von Formen, die vom [Shape-Splatter v2](.
 
 >[!TIP]
 > 
-> Das [**-Material &quot;Rusty bolts&quot;**, Beispiel ](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md#material-sample), ist verfügbar, um mit Shape-Splatter v2-Knoten zu beginnen.
+> Das [**-Material &quot;Rusty bolts&quot;**, Beispiel &#x200B;](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md#material-sample), ist verfügbar, um mit Shape-Splatter v2-Knoten zu beginnen.
 > 
 > Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](../../../../../../learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
 

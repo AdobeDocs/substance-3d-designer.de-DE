@@ -52,7 +52,7 @@ Wenn Sie die neuen 3D-Renderer (Rasterprogramm und GPU-Pathtracer) verwenden, is
 ![(tick)](3d-view-issues.resources/check.svg) **Empfohlene Schritte**
 
 Die in der 3D-Ansicht verfügbare Tessellation-Technik, die Mesh unterteilt, um bei der Verwendung von Versatz mehr Details anzubieten, umfasst einen Vorbereitungsschritt, der unabhängig von der tatsächlich angewendeten Tessellation ausgeführt wird.
-Der [Tipp in diesem Abschnitt ](../../interface/3d-view/displacement/displacement.md#per-mesh) behebt das Leistungsproblem, indem der Tessellation-Prozess für `Mesh` Objekte in der Szene deaktiviert wird.
+Der [Tipp in diesem Abschnitt &#x200B;](../../interface/3d-view/displacement/displacement.md#per-mesh) behebt das Leistungsproblem, indem der Tessellation-Prozess für `Mesh` Objekte in der Szene deaktiviert wird.
 
 ## 3D-Objekt ist flach
 
@@ -104,7 +104,7 @@ Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) hat unsere n
 
 Zu den unterstützten GPUs gehören die NVIDIA RTX 20-Serie (Turing) oder höher gemäß den [Systemanforderungen von Designer](../../getting-started/system-requirements/system-requirements.md).
 
-Sie können den OpenGL-Renderer standardmäßig weiterhin verwenden, indem Sie die Option [neu in den Projekteinstellungen ](../../interface/preferences-window/project-settings/project-settings.md) verwenden:
+Sie können den OpenGL-Renderer standardmäßig weiterhin verwenden, indem Sie die Option [neu in den Projekteinstellungen &#x200B;](../../interface/preferences-window/project-settings/project-settings.md) verwenden:
 
 1. Gehen Sie zu Bearbeiten > Voreinstellungen > Projekte .
 2. Die letzte Projektdatei in der Liste auswählen
@@ -242,7 +242,7 @@ Designer wendet keine Standardskala und -abweichung an, es sei denn, sie werden 
 
 Für Szenen, die vor einiger Zeit in USD exportiert wurden: Exportieren Sie die Szene erneut mit einer aktuellen Version von USD, die die erforderlichen Daten enthält. Achten Sie auf Eigenschaften im Zusammenhang mit der normalen Skalierung und der Voreinstellung, sofern vorhanden, die von der Software abhängen, die zum Exportieren der Szene verwendet wird.
 
-Wenn [ ein Material ](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) überschreibt, verarbeitet Designer den Mesh und berechnet alle fehlenden Daten, die sich auf seine Normalen, Tangenten und Binormalitäten beziehen. Wenn Designers Standardskalierung und -abweichung zufällig mit den für den Mesh erforderlichen übereinstimmen, sieht der Mesh richtig aus, wenn er überschrieben wird.
+Wenn [&#x200B; ein Material &#x200B;](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) überschreibt, verarbeitet Designer den Mesh und berechnet alle fehlenden Daten, die sich auf seine Normalen, Tangenten und Binormalitäten beziehen. Wenn Designers Standardskalierung und -abweichung zufällig mit den für den Mesh erforderlichen übereinstimmen, sieht der Mesh richtig aus, wenn er überschrieben wird.
 
 ## Absturz beim Starten der 3D-Ansicht
 
