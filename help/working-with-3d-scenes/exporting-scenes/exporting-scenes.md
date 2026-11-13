@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/working-with-3d-scenes/exporting-scenes.html"
+helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/working-with-3d-scenes/exporting-scenes.html"
 breadcrumb-title: ""
 description: Exportieren Sie 3D-Szenen mit allen Bearbeitungen, die in Designer vorgenommen wurden, indem Sie die Aktion Szene exportieren im Menü 3D-Ansicht Szene verwenden.
 helpx_creative_field: ""
