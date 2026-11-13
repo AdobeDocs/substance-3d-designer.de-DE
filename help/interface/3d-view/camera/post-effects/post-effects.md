@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Post-Effekte
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '726'
 ht-degree: 4%
@@ -495,7 +495,7 @@ Dadurch wirkt der Weichzeichnungseffekt gleichmäßiger verteilt.
 +++Katzenaugeneffekt
 Aktiviert den Augeneffekt der Katze in der Szene. Damit wird simuliert, wie schräg einfallendes Licht nicht auf die Scheibe einfällt, sondern in ein unebenes Oval, was zu Verzerrung führt.
 
-Dieser Effekt ist bei höheren Blendenwerten, d. h. bei niedrigeren Blendenwerten, ausgeprägter.
+Dieser Effekt ist bei höheren Blenden, d. h. bei niedrigeren F-Stopp-Werten, ausgeprägter.
 
 *Links: Wahr/Rechts: False*
 

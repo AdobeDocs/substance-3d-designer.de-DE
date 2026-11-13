@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Überblenden
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '329'
 ht-degree: 8%
@@ -62,17 +62,17 @@ Die Funktionalität ähnelt der von zwei Ebenen übereinander in [Substance 3D P
 | <b>Alpha-Überblendung</b> *Ganzzahl* [Statisch](../../../../glossary/glossary.md) | Legt das Füllverhalten fest, wenn Farbeingaben Alphakanal aufweisen:<ul data-preserve-html="true"> <li data-preserve-html="true">Quelle Alpha verwenden</li> <li data-preserve-html="true">Alpha ignorieren</li> <li data-preserve-html="true">Gerade Alpha-Überblendung</li> <li data-preserve-html="true">Vormultiplizierte Alpha-Überblendung</li> </ul> |
 | <b>Zuschneidebereich</b> *Fließkommazahl4* [Statisch](../../../../glossary/glossary.md) | Legen Sie einen benutzerdefinierten Zuschneidebereich fest, der sich wie eine zusätzliche Deckkraftmaske verhält. Jeder zugeschnittene Bereich zeigt nur den Hintergrund. |
 
-## Eingangsanschlüsse
+## Eingabe-Verbindungen
 
 |  |  |
 | --- | --- |
-| <b>Vordergrund</b> *Graustufen/Farbe* | Obere oder Vordergrundebene des Mischvorgangs. |
+| <b>Vordergrund</b> *Graustufen/Farbe* | Obere oder Vordergrundebene der Überblendung. |
 | <b>Hintergrund</b> *Graustufen/Farbe* PRIMÄR | Untere oder Hintergrundebene des Mischvorgangs. |
 | <b>Deckkraft</b> *Graustufen* | Optionale Alpha-Masken-Eingabe. |
 
 >[!IMPORTANT]
 >
-> Mischknoten verfügen über dynamische Eingänge, die je nach Ihren Verbindungen zwischen Graustufen und Farbe wechseln.<b> Ein Überblendknoten kann nur zwei Eingaben desselben Typs überblenden</b>.
+> Verbindungsknoten verfügen über dynamische Eingänge, die je nach Überblendung zwischen Graustufen und Farbeinstellungen wechseln.<b> Ein Überblendung-Knoten kann nur zwei Eingaben desselben Typs überblenden.</b>
 > 
 > Wenn Sie eine Farb- und Graustufeneingabe mit dem Vorder- und Hintergrund verbinden, wird eine gestrichelte rote Verbindungslinie angezeigt, was einen Berechnungsfehler bedeutet.
 > 

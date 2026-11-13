@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/release-notes/version-13-0.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Lesen Sie die Versionshinweise für Substance 3D Designer 13.0, um mehr über die neuen Knoten, Substance Engine 9.0 und Portalknoten zu erfahren.
 helpx_creative_field: ""
 helpx_description: Designer > Release Notes > Version 13.0
@@ -8,21 +8,19 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Version 13.0
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: e540abf8ed046d72f116e9e43ae0743c5ae39c24
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1671'
 ht-degree: 2%
-
 ---
-
 
 # Version 13.0
 
-Diese Version 13.0.0 von Substance 3D Designer bringt viel Liebe zu Materialkünstlern mit einer riesigen Anzahl neuer Knoten, dem Substance Engine 9.0, das zum ersten Mal Schleifen einführt und eine großartige Ergänzung der Grafik darstellt: den Portalknoten an. Und um mehr Benutzern gefallen zu können, stellen wir einen brandneuen Startbildschirm vor und bieten zusätzliche Sprachen an.
+Diese Version 13.0.0 von Substance 3D Designer bringt viel Liebe zu Material-Künstlern, mit einer großen Anzahl von neuen Knoten, das Substance Engine 9.0 Einführung von Loops zum ersten Mal und mit einer großartigen Ergänzung des Grafen: den Portalknoten an. Und um mehr Benutzern gefallen zu können, stellen wir einen brandneuen Startbildschirm vor und bieten zusätzliche Sprachen an.
 
-Wie bereits in der Vorgängerversion erwähnt, unterstützt diese Version keine Substance-Modellgrafiken mehr: Das bedeutet, dass Sie solche Diagramme nicht mehr in Designer öffnen, bearbeiten oder exportieren können. Alle Gründe, warum wir diese Entscheidung getroffen haben, finden Sie in diesem [Beitrag](https://community.adobe.com/t5/substance-3d-designer-discussions/substance-model-graphs-end-of-life/td-p/13693731) in unserem Community-Forum.
+Wie in der vorherigen Version erwähnt, unterstützt diese Version keine Substance-Modellgrafiken mehr: Das bedeutet, dass Sie solche Graf nicht mehr in Designer öffnen, bearbeiten oder exportieren können. Alle Gründe, warum wir diese Entscheidung getroffen haben, finden Sie in diesem [Beitrag](https://community.adobe.com/t5/substance-3d-designer-discussions/substance-model-graphs-end-of-life/td-p/13693731) in unserem Community-Forum.
 
 *Freigabedatum: 6. Juni 2023*
 
@@ -94,7 +92,7 @@ Wir bieten auch Tools an, mit denen Sie Ihre Splines nachbearbeiten und optimier
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![2D-Spline-Transformation](version-13-0.resources/Spline2DTransform-Demo1.gif "2D-Spline-Transformation")
+![Spline 2D Transformieren](version-13-0.resources/Spline2DTransform-Demo1.gif "Spline 2D Transformieren")
 
 </td>
 <td style="border: 0;" valign="top">
@@ -238,7 +236,7 @@ Zur Erinnerung: Wenn Sie die Sprache in Designer ändern möchten, gehen Sie ein
 
 ### Hinzugefügt
 
-* [Graph] Portal-Knoten
+* [Graf] Portalknoten
 * [Onboarding] Neuer Startbildschirm
 * [Inhalt] Spline-Knoten (kubisch)
 * [Inhalt] Spline-Knoten (Poly Quadratic)
@@ -249,7 +247,7 @@ Zur Erinnerung: Wenn Sie die Sprache in Designer ändern möchten, gehen Sie ein
 * [Inhalt] Spline-Append-Knoten
 * [Inhalt] Spline-Auswahlknoten
 * [Inhalt] Knoten &quot;Spline Merge-Liste&quot;
-* [Inhalt] 2D-Spline-Transformationsknoten
+* [Inhalt] 2D-Spline-Transformieren Knoten
 * [Inhalt] Spline-Warp-Knoten
 * [Inhalt] Spline-Beispiel-Height-Knoten
 * [Inhalt] Spline-Beispiel-Thickness
@@ -261,54 +259,54 @@ Zur Erinnerung: Wenn Sie die Sprache in Designer ändern möchten, gehen Sie ein
 * [Inhalt] Spline Bridge Mapper-Farbknoten
 * [Inhalt] Spline Bridge Mapper Graustufen-Knoten
 * [Inhalt] Spline-Flow-Mapper-Knoten
-* Knoten &quot;UV-Mapper-Farbe&quot; [Inhalt]
-* [Inhalt] Knoten &quot;UV Mapper Graustufen&quot;
+* UV-Zuordnungs-Farbknoten [Inhalt]
+* [Inhalt] Knoten &quot;UV Mapper Grayscale&quot;
 * [Inhalt] Knoten &quot;Pfade zu Splines&quot;
 * [Inhalt] Knoten &quot;Masken zu Pfaden&quot;
-* [Content] Paths 2D Transform node
+* [Content] Paths 2D Transformieren Nodenode
 * [Inhalt] Knoten &quot;Pfade Polygon&quot;
 * [Inhalt] Knoten &quot;Pfade in Vorschau anzeigen&quot;
 * [Inhalt] Knoten &quot;Pfade verformen&quot;
 * [Inhalt] Pfade Knoten auswählen
-* [Inhalt] Knoten &quot;Pfade, Scheitelpunkt&quot;
-* [Inhalt] Pfade Vertex Prozessor Einfacher Knoten
-* [Inhalt] Knoten &quot;Quad Transform on Path&quot;
-* [Inhalt] Raytraced Ambient-Verdeckung v2
+* [Inhalt] Pfade Scheitelpunkt Prozessorknoten
+* [Content] Paths Scheitelpunkt Processor Simple node
+* [Inhalt] Quad Transformieren auf Pfad-Node
+* [Inhalt] Raytraced Ambient occlusion v2
 * [Inhalt] Raytraced Bent Normal v2
 * [Inhalt] Raytraced Shadows v2
 * [Engine] Update auf Version 9
-* [Engine] Schleifenknoten in Funktionsdiagrammen
+* [Engine] Schleifenknoten in Funktions-Grafen
 * [Engine] Hinzufügen des Volltonmodus zum Verlauf
-* [Engine] Atomic pow() node in Function Graph
+* [Engine] Atomic pow() node im Function Graf
 * [Engine] Hinzufügen von Optionen zum Einschließen von Rändern (Klemmen an Kante/Wiederholen) im Knoten Sampler
-* [Engine] Nächstliegendes Sampling im Knoten &quot;Verformen&quot; und &quot;Richtungsverkrümmung&quot;
+* [Engine] Nächstliegendes Sampling im Knoten &quot;Verformen und Richtungsverzerrung&quot;
 * [Engine] Hinzufügen eines &quot;Punch-Through-Alpha&quot;-Modus zum Scharfzeichnungsfilter für Farbeingaben
 * [Engine] FxMap: Halbkugelmorphlet
-* [Engine] Atomic Get/Set-Vorgänge in Funktionsdiagrammen
-* [Engine] Funktionen: genaue Funktion von log/log2/exp, 2pow verwenden - Vereinheitlichen Sie Funktionen zwischen Herd und Engine
-* [Engine] Hinzufügen eines Parameters &quot;Intensitätsversatz&quot; zum Filter &quot;Richtungsverkrümmung&quot;
-* [API] Unterstützung der Vorgabenverwaltung für Compositing-Graphen
-* [Funktionen] Ändern des Eingabenamens für Funktionen atomare Knoten
+* [Engine] Atomic Get/Set-Vorgänge in Funktions-Grafen
+* [Engine] Funktionen: Verwenden Sie die genaue Funktion von log/log2/exp, 2pow - Vereinheitlichen Sie die Funktionen zwischen Herd und Engine
+* [Engine] Hinzufügen eines Parameters &quot;Intensitätsversatz&quot; zum Filter &quot;Richtungsverzerrung&quot;
+* [API] Unterstützung der Vorgabenverwaltung für Compositing-Graf
+* [Functions] Ändern des Eingabenamens für Funktions-elementare Knoten
 * [Lokalisierung] Portugiesisch (Brasilien), Italienisch (Italien) und Spanisch (Spanien) hinzufügen
 * [Lokalisierung] Respektregel &quot;Sprache (Land)&quot; in der Liste der Sprachen
-* [Vorgaben] Deaktivieren der Bereiche &quot;Vorschau&quot; und &quot;Vorgaben&quot; in den Diagrammeigenschaften bei Verwendung der kontextbezogenen Bearbeitung
-* [Substance-Modelldiagramm] Ende der Unterstützung für Substance-Modelldiagramme
+* [Vorgaben] Deaktivieren der Bereiche &quot;Vorschau&quot; und &quot;Vorgaben&quot; in den Graf-Eigenschaften bei Verwendung der kontextbezogenen Bearbeitung
+* [Substance-Graf] Ende der Unterstützung für Substance-Graf
 
 ### Fehlerbehebungen
 
-* [3D-Ansicht] Anzeige langer Zeichenfolgen in der Szenenstatistik ist abgeschnitten (nur macOS)
+* [3D-Ansicht] Anzeige langer Zeichenfolgen in der Szene-Statistik ist abgeschnitten (nur macOS)
 * [API] Das Modul &quot;structure::structure&quot; ist weiterhin in der API-Referenz enthalten.
-* [API] Punktknoten in MDL-Graphen haben keine Definition und keine Eigenschaften
-* [API] Falsches Verhalten beim Festlegen des Parameters von Funktionsknoten
+* [API] Punktknoten in MDL-Diagrammen haben keine Definition und keine Eigenschaften
+* [API] Falsches Verhalten beim Festlegen des Parameters für Funktionsknoten
 * [Content] 3D Voronoi und 3D Voronoi Fractal Nodes erzeugen eine Kochwarnung
-* [Engine] Der Parameter &quot;Offset der Intensitätszuordnung&quot; hat keine Auswirkungen auf Graustufendaten in der SSE2-Engine
-* [Explorer] Graph i/o kann gelöscht werden.
-* [Graph] Bitmap wird ignoriert, wenn sie in Instanzen verwendet wird
-* [Graph] Falsche Punktknotenposition beim Erstellen eines Knotens aus einem Knoten
-* [Graph] Falscher Fokus im Dialogfeld &quot;Parameter verfügbar machen&quot; bei Verwendung der Eingabetaste
-* [Graph] Falsches Ergebnis beim Histogrammscan mit Bitmap bei der Kontextbearbeitung
+* [Engine] Der Parameter &quot;Offset der Intensitätszuordnung&quot; hat keine Auswirkungen auf Graustufendaten im SSE2-Engine
+* [Explorer] Graf-E/A kann gelöscht werden.
+* [Graf] Bitmap wird ignoriert, wenn sie in Instanzen verwendet wird
+* [Graf] Falsche Punktknotenposition beim Erstellen eines Knotens von einem Knoten
+* [Graf] Falscher Fokus im Dialogfeld &quot;Parameter Gelegt&quot; bei Verwendung der Eingabetaste
+* [Graf] Falsches Ergebnis beim Histogrammscan mit Bitmap bei der Kontextbearbeitung
 * [Lokalisierung] Beheben verschiedener Schnittprobleme
-* [Parameter] Absturz beim Löschen eines Eingabeparameters
-* [Publish] Grafiken in Ordnern werden in den Stammordner im veröffentlichten Paket verschoben
-* [Resources] Absturz beim Aktualisieren einer geladenen Ressource auf dem Datenträger
+* [Parameters] Absturz beim Löschen eines Eingabeparameters
+* [Publish] Graf in Ordnern werden in den Stammordner des veröffentlichten Pakets verschoben
+* [Resources] Absturz beim Aktualisieren einer geladenen Ressource auf der Festplatte
 * [VisibleIf] Beheben von Regressionen in der Bewertung der bedingten Sichtbarkeit

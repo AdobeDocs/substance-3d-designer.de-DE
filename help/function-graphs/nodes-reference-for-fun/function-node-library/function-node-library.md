@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/function-node-library.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Greifen Sie auf vorgefertigte Substance-Funktions-Grafen als Instanzknoten zu, um Arbeitsabläufe zu beschleunigen und Funktionen zu verbessern.
 helpx_creative_field: ""
 helpx_description: Designer > Function graphs > Nodes reference for function graphs > Function node library
@@ -8,19 +8,17 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Funktionsknoten Library
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '689'
 ht-degree: 6%
-
 ---
-
 
 # Funktionsknoten Library
 
-Zusätzlich zu [Atomknoten](../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/atomic-function-nodes.md) bietet Designer auch vorgefertigte Substance-Funktionsdiagramme als Instanzknoten an. Sie bieten viele Werkzeuge, um den Arbeitsablauf zu beschleunigen und mehr Funktionen für die Arbeit mit Vektoren oder Farben, die Neuzuordnung von Werten, die Durchführung erweiterter Algebra, ...
+Zusätzlich zu [elementaren Knoten](../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/atomic-function-nodes.md) bietet Designer auch vorkonfigurierte Substance-Grafen als Instanzknoten an. Sie bieten viele Werkzeuge, um den Arbeitsablauf zu beschleunigen und mehr Funktionen für die Arbeit mit Vektoren oder Farben, die Neuzuordnung von Werten, die Durchführung erweiterter Algebra, ...
 
 Diese Werkzeuge sind in mehrere Kategorien unterteilt:
 
@@ -141,13 +139,13 @@ Mit diesen Knoten können Sie SDF-Funktionen erstellen, die zum Generieren von 3
 
 [Festlegen der Farbe](function-nodes-sdf-functions/sdf-functions-material/set-color/set-color.md)
 
-[Materialkennung festlegen](function-nodes-sdf-functions/sdf-functions-material/set-id/set-id.md)
+[Material-ID festlegen](function-nodes-sdf-functions/sdf-functions-material/set-id/set-id.md)
 
 [Material festlegen](function-nodes-sdf-functions/sdf-functions-material/set-material/set-material.md)
 
 [Metallität einstellen](function-nodes-sdf-functions/sdf-functions-material/set-metalness/set-metalness.md)
 
-[Festlegen der Raueit](function-nodes-sdf-functions/sdf-functions-material/set-roughness/set-roughness.md)
+[Rauheit festlegen](function-nodes-sdf-functions/sdf-functions-material/set-roughness/set-roughness.md)
 
 </td>
 </tr>
@@ -368,7 +366,7 @@ RGB Helligkeit Hexcone
 
 RGB Helligkeit Luma Rec.601
 
-RGB Luminanzluma Rec.709
+RGB Helligkeit luma Rec.709
 
 RGB-Sättigung HSI
 
@@ -583,13 +581,13 @@ Ganzzahl 4 Eingänge umschalten
 
 Ganzzahl 8 Eingänge umschalten
 
-Ganzzahl2 2 Eingänge umschalten
+Ganzzahl2 2 Eingänge schalten
 
 Ganzzahl2 4 Eingänge umschalten
 
 Ganzzahl2 8 Eingänge umschalten
 
-Schalter Integer3 2 Eingänge
+Ganzzahl3 2 Eingänge umschalten
 
 Ganzzahl3 4 Eingänge umschalten
 
@@ -597,7 +595,7 @@ Ganzzahl3 8 Eingänge umschalten
 
 Ganzzahl4 2 Eingänge wechseln
 
-Ganzzahl4 4 Eingänge umschalten
+Ganzzahl4 4 Eingänge schalten
 
 Ganzzahl4 8 Eingänge umschalten
 

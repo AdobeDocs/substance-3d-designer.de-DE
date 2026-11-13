@@ -1,13 +1,11 @@
 ---
 title: Zylinder 2 Punkte
 description: Designer > Substance-Compositing-Graf > Knotenreferenz für Substance-Compositing-Graf > Knotenbibliothek > SDF-Funktion > Primitiv > Zylinder 2 Punkte
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '133'
 ht-degree: 1%
-
 ---
-
 
 # Zylinder 2 Punkte
 
@@ -40,7 +38,7 @@ Eine SDF-Funktion für einen Zylinder mit einstellbarem Radius, der durch die La
 
 |  |  |
 | :--- | :--- |
-| <b>Start</b> *Float3* | Die Position der Startdiskette des Zylinders.<br><br><i>Standard: (0, 0, 0)</i> |
-| <b>Ende</b> *Float3* | Die Position der Endscheibe des Zylinders.<br><br><i>Standard: (0, 0, 1)</i> |
-| <b>Radius</b> *Gleitend* | Der Radius des Zylinders.<br><br><i>Standard: 0,25</i> |
-| <b>P</b> *Float3* | Die transformieren Position des Welt-Raums. Verwenden Sie diese Eingabe, um zusätzliche Transformationen mit den Knoten <b>Offset P</b> und <b>Rotate P</b> anzuwenden.<br><br><i>Standard: Die nicht transformierte Weltraumposition.</i> |
+| <b>Start</b> *Fließkommazahl3* | Die Position der Startdiskette des Zylinders.<br><br><i>Standard: (0, 0, 0)</i> |
+| <b>Ende</b> *Fließkommazahl3* | Die Position der Endscheibe des Zylinders.<br><br><i>Standard: (0, 0, 1)</i> |
+| <b>Radius</b> *Fließkommazahl* | Der Radius des Zylinders.<br><br><i>Standard: 0,25</i> |
+| <b>P</b> *Fließkommazahl3* | Die transformieren Position des Welt-Raums. Verwenden Sie diese Eingabe, um zusätzliche Transformationen mit den Knoten <b>Offset P</b> und <b>Rotate P</b> anzuwenden.<br><br><i>Standard: Die Position des nicht transformierten Welt-Raums.</i> |

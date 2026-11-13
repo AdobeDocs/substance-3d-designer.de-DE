@@ -10,7 +10,7 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -75,13 +75,13 @@ Sie können den Knoten entweder von Grund auf neu erstellen oder indem Sie eine 
 | --- | --- |
 | <b>Farbmodus</b> *Boolesche Wert* | Bestimmt den Ausgabetyp des Knotens, der entweder in Farbe oder in Graustufen zurückgegeben wird. |
 | <b>Hintergrundfarbe</b> *Farbe/Graustufen* | Legt die Hintergrundfarbe des Ausgabebilds fest, die für Bereiche verwendet werden soll, die nicht von einer Vektorform abgedeckt sind.   *Wird von der Eingabe &quot;[Hintergrund](#inputs)&quot; überschrieben, wenn diese Eingabe verbunden ist.* |
-| <b>PKG-Ressourcenpfad</b> *Zeichenfolge* | Pfad zur [SVG-Ressource](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md), auf die vom Knoten verwiesen wird.   Es wird empfohlen, eine Ressource nicht manuell einzugeben, sondern entweder aus dem Explorer zu kopieren und in das Parametertextfeld einzufügen, oder eine Bitmapressource direkt aus dem [Explorer](../../../../interface/the-explorer-window/the-explorer-window.md) auf den SVG-Knoten im Diagramm zu ziehen. |
+| <b>PKG-Ressourcenpfad</b> *Zeichenfolge* | Pfad zur [SVG-Ressource](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md), auf die vom Knoten verwiesen wird.   Es wird empfohlen, keine manuelle Eingabe vorzunehmen, sondern entweder eine Ressource vom Explorer zu kopieren und in das Parametertextfeld einzufügen, oder eine Bitmapressource direkt vom [Explorer](../../../../interface/the-explorer-window/the-explorer-window.md) auf den SVG-Knoten im Graf zu ziehen und abzulegen. |
 
 ## Werkzeuge zur Vektorbearbeitung.
 
 Vektorformen können in Designer bearbeitet werden. Weitere Informationen zu den Bearbeitungswerkzeugen in [diesem Abschnitt](../../../../resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md).
 
-## Eingangsanschlüsse
+## Eingabe-Verbindungen
 
 |  |  |
 | --- | --- |

@@ -1,15 +1,13 @@
 ---
-title: Materialkennung festlegen
+title: Material-ID festlegen
 description: Legen Sie die Material-ID einer SDF-Szene fest.
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '88'
 ht-degree: 2%
-
 ---
 
-
-# Materialkennung festlegen
+# Material-ID festlegen
 
 <table>
 <tr style="border: 0;">
@@ -40,8 +38,8 @@ Dieser Wert kann dann für alle verstreuten SDF-Formen in der *Splatter UVW*-Aus
 
 |                          |                        |
 |--------------------------|------------------------|
-| <b>SDF-Szene</b> *Gleitend* | Die Eingabe-SDF-Szene. |
-| <b>ID</b> *Integer* | Die festzulegende Ganzzahlen-ID. |
+| <b>SDF-Szene</b> *Fließkommazahl* | Die Eingabe-SDF-Szene. |
+| <b>ID</b> *Ganzzahl* | Die festzulegende Ganzzahlen-ID. |
 
 
 

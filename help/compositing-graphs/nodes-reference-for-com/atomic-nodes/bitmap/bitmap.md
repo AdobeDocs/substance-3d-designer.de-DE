@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Bitmap
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '456'
 ht-degree: 0%
@@ -70,7 +70,7 @@ Sie können den Knoten entweder von Grund auf neu erstellen oder eine [Bitmap](.
 | --- | --- |
 | <b>Farbmodus</b> *Boolesche Wert* | Bestimmt den Ausgabetyp des Knotens, der entweder in Farbe oder in Graustufen zurückgegeben wird. |
 | <b>PKG-Ressourcenpfad</b> *Zeichenfolge* | Pfad zur [Bitmapressource](../../../../resources/bitmap-resource/bitmap-resource.md), auf die vom Knoten verwiesen wird.   Es wird empfohlen, eine Ressource nicht manuell einzugeben, sondern entweder vom Explorer zu kopieren und in das Parametertextfeld einzufügen, oder eine Bitmapressource direkt vom [Explorer](../../../../interface/the-explorer-window/the-explorer-window.md) auf den Bitmapknoten im Graf zu ziehen und abzulegen. |
-| <b>Methode zur Größenänderung</b> *Ganzzahl* | Die Neuberechnungsmethode für das Hoch- oder Herunterskalieren einer Bitmap:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Ruhige Dehnung:</i> Wenden Sie [bilineare Filter](../../../../glossary/glossary.md) an, um die Quellpixel des gedehnten Bildes zu interpolieren.</li> <li data-preserve-html="true"><i>Nächste Dehnung:</i> Dehnen Sie das Bild und verwenden Sie die Farbe des nächstgelegenen Quellpixel so, wie sie ist.</li> </ul> |
+| <b>Methode zur Größenänderung</b> *Ganzzahl* | Die Neuberechnungsmethode für das Hoch- oder Herunterskalieren einer Bitmap:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Nahtlos gedehnt:</i> Wenden Sie [bilineare Filterungen](../../../../glossary/glossary.md) an, um die Quellpixel des gedehnt Bildes zu interpolieren.</li> <li data-preserve-html="true"><i>Nächstliegender dehn:</i> Das Bild wurde Gedehnt und die Farbe des nächstliegenden Quellpixel wird unverändert verwendet.</li> </ul> |
 
 ## Bitmap-Malwerkzeuge
 

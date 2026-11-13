@@ -1,13 +1,11 @@
 ---
 title: Skalieren
-description: Designer > Substance von Compositing-Graphen > Knotenreferenz für Substance-Compositing-Graphen > Knotenbibliothek > SDF-Funktion > Transformieren > Skalieren
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+description: Designer > Substance-Compositing-Graf > Knotenreferenz für Substance-Compositing-Graf > Knotenbibliothek > SDF-Funktion > Transformieren > Skalieren
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '128'
 ht-degree: 3%
-
 ---
-
 
 # Skalierung
 
@@ -40,7 +38,7 @@ Einheitliche Skalierung einer SDF-Form.
 
 |  |  |
 | :--- | :--- |
-| <b>SDF</b> *Gleitend* | Die Eingabe-SDF-Form. |
-| <b>Skalierung</b> *Gleitend* | Der einheitliche Skalierungsfaktor.<br><br><i>Standard: 1</i> |
-| <b>Pivot-Position</b> *Float3* | Die Weltraum-Position des lokalen Drehpunkts der SDF-Form, wobei (0, 0, 0) den Drehpunkt in der Mitte der SDF-Form platziert. <br>Definiert den Ursprung der Skalierung.<br><br><i>Standard: (0, 0, 0)</i> |
-| <b>P</b> *Float3* | Die transformieren Position des Welt-Raums. Verwenden Sie diese Eingabe, um zusätzliche Transformationen mit den Knoten <b>Offset P</b> und <b>Rotate P</b> anzuwenden.<br><br><i>Standard: Die nicht transformierte Weltraumposition.</i> |
+| <b>SDF</b> *Fließkommazahl* | Die Eingabe-SDF-Form. |
+| <b>Skalierung</b> *Fließkommazahl* | Der einheitliche Skalierungsfaktor.<br><br><i>Standard: 1</i> |
+| <b>Pivot-Position</b> *Fließkommazahl3* | Die Position des Welt-Raums des lokalen Drehpunkts der SDF-Form, in der (0, 0, 0) den Drehpunkt in der Mitte der SDF-Form platziert. <br>Definiert den Ursprung der Skalierung.<br><br><i>Standard: (0, 0, 0)</i> |
+| <b>P</b> *Fließkommazahl3* | Die transformieren Position des Welt-Raums. Verwenden Sie diese Eingabe, um zusätzliche Transformationen mit den Knoten <b>Offset P</b> und <b>Rotate P</b> anzuwenden.<br><br><i>Standard: Die Position des nicht transformierten Welt-Raums.</i> |

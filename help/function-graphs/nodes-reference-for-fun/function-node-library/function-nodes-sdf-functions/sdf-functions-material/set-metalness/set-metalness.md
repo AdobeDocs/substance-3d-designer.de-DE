@@ -1,13 +1,11 @@
 ---
 title: Metallität einstellen
 description: Legen Sie die Metallität des Materials einer SDF-Szene fest.
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '84'
 ht-degree: 2%
-
 ---
-
 
 # Metallität einstellen
 
@@ -41,7 +39,7 @@ Dieser Wert kann dann für alle verstreuten SDF-Formen in der *SDF-Metalness*-Au
 |                          |                             |
 |--------------------------|-----------------------------|
 | <b>SDF-Szene</b> *Fließkommazahl* | Die Eingabe-SDF-Szene. |
-| <b>Metalität</b> *Gleitend* | Der festzulegende Metalitätswert. |
+| <b>Metalität</b> *Fließkommazahl* | Der festzulegende Metalitätswert. |
 
 
 

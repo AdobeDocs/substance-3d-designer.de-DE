@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/best-practices/filesize-reduction-guidelines.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Erfahren Sie, wie Sie die Dateigröße von Substance-Grafen reduzieren können, um Performance- und Speicheranforderungen zu optimieren.
 helpx_creative_field: ""
 helpx_description: Designer > Best Practices > Filesize Reduction Guidelines
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Richtlinien zur Dateigrößenreduzierung
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 4f8830fa9ab6012f0a7ba5054eb171b151c44874
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '822'
 ht-degree: 1%
-
 ---
-
 
 # Überblick
 
@@ -26,7 +24,7 @@ Die Dateigröße wird hauptsächlich durch [eingebettete Bitmaps bestimmt.](../.
 
 >[!IMPORTANT]
 >
-> Stellen Sie sicher, dass die Eigenschaft [Ausgabegröße](../../compositing-graphs/output-size/output-size.md) aller [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)-Knoten auf die *Absolute* [Vererbungsmethode](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) festgelegt ist. Ist dies nicht der Fall, wird die referenzierte [Bitmapressource](../../resources/bitmap-resource/bitmap-resource.md) in der veröffentlichten Substance 3D-Asset-Datei mit der Standardauflösung von 256\*256 gespeichert, was sich* auf die Qualität * einer oder mehrerer Ausgaben auswirkt.
+> Stellen Sie sicher, dass die [Ausgabegröße](../../compositing-graphs/output-size/output-size.md)-Eigenschaft aller [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)-Knoten auf die *Absolute* [Vererbung-Methode](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) festgelegt ist. Ist dies nicht der Fall, wird die referenzierte [Bitmapressource](../../resources/bitmap-resource/bitmap-resource.md) in der veröffentlichten Substance 3D-Asset-Datei mit der Standardauflösung von 256\*256 gespeichert, was sich* auf die Qualität * einer oder mehrerer Ausgaben auswirkt.
 
 ## Dateigrößenfaktoren
 
@@ -54,7 +52,7 @@ Das Dateiformat Ihrer Bilder macht einen Unterschied, kann aber in manchen Fäll
 +++
 
 +++Verwendung in der Graf
-Welcher Modus für den Bitmap-Knoten festgelegt wird, hat ebenfalls Auswirkungen darauf, wie Designer die Datei komprimiert. Wenn Sie eine Graustufenmodusdatei als Farbbitmap im Diagramm verwenden, werden größere Dateien erzeugt. Achten Sie darauf, diese richtig einzustellen!
+Welcher Modus für den Bitmap-Knoten festgelegt wird, hat ebenfalls Auswirkungen darauf, wie Designer die Datei komprimiert. Wenn Sie eine Graustufenmodusdatei als Farbbitmap im Graf verwenden, werden größere Dateien erzeugt. Achten Sie darauf, diese richtig einzustellen!
 
 *Gefunden in:[Eigenschaften des Bitmapknotens.](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)*
 
@@ -83,7 +81,7 @@ Beim Veröffentlichen in SBSAR haben Sie die Wahl zwischen &quot;Auto&quot;, &qu
 
 ## Dateigrößenvergleich
 
-Die folgende Tabelle zeigt den Einfluss aller Einstellungen aufeinander. Die verwendete Bitmap ist ein Bild mit einer Auflösung von 4096 x 4096 Pixel, das aus Photoshop als 24-Bit-TGA oder JPG mit Qualität 8 exportiert wird. TGAs wurden auch als Graustufen- und RGBA-Modus exportiert.
+Die folgende Tabelle zeigt den Einfluss aller Einstellungen aufeinander. Die verwendete Bitmap ist ein 4096x4096-Bild einer generierten Rauschen, das von Photoshop als 24-Bit-TGA oder JPG-in Qualität 8 exportiert wird. TGAs wurden auch als Graustufen- und RGBA-Modus exportiert.
 
 Der Graf platziert lediglich einen einzelnen Bitmapknoten, der mit einem einzelnen Ausgang verbunden ist. Der Bitmapmodus wird entsprechend dem Quelldateimodus festgelegt.
 

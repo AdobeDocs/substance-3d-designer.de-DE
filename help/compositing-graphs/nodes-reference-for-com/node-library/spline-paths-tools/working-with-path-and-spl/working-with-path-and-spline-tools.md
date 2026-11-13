@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Erfahre, wie du mit Pfaden und Spline-Werkzeugen prozedurale Muster und organische Formen in Grafen erstellst.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Working with Path  Spline tools
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Arbeiten mit Pfad-Spline-Werkzeugen
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: e23f692fa31d1e7b9eeac692bb41186441fdda53
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
-
 ---
-
 
 # Arbeiten mit Pfaden und Spline-Werkzeugen
 
@@ -144,7 +142,7 @@ Eine sehr nützliche Kombination, um das Splines-Toolset über Pfade hinweg zu n
 Der Knoten &quot;Pfade in Vorschau anzeigen&quot; ist erforderlich, da Pfade die Daten von Pfaden ausgeben, die in einem Farbbild codiert sind.\
 Diese Codierung folgt einer Spezifikation, die auf der Seite &quot;[Paths Format Specifications](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-format-spe/paths-format-specifications.md)&quot; beschrieben ist.
 
-Sie können diese Spezifikation verwenden, um mithilfe dieses Formats eigene Knoten zu erstellen und die Knoten [Paths Vertex Processor](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md) optimal zu nutzen.
+Mit dieser Spezifikation können Sie eigene Scheitelpunkt mit diesem Format erstellen und die [Pfadknoten-Prozessor](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md) optimal nutzen.
 
 ![Spline-Werkzeuge in Library](working-with-path-and-spline-tools.resources/SplineTools.jpg "Spline-Werkzeuge in Library")
 
@@ -165,7 +163,7 @@ Splines können Ihnen auch helfen, mehr Splines zu generieren. Die [Spline Bridg
 
 ### Bearbeiten von Splines
 
-Mit [Spline 2D Transform](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-2d-transform/spline-2d-transform.md) und [Spline Warp](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-warp/spline-warp.md) können Sie die Form der Splines bearbeiten.
+Mit [Spline 2D Transformieren](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-2d-transform/spline-2d-transform.md) und [Spline Warp](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-warp/spline-warp.md) können Sie die Form der Splines bearbeiten.
 
 Sie können auch unerwünschte Splines entfernen, indem Sie Pfade nach Index auswählen und Splines zuschneiden, indem Sie den Knoten [Spline Select](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-select/spline-select.md) verwenden.
 

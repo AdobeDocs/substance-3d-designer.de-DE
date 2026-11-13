@@ -1,13 +1,11 @@
 ---
 title: Torus capped
 description: Designer > Substance-Compositing-Graf > Knotenreferenz für Substance-Compositing-Graf > Knotenbibliothek > SDF-Funktion > Primitiv > Begrenzter Torus
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '234'
 ht-degree: 0%
-
 ---
-
 
 # Torus capped
 
@@ -40,10 +38,10 @@ Eine SDF-Funktion für einen gedeckten Torus, bei der das Überstreichen des kle
 
 |  |  |
 | :--- | :--- |
-| <b>Hauptradius</b> *Gleitend* | Der Radius des Hauptkreises, entlang dem der Nebenkreis gefegt wird, um die Oberfläche des Torus zu bilden.<br><br><i>Standard: 0,5</i> |
-| <b>Geringfügiger Radius</b> *Gleitend* | Der Radius des kleineren Kreises, der entlang des größeren Kreises gefegt wird, um die Oberfläche des Torus zu bilden.<br><br><i>Standard: 0.2</i> |
-| <b>Winkel</b> *Gleitend* | Der zentrale Winkel, der abwechselnd den Trimmbogen des Hauptkreises definiert, entlang dem der Nebenkreis nicht gefegt wird.<br><br><i>Standard: 0,75</i> |
-| <b>Winkelversatz</b> *Gleitend* | Der Versatz entlang des Hauptradius des Trimmbogens, entlang dem der Nebenkreis nicht überstrichen wird.<br><br><i>Standard: 0</i> |
-| <b>Symmetrisch</b> *Boolescher Wert* | Steuert, ob der Trimmbogen in eine oder zwei Richtungen gezeichnet werden soll.<br><br><i>Standard: Wahr</i> |
-| <b>Mittenposition</b> *Float3* | Die Position des Welt-Raums des Drehpunkts des gedeckelten Torus.<br><br><i>Standard: (0, 0, 0.5)</i> |
-| <b>P</b> *Float3* | Die transformieren Position des Welt-Raums. Verwenden Sie diese Eingabe, um zusätzliche Transformationen mit den Knoten <b>Offset P</b> und <b>Rotate P</b> anzuwenden.<br><br><i>Standard: Die nicht transformierte Weltraumposition.</i> |
+| <b>Hauptradius</b> *Fließkommazahl* | Der Radius des Hauptkreises, entlang dem der Nebenkreis gefegt wird, um die Oberfläche des Torus zu bilden.<br><br><i>Standard: 0,5</i> |
+| <b>Geringfügiger Radius</b> *Fließkommazahl* | Der Radius des kleineren Kreises, der entlang des größeren Kreises gefegt wird, um die Oberfläche des Torus zu bilden.<br><br><i>Standard: 0.2</i> |
+| <b>Winkel</b> *Fließkommazahl* | Der zentrale Winkel, der abwechselnd den Trimmbogen des Hauptkreises definiert, entlang dem der Nebenkreis nicht gefegt wird.<br><br><i>Standard: 0,75</i> |
+| <b>Winkelversatz</b> *Fließkommazahl* | Der Versatz entlang des Hauptradius des Trimmbogens, entlang dem der Nebenkreis nicht überstrichen wird.<br><br><i>Standard: 0</i> |
+| <b>Symmetrisch</b> *Boolesche Wert* | Steuert, ob der Trimmbogen in eine oder zwei Richtungen gezeichnet werden soll.<br><br><i>Standard: Wahr</i> |
+| <b>Mittenposition</b> *Fließkommazahl3* | Die Position des Welt-Raums des Drehpunkts des gedeckelten Torus.<br><br><i>Standard: (0, 0, 0.5)</i> |
+| <b>P</b> *Fließkommazahl3* | Die transformieren Position des Welt-Raums. Verwenden Sie diese Eingabe, um zusätzliche Transformationen mit den Knoten <b>Offset P</b> und <b>Rotate P</b> anzuwenden.<br><br><i>Standard: Die Position des nicht transformierten Welt-Raums.</i> |

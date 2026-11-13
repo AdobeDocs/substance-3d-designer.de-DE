@@ -1,26 +1,24 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/best-practices/graph-creation-etiquette.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Informieren Sie sich über Best Practices und Etikette für die Erstellung von Substance-Grafen, um saubere, verwaltbare und effiziente Workflows zu gewährleisten.
 helpx_creative_field: ""
 helpx_description: Designer > Best Practices > Graph Creation Etiquette
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
-title: Diagrammerstellung-Etikette
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 583588c4e12e3d0857c2b16200945e36ea523151
+title: Etiquette zur Erstellung von Grafen
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1163'
 ht-degree: 0%
-
 ---
 
+# Etiquette zur Erstellung von Grafen
 
-# Diagrammerstellung-Etikette
-
-Die Erstellung großer, komplexer Diagramme kann schnell verwirrend werden und die Navigation erschweren. Es gibt eine Reihe von Instrumenten, mit denen diese Probleme gelöst werden können, und es gibt einige gute Gewohnheiten, sich einzuarbeiten, um Probleme später zu vermeiden. Auf dieser Seite finden Sie eine abschließende Liste der Techniken, die wir für saubere, effiziente und funktionale Grafiken empfehlen, die einfach freigegeben und verstanden werden können.
+Die Erstellung großer, komplexer Grafen kann schnell verwirrend werden und die Navigation schwierig werden. Es gibt eine Reihe von Instrumenten, mit denen diese Probleme gelöst werden können, und es gibt einige gute Gewohnheiten, sich einzuarbeiten, um Probleme später zu vermeiden. Auf dieser Seite finden Sie eine abschließende Liste der Techniken, die wir für saubere, effiziente und funktionale Grafen empfehlen, die einfach freigegeben und verstanden werden können.
 
 ## Allgemein
 
@@ -51,46 +49,46 @@ Verwenden Sie beim Platzieren von Rahmen die folgenden Kriterien:
 Kommentare und Nadeln sind für Rahmen nur nebensächlich und für gut verfasste Graf kein absolutes Muss. Sie können in den folgenden Szenarien verwendet werden:
 
 * Kommentare eignen sich gut, um zusätzlichen Text hinzuzufügen, der über die Beschreibung eines Rahmens hinausgeht. Sie können kleine Textteile pro Knoten hinzufügen, meistens für kleine, detaillierte Informationen. Kommentare lassen sich nicht gut skalieren und werden nicht von einem entfernten Zoomfaktor gelesen.
-* Mit Navigationspunkten können Sie mit dem Tastaturbefehl F2 durch bestimmte Bereiche des Diagramms blättern. Dies kann für sehr große Diagramme nützlich sein, bei denen man oft zwischen zwei Bereichen springen muss, die sehr weit voneinander entfernt sind.
+* Mit den Navigations-Nadeln können Sie mit dem F2-Tastaturbefehl durch bestimmte Bereiche des Grafen blättern. Dies kann für sehr große Grafen nützlich sein, bei denen man oft zwischen zwei Bereichen springen muss, die sehr weit voneinander entfernt sind.
 
 ### Eingabe- und Ausgabeplatzierung
 
-Die Ein- und Ausgänge müssen an den äußersten Enden der Diagramme platziert werden: Alle Ausgänge auf der rechten Seite, alle Eingänge auf der linken Seite, jeder vertikal ausgerichtet. Dadurch lassen sie sich leichter finden und identifizieren.
+Die Ein- und Ausgänge sollten an den äußersten Enden der Grafen platziert werden: Alle Ausgänge auf der rechten Seite, alle Eingänge auf der linken Seite, jeder vertikal ausgerichtet. Dadurch lassen sie sich leichter finden und identifizieren.
 
 ![Eingabe- und Ausgabeplatzierung](graph-creation-etiquette.resources/inout.gif "Eingabe- und Ausgabeplatzierung")
 
-Das obige Beispiel ist ein Extremfall: Frames werden nicht immer benötigt oder möglich, aber es sollte klar sein, dass die vertikale Ausrichtung von In- und Output viel klarer ist als die zufällige, gemischte Platzierung.
+Das obige Beispiel ist ein Extremfall: Rahmen sind nicht immer nötig oder möglich, aber es sollte klar sein, dass die vertikale Ausrichtung von In- und Output viel klarer ist als die zufällige, gemischte Platzierung.
 
 ### Umleiten von Verknüpfungen
 
-Bei großen, sehr langen Diagrammen werden manchmal Verknüpfungen über einen sehr großen Bereich hinweg erstellt. Dies führt zu Verwirrung, wenn Verknüpfungsdrähte den Graph ohne viel Kontrolle durchqueren. Mit der Tastenkombination &quot;Alt + Umschalt + Ziehen&quot; können Sie diese Links neu organisieren und auf einem anderen Pfad umleiten, indem Sie einen Link unterteilen und einen zusätzlichen Handle in der Mitte hinzufügen. Es wird empfohlen, dies in Szenarien zu verwenden, in denen es sinnvoll ist.
+In großen, sehr langen Grafen werden manchmal Verknüpfungen über einen sehr großen Bereich erstellt. Dies führt zu Verwirrung Link-Leitungen durch den Graf ohne viel Kontrolle. Mit dem Tastaturbefehl &quot;Alt + Umschalt + Ziehen&quot; können Sie diese Links neu organisieren und auf einem anderen Pfad umleiten, indem Sie einen Link unterteilen und einen zusätzlichen Handle in der Mitte hinzufügen. Es wird empfohlen, dies in Szenarien zu verwenden, in denen es sinnvoll ist.
 
 ![Link-Umleitung](graph-creation-etiquette.resources/linkjreroute.gif "Link-Umleitung")
 
 ### Bezeichnung, Kennung und Verwendung
 
-Alle Diagramme, die für die Freigabe oder Veröffentlichung bestimmt sind, sollten mit der nötigen Sorgfalt in die zusätzlichen Metadaten eingefügt werden, um die Benutzerfreundlichkeit zu verbessern. Folgende Punkte sind wichtig:
+Für jeden Graf, der für die Freigabe oder Veröffentlichung vorgesehen ist, sollten die zusätzlichen Metadaten mit der richtigen Sorgfalt erstellt werden, um die Benutzerfreundlichkeit zu verbessern. Folgende Punkte sind wichtig:
 
-Die vorgeschlagenen Standardbezeichnungen reichen nie aus. Nehmen Sie sich die Zeit und Mühe, den angezeigten Parametern und Ihren In- und Ausgaben benutzerdefinierte Bezeichnungen hinzuzufügen.
+Die standardmäßig vorgeschlagenen Beschriftungen reichen nie aus. Nehmen Sie sich die Zeit und Mühe, benutzerdefinierte Beschriftungen zu freigelegten Parametern und Ihren In- und Ausgaben hinzuzufügen.
 
-![Bezeichner und Bezeichnung](graph-creation-etiquette.resources/output-label.png "Bezeichner und Bezeichnung")
+![Identifizierung und Bezeichnung](graph-creation-etiquette.resources/output-label.png "Identifizierung und Bezeichnung")
 
-Versuchen Sie, keine Kennzeichnung zu haben, und die Beschriftung unterscheidet sich zu stark: Wenn der Bezeichner an einer anderen Stelle (in mehreren Funktionen) verwendet wird, kann es sehr schwierig sein, herauszufinden, welche UI-Eigenschaft mit welcher Variablen verknüpft ist.
+Versuchen Sie, die Identifizierung und die Beschriftung nicht zu sehr zu unterscheiden: Wenn die Identifizierung an anderer Stelle (in mehreren Funktionen) verwendet wird, kann es sehr schwierig sein, herauszufinden, welche UI-Eigenschaft mit welcher Variablen verknüpft ist.
 
-![Klarheit des Bezeichners](graph-creation-etiquette.resources/labelvsidentifier.png "Klarheit des Bezeichners")
+![Klarheit der Identifizierung](graph-creation-etiquette.resources/labelvsidentifier.png "Klarheit der Identifizierung")
 
-Versuchen Sie, die Beschriftungen den Begriffen in Frames (Frame-Beschriftungen) und Kommentaren anzupassen. Es erleichtert, herauszufinden, welcher Abschnitt des Diagramms mit welchem exponierten Parameter verknüpft ist
+Versuchen Sie, Ihre Beschriftungen den Begriffen zuzuordnen, die Sie in Rahmen (Kommentarbeschriftungen) und Rahmen verwenden. So können Sie leichter herausfinden, welcher Abschnitt des Grafen mit welchem freigelegte Parameter verknüpft ist.
 
-![Übereinstimmende Bild- und Parameterbezeichnungen](graph-creation-etiquette.resources/match-labels.png "Übereinstimmende Bild- und Parameterbezeichnungen")
+![Übereinstimmende Rahmen- und Parameterbezeichnungen](graph-creation-etiquette.resources/match-labels.png "Übereinstimmende Rahmen- und Parameterbezeichnungen")
 
 ### Parametereinstellungen
 
-Wenn Parameter angezeigt werden, ist mehr als nur die Bezeichnung und die Kennung wichtig. Beachten Sie folgende Punkte:
+Beim leg von Parametern sind mehr als nur die Beschriftung und die Identifizierung wichtig. Folgende Punkte sind zu beachten:
 
 * Wählen Sie den richtigen Editortyp aus. Ein Regler ist möglicherweise nicht immer sinnvoll: Ein Winkel- oder Dropdown-Benutzeroberflächenelement sind ebenfalls möglich.
 * Legen Sie die richtigen Min- und Max-Werte fest und entscheiden Sie, ob das Klemmen sinnvoll ist.
 * Wählen Sie einen sinnvollen Standardwert: Standardwerte, die nutzlos zurückgeben, Ergebnisse von Großbuchstaben sollten vermieden werden.
-* Ziehen Sie in Betracht, den Bereich bei Bedarf über eine [Funktion](../../function-graphs/function-graphs.md) neu zuzuordnen: Wenn ein Schieberegler von 0,125 bis 0,357 keinen Sinn ergibt, können Sie dies einfach mit einer linearen Interpolation neu zuordnen und das UI-Element einen Bereich von 0 bis 1 verwenden.
+* Ziehen Sie in Betracht, den Bereich bei Bedarf über eine [Funktion](../../function-graphs/function-graphs.md) neu zuzuordnen: Wenn ein Schieberegler von 0,125 bis 0,357 keinen Sinn ergibt, können Sie dies einfach mit einer Lineare Interpolation neu zuordnen und das UI-Element einen Bereich von 0 bis 1 verwenden.
 
 ## Substance-Graphen
 
@@ -98,8 +96,8 @@ Wenn Parameter angezeigt werden, ist mehr als nur die Bezeichnung und die Kennun
 
 Bei der Verwendung von Farb- und Graustufendaten ist große Sorgfalt erforderlich, da das Mischen beider Typen nicht einfach und schnell erfolgen kann. Folgende Punkte sind zu berücksichtigen:
 
-* Diagramme dürfen keine gepunkteten roten (Fehler-)Verknüpfungen enthalten.
-* Es sollte keine unnötigen Konvertierungen zwischen Farb- und Graustufendarstellung und umgekehrt geben. In einigen Fällen kann der &quot;Knoten für die automatische Farb-/Graustufenkonvertierung&quot; in den Graph-Voreinstellungen zu langen, nutzlosen Ketten angedockter Konvertierungsknoten führen.
+* Graf sollten keine gepunkteten roten (Fehler-)Verknüpfungen enthalten.
+* Es sollte keine unnötigen Konvertierungen zwischen Farb- und Graustufendarstellung und umgekehrt geben. In einigen Fällen kann der &quot;Konvertierungsknoten für Farbe/Graustufen automatisch einfügen&quot; in den Voreinstellungen des Grafen zu langen, nutzlosen Ketten angedockter Konvertierungsknoten führen.
 * Idealerweise werden Daten so lange wie möglich in Graustufen gespeichert und nur dann konvertiert, wenn sie unbedingt benötigt werden. Dies reduziert die Komplexität und spart Performance.
 * Die Ein- und Ausgaben sollten mit dem richtigen Typ erstellt oder eingerichtet werden: Es ist z. B. nicht sinnvoll, den &quot;mask&quot;-Eingang auf color festzulegen, wenn er zur Verwendung als binäre Maske in Graustufen konvertiert wird.
 
@@ -107,10 +105,10 @@ Bei der Verwendung von Farb- und Graustufendaten ist große Sorgfalt erforderlic
 
 ### Auflösungssteuerung
 
-Die Steuerung der Auflösung eines [Substance-Graphen](../../compositing-graphs/substance-compositing-graphs.md) kann verwirrend sein. Daher ist angemessene Sorgfalt erforderlich, um dies richtig zu tun. Fehler können zu schwerwiegenden Leistungseinbußen oder unbrauchbaren Ergebnissen von geringer Qualität führen.
+Die Steuerung der Auflösung eines [Substance-Grafen](../../compositing-graphs/substance-compositing-graphs.md) kann verwirrend sein. Daher ist für diese korrekte Ausführung angemessene Sorgfalt erforderlich. Fehler können zu schwerwiegenden Leistungseinbußen oder unbrauchbaren Ergebnissen von geringer Qualität führen.
 
 [Um dieses Thema vollständig zu verstehen, stellen Sie sicher, dass Sie über absolute und relative Ausgabegrößen Bescheid wissen.](../../compositing-graphs/output-size/output-size.md)
 
-* Ein Diagramm sollte in fast allen Fällen auf die Auflösung &quot;Relativ zu übergeordnetem Element&quot; eingestellt werden, es sei denn, es gibt eine sehr spezifische Ausnahme, in der es nicht erforderlich ist (sehr selten).
+* Ein Graf sollte in fast allen Fällen auf &quot;Relativ zum übergeordneten Element&quot; Auflösung gesetzt werden, es sei denn, es gibt eine ganz spezifische Ausnahme, in der er nicht erforderlich ist (sehr selten).
 * Knoten sollten im Allgemeinen keine Überschreibungseinstellungen für die Ausgabegröße haben. Die Auflösung lässt sich in den meisten Fällen am besten über die Eigenschaften &quot;Übergeordnet&quot; oder &quot;Graf&quot; steuern.
 * Bei Bitmaps sollte besonders darauf geachtet werden, dass die Standardeinstellung &quot;Absolute Ausgabegröße&quot; nicht über den gesamten Graf verteilt wird. Diese Einstellung sollte auf &quot;Relativ zum übergeordneten Element&quot; überschrieben werden. Dies ist eine der wenigen Ausnahmen von der oben genannten Regel.

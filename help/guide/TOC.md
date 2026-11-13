@@ -3,7 +3,7 @@ user-guide-title: Substance 3D Designer
 breadcrumb-title: Substance 3D Designer
 user-guide-description: Substance 3D Designer
 nudge: true
-source-git-commit: c460f605a97021efd2143941c28a977e12452299
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1905'
 ht-degree: 22%
@@ -35,8 +35,8 @@ ht-degree: 22%
   + Explorer{#explorer}
     + [Explorer](/help/interface/the-explorer-window/the-explorer-window.md)
     + [Senden an... / Interoperabilität](/help/interface/the-explorer-window/send-to-interoperability/send-to-interoperability.md)
-  + Diagrammansicht{#graph-view}
-    + [Diagrammansicht](/help/interface/the-graph-view/the-graph-view.md)
+  + Graphansicht{#graph-view}
+    + [Graphansicht](/help/interface/the-graph-view/the-graph-view.md)
     + [Verknüpfungserstellungsmodi](/help/interface/the-graph-view/link-creation-modes/link-creation-modes.md)
     + [Knotensucher](/help/interface/the-graph-view/node-finder/node-finder.md)
     + [Werkzeuge zur Knotenausrichtung](/help/interface/the-graph-view/node-alignment-tools/node-alignment-tools.md)
@@ -60,7 +60,7 @@ ht-degree: 22%
     + [3D-Renderer](/help/interface/3d-view/3d-renderers/3d-renderers.md)
     + Kamera{#camera}
       + [Post-Effekte](/help/interface/3d-view/camera/post-effects/post-effects.md)
-    + [Materialeigenschaften](/help/interface/3d-view/material-properties/material-properties.md)
+    + [Eigenschaften von Materialien](/help/interface/3d-view/material-properties/material-properties.md)
     + Veraltet{#deprecated}
       + [OpenGL - GLSLFX Shader](/help/interface/3d-view/glslfx-shaders/glslfx-shaders.md)
       + [OpenGL - Ihre Shader auf OpenGL Core Profile umstellen](/help/interface/3d-view/switching-your-shaders/switching-your-shaders-to-opengl-core-profile.md)
@@ -71,8 +71,8 @@ ht-degree: 22%
   + Bitmaps{#bitmap-resource}
     + [Bitmaps](/help/resources/bitmap-resource/bitmap-resource.md)
     + [Bitmap-Malwerkzeuge](/help/resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md)
-  + Vektorgrafik - SVG-Ressourcen{#vector-graphics-svg-resource}
-    + [Vektorgrafik - SVG-Ressourcen](/help/resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
+  + Vektorgrafiken - Ressourcen zum SVG{#vector-graphics-svg-resource}
+    + [Vektorgrafiken - Ressourcen zum SVG](/help/resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
     + [Werkzeuge zur Vektorbearbeitung.](/help/resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)
   + [3D-Szenen](/help/resources/3d-scene-resource/3d-scene-resource.md)
   + [AxF - Appearance eXchange Format](/help/resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
@@ -181,7 +181,7 @@ ht-degree: 22%
           + [Fur 1](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/fur-1/fur-1.md)
           + [Fur 2](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/fur-2/fur-2.md)
           + [Fur 3](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/fur-3/fur-3.md)
-          + [Gaußsches Rauschen](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/gaussian-noise/gaussian-noise.md)
+          + [Gaußscher Rauschen](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/gaussian-noise/gaussian-noise.md)
           + [Gaußsche Flecken 1](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/gaussian-spots-1/gaussian-spots-1.md)
           + [Gaußsche Flecken 2](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/gaussian-spots-2/gaussian-spots-2.md)
           + [Schmutz](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/grunge-concrete/grunge-concrete.md)
@@ -219,9 +219,9 @@ ht-degree: 22%
           + [Unsaubere Fasern 2](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/messy-fibers-2/messy-fibers-2.md)
           + [Unsaubere Fasern 3](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/messy-fibers-3/messy-fibers-3.md)
           + [Mikroskopansicht](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/microscope-view/microscope-view.md)
-          + [Feuchtigkeitsrauschen 1](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/moisture-noise/moisture-noise.md)
+          + [Feuchtigkeit Rauschen 1](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/moisture-noise/moisture-noise.md)
           + [Feuchtigkeit Rauschen 2](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/moisture-noise-2/moisture-noise-2.md)
-          + [Perlin-Rauschen](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/perlin-noise/perlin-noise.md)
+          + [Perlin Rauschen](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/perlin-noise/perlin-noise.md)
           + [Plasma](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/plasma/plasma.md)
           + [Kaustik](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/caustics/caustics.md)
           + [Voronoi](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/noises/voronoi/voronoi.md)
@@ -235,8 +235,8 @@ ht-degree: 22%
           + [3D-Volumenmaske](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/3d-volume-mask/3d-volume-mask.md)
           + [Alveole](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/alveolus/alveolus.md)
           + [Straßenpflaster](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/arc-pavement/arc-pavement.md)
-          + [Brick 1](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/brick-1/brick-1.md)
-          + [Brick 2](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/brick-2/brick-2.md)
+          + [ZIEGEL 1](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/brick-1/brick-1.md)
+          + [ZIEGEL 2](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/brick-2/brick-2.md)
           + [Ziegel](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/brick-generator/brick-generator.md)
           + [Schachbrett 1](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/checker-1/checker-1.md)
           + [Cube 3D](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/cube-3d/cube-3d.md)
@@ -255,8 +255,8 @@ ht-degree: 22%
           + [Farbe des Rasteratlas](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/grid-atlas-color/grid-atlas-color.md)
           + [Rasteratlas-Graustufen](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/grid-atlas-grayscale/grid-atlas-grayscale.md)
           + [Höhenextrusion](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/height-extrude/height-extrude.md)
-          + [Gitter 1](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/mesh-1/mesh-1.md)
-          + [Gitter 2](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/mesh-2/mesh-2.md)
+          + [MESH 1](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/mesh-1/mesh-1.md)
+          + [MESH 2](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/mesh-2/mesh-2.md)
           + [Panorama-Form](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/panorama-shape/panorama-shape.md)
           + [Polygon 1](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/polygon-1/polygon-1.md)
           + [Polygon 2](/help/compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/polygon-2/polygon-2.md)
@@ -317,7 +317,7 @@ ht-degree: 22%
           + [Umkehren](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/invert/invert.md)
           + [Beleuchtung hebt hohe Frequenzen auf](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/lighting-cancel-high-fre/lighting-cancel-high-frequencies.md)
           + [Beleuchtung hebt tiefe Frequenzen auf](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/lighting-cancel-low-fre/lighting-cancel-low-frequencies.md)
-          + [Luminanzhochpass](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/luminance-highpass/luminance-highpass.md)
+          + [Luminanzen-Hochpass](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/luminance-highpass/luminance-highpass.md)
           + [Min max](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/min-max/min-max.md)
           + [Farbpalette ändern](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/modify-color-palette/modify-color-palette.md)
           + [Pow](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/pow/pow.md)
@@ -330,7 +330,7 @@ ht-degree: 22%
           + [Farbpalette anzeigen](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/adjustments/view-color-palette/view-color-palette.md)
         + Überblendung{#blending}
           + [Überblendung](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/blending/blending.md)
-          + [Farbe - Knoten überblenden](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/blending/color-blend-node/color-blend-node.md)
+          + [Color - Überblendung node](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/blending/color-blend-node/color-blend-node.md)
           + [Farbig nachbelichten](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/blending/color-burn/color-burn.md)
           + [Farbig abwedeln](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/blending/color-dodge/color-dodge.md)
           + [Differenz](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/blending/difference/difference.md)
@@ -373,8 +373,8 @@ ht-degree: 22%
           + [Weiche Abschrägung](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/effects/bevel-smooth/bevel-smooth.md)
           + [Querschnitt](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/effects/cross-section/cross-section.md)
           + [Krümmung](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/effects/curvature-filter-node/curvature-filter-node.md)
-          + [Glatte Krümmung](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/effects/curvature-smooth/curvature-smooth.md)
-          + [Krümmungssobel](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/effects/curvature-sobel/curvature-sobel.md)
+          + [Krümmung glatt](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/effects/curvature-smooth/curvature-smooth.md)
+          + [Krümmung Sobel](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/effects/curvature-sobel/curvature-sobel.md)
           + [Farbe der Diffusion](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/effects/diffusion-color/diffusion-color.md)
           + [Diffusion Graustufen](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/effects/diffusion-grayscale/diffusion-grayscale.md)
           + [Diffusion UV](/help/compositing-graphs/nodes-reference-for-com/node-library/filters/effects/diffusion-uv/diffusion-uv.md)
@@ -513,7 +513,7 @@ ht-degree: 22%
           + [Edge Wear](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/mask-generators/edge-wear/edge-wear.md)
           + [Glasfaserrandverschleiß](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/mask-generators/fiber-glass-edge-wear/fiber-glass-edge-wear.md)
           + [Fett](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/mask-generators/grease/grease.md)
-          + [Ground Dirt](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/mask-generators/ground-dirt/ground-dirt.md)
+          + [Boden Dirt](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/mask-generators/ground-dirt/ground-dirt.md)
           + [Lecks](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/mask-generators/leaks/leaks.md)
           + [Lederbekleidung](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/mask-generators/leather-wear/leather-wear.md)
           + [Hell](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/mask-generators/light/light.md)
@@ -526,8 +526,8 @@ ht-degree: 22%
         + Verwitterung{#weathering}
           + [Verwitterung](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/weathering/weathering.md)
           + [Risse Verwitterung](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/weathering/cracks-weathering/cracks-weathering.md)
-          + [Gewebeverwitterung](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/weathering/fabric-weathering/fabric-weathering.md)
-          + [Lederverwitterung](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/weathering/leather-weathering/leather-weathering.md)
+          + [Fabric-Verwitterung](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/weathering/fabric-weathering/fabric-weathering.md)
+          + [Leder-Verwitterung](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/weathering/leather-weathering/leather-weathering.md)
           + [Metal-Verwitterung](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/weathering/metal-weathering/metal-weathering.md)
           + [Moos-Verwitterung](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/weathering/moss-weathering/moss-weathering.md)
           + [Rock-Verwitterung](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/weathering/rock-weathering/rock-weathering.md)
@@ -551,9 +551,9 @@ ht-degree: 22%
           + [Pfade-Polygon](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)
           + [Vorschau von Pfaden](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
           + [Pfade verformen](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md)
-          + [Quad-Transformation auf Pfad](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md)
+          + [Quad transformieren on path](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md)
           + [Pfade auswählen](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-select/paths-select.md)
-          + [Vertexprozessor für Pfade](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md)
+          + [Prozessor für Pfade-Scheitelpunkt](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md)
           + [Pfade Scheitelpunkt Prozessor einfach](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor-1/paths-vertex-processor-simple.md)
         + Spline-Werkzeuge{#spline-tools}
           + [Spline-Werkzeuge](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-tools.md)
@@ -561,7 +561,7 @@ ht-degree: 22%
           + [Streuung auf Spline-Farbe](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/scatter-on-spline-color/scatter-on-spline-color.md)
           + [Streuung auf Spline-Graustufen](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/scatter-spline-grayscale/scatter-on-spline-grayscale.md)
           + [Streuung Splines on Splines](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/scatter-splines-splines/scatter-splines-on-splines.md)
-          + [2D-Transformation Spline](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-2d-transform/spline-2d-transform.md)
+          + [2D-Spline-transformieren](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-2d-transform/spline-2d-transform.md)
           + [Spline - Kubisch](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md)
           + [Spline - Poly quadratisch](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md)
           + [Spline - Quadratisch](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-quadratic/spline-quadratic.md)
@@ -606,11 +606,11 @@ ht-degree: 22%
           + [Horizont begradigen](/help/compositing-graphs/nodes-reference-for-com/node-library/3d-view-library/hdri-tools/straighten-horizon/straighten-horizon.md)
       + Werte{#values}
         + [Konstanten](/help/compositing-graphs/nodes-reference-for-com/node-library/values/constant.md)
-+ Substance-Funktionsdiagramme{#substance-function-graphs}
-  + [Substance-Funktionsdiagramme](/help/function-graphs/function-graphs.md)
++ Substance, Funktion Graf{#substance-function-graphs}
+  + [Substance, Funktion Graf](/help/function-graphs/function-graphs.md)
   + [Was ist ein Substance-Funktions-Graf?](/help/function-graphs/what-is-a-function/what-is-a-function.md)
   + [Erstellen und Bearbeiten einer Funktion](/help/function-graphs/create-and-edit-function/create-and-edit-a-function.md)
-  + [Das Funktionsdiagramm von Substance](/help/function-graphs/the-function-graph/the-function-graph.md)
+  + [Der Substance-Funktions-Graf](/help/function-graphs/the-function-graph/the-function-graph.md)
   + Variablen{#variables}
     + [Variablen](/help/function-graphs/variables/variables.md)
     + [Integrierte Variablen](/help/function-graphs/variables/system-variables/system-variables.md)
@@ -628,8 +628,8 @@ ht-degree: 22%
       + [Verwenden der Set-/Sequenzknoten](/help/function-graphs/fxmaps/using-functions-in-fxmaps/using-the-set-sequence/using-the-set-sequence-nodes.md)
   + [Warnungen in Substance-Funktions-Grafen](/help/function-graphs/warnings-function-graphs/warnings-in-function-graphs.md)
   + [Beispiel für Substance-Funktions-Graf](/help/function-graphs/sample-function-graphs/sample-function-graphs.md)
-  + Knotenreferenz für Substance-Funktionsgraphen{#nodes-reference-for-substance-function-graphs}
-    + [Knotenreferenz für Substance-Funktionsgraphen](/help/function-graphs/nodes-reference-for-fun/nodes-reference-for-function-graphs.md)
+  + Knotenreferenz für Substance-Funktions-Graf{#nodes-reference-for-substance-function-graphs}
+    + [Knotenreferenz für Substance-Funktions-Graf](/help/function-graphs/nodes-reference-for-fun/nodes-reference-for-function-graphs.md)
     + [Übersicht über Funktionsknoten](/help/function-graphs/nodes-reference-for-fun/function-nodes-overview/function-nodes-overview.md)
     + Atomare Funktionsknoten{#atomic-function-nodes}
       + [Atomare Funktionsknoten](/help/function-graphs/nodes-reference-for-fun/atomic-function-nodes/atomic-function-nodes.md)
@@ -637,7 +637,7 @@ ht-degree: 22%
       + [Vektor- und Swizzle-Knoten](/help/function-graphs/nodes-reference-for-fun/atomic-function-nodes/vector-and-swizzle-nodes/vector-and-swizzle-nodes.md)
       + [Knoten abrufen](/help/function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md)
       + [Sampler Nodes](/help/function-graphs/nodes-reference-for-fun/atomic-function-nodes/sampler-nodes/sampler-nodes.md)
-      + [Gussknoten](/help/function-graphs/nodes-reference-for-fun/atomic-function-nodes/cast-nodes/cast-nodes.md)
+      + [Wirf Nodes](/help/function-graphs/nodes-reference-for-fun/atomic-function-nodes/cast-nodes/cast-nodes.md)
       + [Operatorknoten](/help/function-graphs/nodes-reference-for-fun/atomic-function-nodes/operator-nodes/operator-nodes.md)
       + [Logische Knoten](/help/function-graphs/nodes-reference-for-fun/atomic-function-nodes/logical-nodes/logical-nodes.md)
       + [Vergleichsknoten](/help/function-graphs/nodes-reference-for-fun/atomic-function-nodes/comparison-nodes/comparison-nodes.md)
@@ -693,10 +693,10 @@ ht-degree: 22%
           + [Skalierung](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-scale/3d-sdf-transform-scale.md)
           + [Wirbel](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-transforms/3d-sdf-transform-twist/3d-sdf-transform-twist.md)
         + Material{#sdf-functions-material}
-          + [Materialkennung festlegen](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-material/set-id/set-id.md)
+          + [Material-ID festlegen](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-material/set-id/set-id.md)
           + [Material festlegen](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-material/set-material/set-material.md)
           + [Festlegen der Farbe](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-material/set-color/set-color.md)
-          + [Festlegen der Raueit](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-material/set-roughness/set-roughness.md)
+          + [Rauheit festlegen](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-material/set-roughness/set-roughness.md)
           + [Metallität einstellen](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-material/set-metalness/set-metalness.md)
       + [Color](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-color/function-nodes-color.md)
       + Zufallswert{#random}
@@ -704,7 +704,7 @@ ht-degree: 22%
         + [Hash-Funktionen](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
 + Arbeiten mit 3D-Szenen{#working-with-3d-scenes}
   + [Arbeiten mit 3D-Szenen](/help/working-with-3d-scenes/working-with-3d-scenes.md)
-  + [Außerkraftsetzte Szenenmaterialien](/help/working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)
+  + [Überschreiben von Szene-Materialien](/help/working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)
   + [Extrahieren der Werte und Texturen von Materialien](/help/working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md)
   + [Exportieren von Szenen](/help/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
 + Baker{#bakers}
@@ -713,7 +713,7 @@ ht-degree: 22%
 + Best Practices{#best-practices}
   + [Best Practices](/help/best-practices/best-practices.md)
   + [Richtlinien zur Dateigrößenreduzierung](/help/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)
-  + [Etikette zur Diagrammerstellung](/help/best-practices/graph-creation-etiquette/graph-creation-etiquette.md)
+  + [Etikette zur Erstellung von Grafen](/help/best-practices/graph-creation-etiquette/graph-creation-etiquette.md)
   + [Richtlinien zur Leistungsoptimierung](/help/best-practices/performance-optimization/performance-optimization-guidelines.md)
 + Pipeline- und Projektkonfiguration{#pipeline-and-project-configuration}
   + [Pipeline- und Projektkonfiguration](/help/pipeline-and-project-con/pipeline-and-project-configuration.md)
@@ -755,8 +755,8 @@ ht-degree: 22%
   + [Absturz beim Rendern von Graphen](/help/technical-issues/crash-when-rendering-gra/crash-when-rendering-graphs.md)
   + [Parameter funktionieren nicht wie erwartet](/help/technical-issues/parameters-not-working/parameters-not-working-as-expected.md)
   + [Falsche Bildausgabe](/help/technical-issues/incorrect-image-output/incorrect-image-output.md)
-  + [Probleme mit 3D-Ansicht](/help/technical-issues/3d-view-issues/3d-view-issues.md)
-  + [Backprobleme](/help/technical-issues/baking-issues/baking-issues.md)
+  + [Probleme mit 3D-Ansichten](/help/technical-issues/3d-view-issues/3d-view-issues.md)
+  + [Probleme beim Baking](/help/technical-issues/baking-issues/baking-issues.md)
   + [Probleme mit der Benutzeroberfläche](/help/technical-issues/user-interface-issues/user-interface-issues.md)
   + [Python-Probleme](/help/technical-issues/python-issues/python-issues.md)
   + [Funktionen des MDL-Diagramm- und Iray-Renderers fehlen](/help/technical-issues/mdl-graph-iray-eol/mdl-graph-iray-eol.md)

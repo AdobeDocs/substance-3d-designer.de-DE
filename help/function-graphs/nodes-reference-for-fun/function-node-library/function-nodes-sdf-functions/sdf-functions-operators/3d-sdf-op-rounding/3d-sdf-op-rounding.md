@@ -1,13 +1,11 @@
 ---
 title: Abrunden
 description: Designer > Substance-Compositing-Grafen > Knotenreferenz für Substance-Compositing-Grafen > Knotenbibliothek > SDF-Funktion > Operator > Abrunden
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '85'
 ht-degree: 2%
-
 ---
-
 
 # Abrunden
 
@@ -40,5 +38,5 @@ Erweitert eine SDF-Form, bläst sie auf und glättet ihre harten Kanten.
 
 |  |  |
 | :--- | :--- |
-| <b>SDF</b> *Gleitend* | Die Eingabe-SDF-Form. |
-| <b>Radius</b> *Gleitend* | Der Radius der abgerundeten Bögen, die auf die Kanten der Form angewendet werden.<br><br><i>Hinweis:</i> harte Kanten können an den Schnittpunkten der abgerundeten Radien auftreten.<br><br><i>Standard: 0,05</i> |
+| <b>SDF</b> *Fließkommazahl* | Die Eingabe-SDF-Form. |
+| <b>Radius</b> *Fließkommazahl* | Der Radius der abgerundeten Bögen, die auf die Kanten der Form angewendet werden.<br><br><i>Hinweis:</i> harte Kanten können an den Schnittpunkten der abgerundeten Radien auftreten.<br><br><i>Standard: 0,05</i> |

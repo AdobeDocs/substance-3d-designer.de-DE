@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/interface/preferences-window.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Rufen Sie das Fenster "Voreinstellungen" in Substance 3D Designer auf, um Anwendungseinstellungen und -verhalten anzupassen.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Preferences
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Voreinstellungen
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9297416d538a70b80b8be3b2d23a3c442a79a23b
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1973'
 ht-degree: 1%
-
 ---
-
 
 # Voreinstellungsfenster
 
@@ -43,7 +41,7 @@ Wir empfehlen, alle diese Einstellungen zu überprüfen, um einen besseren Einbl
 
 |  |  |
 | --- | --- |
-| **Verlaufsstapelgröße** *Standard: 200* | Dies gibt die Anzahl der verfügbaren Rückgängig-Vorgänge zu einem beliebigen Zeitpunkt im Element &quot;<b>Bearbeiten&quot; > &quot;Rückgängig&quot;</b>&quot; des [Hauptmenüs an](../the-main-toolbar/the-main-toolbar.md).  **Vorsicht:** Je mehr Vorgänge rückgängig gemacht werden müssen, desto mehr Arbeitsspeicher ist für die Anwendung erforderlich. |
+| **Größe des Verlaufs-Stapels** *Standard: 200* | Dies gibt die Anzahl der verfügbaren Rückgängig-Vorgänge zu einem beliebigen Zeitpunkt im Element &quot;<b>Bearbeiten&quot; > &quot;Rückgängig&quot;</b>&quot; des [Hauptmenüs an](../the-main-toolbar/the-main-toolbar.md).  **Vorsicht:** Je mehr Vorgänge rückgängig gemacht werden müssen, desto mehr Arbeitsspeicher ist für die Anwendung erforderlich. |
 
 ### Sprache
 
@@ -55,21 +53,21 @@ Wir empfehlen, alle diese Einstellungen zu überprüfen, um einen besseren Einbl
 
 |  |  |
 | --- | --- |
-| <b>Zoom in Ansichten umkehren</b>  *Standard: Nicht aktiviert* | Wenn diese Option aktiviert ist, werden die Zoomsteuerungen in der [2D-Ansicht](../../interface/2d-view/2d-view.md), [3D-Ansicht](../../interface/3d-view/3d-view.md) und [Diagrammen](../../interface/the-graph-view/the-graph-view.md) invertiert. |
+| <b>Zoom in Ansichten umkehren</b>  *Standard: Nicht aktiviert* | Wenn diese Option aktiviert ist, werden die Zoomsteuerungen in den [2D-Ansichten](../../interface/2d-view/2d-view.md), [3D-Ansichten](../../interface/3d-view/3d-view.md) und [Grafen](../../interface/the-graph-view/the-graph-view.md) invertiert. |
 
 ### Pfade
 
 |  |  |
 | --- | --- |
-| <b>Pfad speichern/exportieren</b>  *Standard: Letzter Pfad* | Bestimmt, ob der vorgeschlagene Speicher-/Exportpfad der zuletzt ausgewählte Pfad oder der Pfad des [SBS-Pakets](../../getting-started/overview/overview.md) ist. Der zuletzt ausgewählte Pfad wird sitzungsübergreifend gespeichert. |
-| <b>Temporärer Ordner</b>  *Standard: Pfad abhängig vom Betriebssystem des Systems* | Wenn die Bilddaten eines Diagramms den zugewiesenen Speicherpool überschreiten (siehe unter <b>Speicher > Bildcache</b>), werden die überlaufenden Daten auf den Datenträger geschrieben. Mit dieser Einstellung können Sie den Speicherort definieren, an dem die überlaufenden Bild-Cache-Daten gespeichert werden.   Dieser Speicherort wird auch verwendet, um eine Kopie des aktuell geöffneten SBS-Pakets mit den neuesten Änderungen seit dem letzten manuellen Speichern zu speichern. |
+| <b>Pfad speichern/exportieren</b>  *Standard: Letzter Pfad* | Bestimmt, ob der vorgeschlagene Speicher-/Exportpfad der zuletzt ausgewählte Pfad oder der Pfad des [SBSPakets](../../getting-started/overview/overview.md) ist. Der zuletzt ausgewählte Pfad wird sitzungsübergreifend gespeichert. |
+| <b>Temporärer Ordner</b>  *Standard: Pfad abhängig vom Betriebssystem des Systems* | Wenn die Bilddaten eines Grafen den zugewiesenen Speicherpool überschreiten (siehe unter <b>Speicher > Bildcache</b>), werden die überlaufenden Daten auf den Datenträger geschrieben. Mit dieser Einstellung können Sie den Speicherort definieren, an dem die überlaufenden Bild-Cache-Daten gespeichert werden.   Dieser Speicherort wird auch verwendet, um eine Kopie des aktuell geöffneten SBS-Pakets mit den neuesten Änderungen seit dem letzten manuellen Speichern zu speichern. |
 
 ### Datenspeicher
 
 #### Bildcache
 
-Die Anwendung speichert im Cache ein *unkomprimiertes Bild mit voller Auflösung* für jeden gerenderten Knoten im aktuellen Diagramm.\
-Instanzknoten generieren diese Bilder für alle Knoten des Diagramms, auf das sie verweisen, und löschen sie, nachdem ihre [Ausgaben](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) berechnet wurden. Zu diesem Zeitpunkt werden nur die Ausgänge im Speicher gespeichert.
+Die Anwendung speichert ein *unkomprimiertes Bild mit voller Auflösung* für jeden gerenderten Knoten im aktuellen Graf im Cache.\
+Instanzknoten generieren diese Images für alle Nodes des Grafen, auf den sie verweisen, und löschen sie, nachdem ihre [Ausgaben](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) berechnet wurden. Zu diesem Zeitpunkt werden nur die Ausgänge im Speicher gespeichert.
 
 Sie können die maximale Cachegröße festlegen, die Miniaturansichten und Bildern im Systemspeicher zugewiesen wird, und die aktuelle Verwendung anzeigen. Wenn die Cachedaten den zugewiesenen Pool überlaufen, werden die überschüssigen Daten in den <b>Temporary Folder</b> geschrieben (siehe <b>Pfade > Temporary folder</b>).
 
@@ -77,8 +75,8 @@ Sie können die maximale Cachegröße festlegen, die Miniaturansichten und Bilde
 | --- | --- |
 | <b>Arbeitsspeicherbudget</b>  *Standard: Automatisch* | Diese Zuweisung wird automatisch auf ca. 75 % des gesamten Systemspeicherpools berechnet. Um diesen Wert manuell festzulegen, wählen Sie die Option &quot;*Custom*&quot; und legen Sie einen Wert im benachbarten Eingabefeld fest. |
 
-Beachten Sie, dass das Schreiben auf die Festplatte um *Größenordnungen langsamer ist* als das Schreiben in den Systemspeicher. Daher nimmt die Diagrammwiedergabezeit *exponentiell zu*, da überlaufende Daten in den temporären Ordner geschrieben werden müssen.\
-Um dies zu verhindern, empfehlen wir, die Vorschläge zum Verringern des Speicherbedarfs eines Diagramms im Abschnitt [Leistungsoptimierungsrichtlinien](../../best-practices/performance-optimization/performance-optimization-guidelines.md) der Dokumentation zu lesen.
+Beachten Sie, dass das Schreiben auf die Festplatte um *Größenordnungen langsamer ist* als das Schreiben in den Systemspeicher. Daher nimmt die Renderzeit des Grafen *exponentiell zu*, da überlaufende Daten in den temporären Ordner geschrieben werden müssen.\
+Um dies zu verhindern, empfehlen wir, die Vorschläge zum Verringern des Speicherplatzbedarfs eines Grafen im Abschnitt [Richtlinien zur Leistungsoptimierung](../../best-practices/performance-optimization/performance-optimization-guidelines.md) der Dokumentation zu lesen.
 
 #### Jobplaner
 
@@ -179,19 +177,19 @@ Weitere Informationen finden Sie auf der Seite [Projekteinstellungen](../../inte
 |  |  |
 | --- | --- |
 | <b>Umgebung standardmäßig ausgeblendet</b>  *Standard: Aktiviert* | Bestimmt die Standardsichtbarkeitseinstellung für die [Umgebung](../../interface/3d-view/3d-view.md). Wenn sie ausgeblendet sind, wird der Hintergrund der 3D-Ansicht durch eine *Volltonfarbe* ersetzt. |
-| <b>Viewport-Skalierung</b>  *Standard: Auto* | Steuert die Skalierung der Renderauflösung der 3D-Ansicht, wenn das System die Anzeigeskalierung verwendet.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Auto</i>: Die Renderingauflösung basiert auf der <i>skalierten</i> Anzeigeauflösung.</li> <li data-preserve-html="true"><i>Keine</i>: Die Renderingauflösung basiert auf der <i>nativen</i> Anzeigeauflösung.</li> </ul> |
+| <b>Skalierung des Viewports</b>  *Standard: Auto* | Steuert die Skalierung der Renderauflösung der 3D-Ansicht, wenn das System die Anzeigeskalierung verwendet.<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Auto</i>: Die Renderingauflösung basiert auf der <i>skalierten</i> Anzeigeauflösung.</li> <li data-preserve-html="true"><i>Keine</i>: Die Renderingauflösung basiert auf der <i>nativen</i> Anzeigeauflösung.</li> </ul> |
 
 ### OpenGL
 
 |  |  |
 | --- | --- |
-| <b>Beispielanzahl</b>  *Standard: 64* | Wirkt sich auf die Größe der Sample-Tabelle der 3D-Ansicht-Shader aus. Ein höherer Wert führt zu einer höheren Bildqualität auf Kosten der Leistung.  **Hinweis:** Die Beispieltabelle der Shader ist auch von der GPU und dem Betriebssystem des Systems betroffen. |
+| <b>Beispielanzahl</b>  *Standard: 64* | Wirkt sich auf die Größe der Beispieltabelle der 3D-Ansicht-Shader aus. Ein höherer Wert führt zu einer höheren Bildqualität auf Kosten der Leistung.  **Hinweis:** Die Beispieltabelle der Shader ist auch von der GPU und dem Betriebssystem des Systems betroffen. |
 
 ## Baker
 
 |  |  |
 | --- | --- |
-| <b>GPU-Raytracing</b>  *Standard: Aktiviert* | Wenn diese Option aktiviert ist, wird Raytracing für [kompatible Bäcker](https://experienceleague.adobe.com/de/docs/substance-3d/bakers/features/gpu-raytracing) auf der GPU durchgeführt.   Je nach NVIDIA-GPU-Architektur sind die folgenden GPU-Raytracing-Backends die Standardeinstellungen:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: Touring und neuer</li> <li data-preserve-html="true"><i>Optix</i>: Pascal und Maxwell</li> </ul>  **Hinweis:** Weitere Informationen zu GPU-betriebenen Bäckereien finden Sie im Abschnitt [GPU-Raytracing](https://experienceleague.adobe.com/de/docs/substance-3d/bakers/features/gpu-raytracing) der Dokumentation [Substance Bakers](https://experienceleague.adobe.com/de/docs/substance-3d/bakers/home).  **Tipp:** Sie können die folgenden *Befehlszeilenargumente* verwenden, wenn Sie die Anwendung starten, um *die Verwendung eines anderen GPU-Raytracing-Backends zu erzwingen*: <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : Erzwingen der Verwendung von Optix auf Nvidia Turing oder neueren GPUs</li> <li data-preserve-html="true"><code>—force-dxr</code> : erzwingen der Verwendung von DXR auf Nvidia Pascal-GPUs</li> </ul> |
+| <b>GPU-Raytracing</b>  *Standard: Aktiviert* | Wenn diese Option aktiviert ist, wird Raytracing auf der GPU für [kompatible Baker ausgeführt](https://experienceleague.adobe.com/de/docs/substance-3d/bakers/features/gpu-raytracing).   Je nach NVIDIA-GPU-Architektur sind die folgenden GPU-Raytracing-Backends die Standardeinstellungen:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>DXR</i>: Touring und neuer</li> <li data-preserve-html="true"><i>Optix</i>: Pascal und Maxwell</li> </ul>  **Hinweis:** Weitere Informationen zu GPU-gestützten Bakern finden Sie im Abschnitt [GPU-Raytracing](https://experienceleague.adobe.com/de/docs/substance-3d/bakers/features/gpu-raytracing) der Dokumentation [Substance Bakers](https://experienceleague.adobe.com/de/docs/substance-3d/bakers/home).  **Tipp:** Sie können die folgenden *Befehlszeilenargumente* verwenden, wenn Sie die Anwendung starten, um *die Verwendung eines anderen GPU-Raytracing-Backends zu erzwingen*: <ul data-preserve-html="true"> <li data-preserve-html="true"><code>—force-optix</code> : Erzwingen der Verwendung von Optix auf Nvidia Turing oder neueren GPUs</li> <li data-preserve-html="true"><code>—force-dxr</code> : die Verwendung von DXR auf Nvidia Pascal-GPUs erzwingen</li> </ul> |
 
 ## Bibliothek
 
@@ -201,18 +199,18 @@ Weitere Informationen finden Sie auf der Seite [Projekteinstellungen](../../inte
 
 ## Kürzel
 
-Sie können benutzerdefinierte Tastaturbefehle zum Erstellen von Knoten in Diagrammen zuweisen.
+Sie können benutzerdefinierte Tastaturbefehle zum Erstellen von Knoten in Graf zuweisen.
 
-Verknüpfungen können für Knoten in allen Diagrammtypen zugewiesen werden: [Substance graphs](../../compositing-graphs/substance-compositing-graphs.md), [Substance function graphs](../../function-graphs/function-graphs.md) und [FX-Map graphs](../../function-graphs/fxmaps/fxmaps.md).
+Kurzbefehle können für Graf aller Knotenarten zugewiesen werden: [Substance-Graf](../../compositing-graphs/substance-compositing-graphs.md), [Substance-Graf](../../function-graphs/function-graphs.md) und [FX-Map-Graf](../../function-graphs/fxmaps/fxmaps.md).
 
-Jedem Knoten kann eine Verknüpfung zugewiesen werden, sogar benutzerdefinierte Bibliotheksknoten. Dieselbe Tastenkombination kann in verschiedenen Diagrammtypen zugewiesen werden. Standardmäßig sind keine Tastaturbefehle zugewiesen, Sie können dies nach Ihren Wünschen anpassen.
+Jedem Knoten kann ein Tastaturbefehl zugewiesen werden, sogar benutzerdefinierte Bibliotheksknoten. Ein und derselbe Tastaturbefehl kann unterschiedlichen Grafen zugeordnet werden. Standardmäßig sind keine Tastaturbefehle zugewiesen, Sie können dies nach Ihren Wünschen anpassen.
 
-Bei einem Konflikt mit einem anderen Knoten-Tastaturbefehl oder einem integrierten Programmbefehl wird der Eintrag hervorgehoben und eine Warnung wird angezeigt. Der Tastaturbefehl hat *keine Auswirkungen*, bis der Konflikt gelöst ist.
+Bei einem Konflikt mit einem anderen Node Tastaturbefehl oder einem eingebauten Programm Tastaturbefehl wird der Eintrag hervorgehoben und eine Warnmeldung angezeigt. Der Tastaturbefehl hat *keine Auswirkungen*, bis der Konflikt gelöst ist.
 
 >[!IMPORTANT]
 >
 > Von Python-Plug-ins überschriebene Tastaturbefehle
 > 
-> Wenn ein Python-Plug-in einen Tastaturbefehl definiert, der einem Knoten zugewiesen ist, überschreibt das Plug-in diesen Tastaturbefehl. Das bedeutet, dass die Taste die Plug-in-Aktion auslöst, anstatt einen Knoten zu erstellen.
+> Wenn ein Python-Plug-in einen Tastatur-Tastaturbefehl definiert, der einem Knoten zugewiesen ist, überschreibt das Plug-in diesen Tastaturbefehl. Das bedeutet, dass die Taste die Plug-in-Aktion auslöst, anstatt einen Knoten zu erstellen.
 > 
 > Dies ist bereits bei den Tasten H, S und V der Fall, die von den [Knotenausrichtungstools](../../interface/the-graph-view/node-alignment-tools/node-alignment-tools.md) verwendet werden.

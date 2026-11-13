@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/working-with-3d-scenes.html"
 breadcrumb-title: ""
-description: Erfahren Sie, wie Sie 3D-Szenen in Substance 3D Designer importieren, bearbeiten und mit ihnen arbeiten können, um eine Vorschau Ihrer Materialien anzuzeigen und sie zu testen.
+description: Erfahren Sie, wie Sie 3D-Szenen in Substance 3D Designer importieren, bearbeiten und mit ihnen arbeiten können, um Ihre Materials in der Vorschau anzuzeigen und zu testen.
 helpx_creative_field: ""
 helpx_description: Designer > Working with 3D scenes
 helpx_experience_level: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Arbeiten mit 3D-Szenen
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: b1404a9f03e3156f5fba0e499bbe41dbc79b7308
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '862'
 ht-degree: 0%
@@ -22,25 +22,25 @@ ht-degree: 0%
 
 Mit Designer können Sie [3D-Szenen](../glossary/glossary.md) laden, um Materialien im Kontext zu bearbeiten. Eine Liste der unterstützten Dateiformate für 3D-Szenen finden Sie hier, einschließlich einer Liste der unterstützten Funktionen für jedes Format. <b>&lt;Link erforderlich></b>
 
-Beim Arbeiten im Kontext wird [&#128279;](../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)eines der [Materialien](../glossary/glossary.md) der Szene überschrieben, um es durch ein in Designer erstelltes Material zu ersetzen.\
-Sie können mit einer beliebigen Grafikvorlage aus Designer beginnen oder [Werte und Strukturen](../working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md) aus dem Substance-Material der 3D-Szene extrahieren.
+Beim Arbeiten im Kontext wird [&#128279;](../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)eines der [Material](../glossary/glossary.md) der Szene überschrieben, um es durch ein in Designer erstelltes Material zu ersetzen.\
+Sie können mit einer beliebigen Substance-Graf-Vorlage in Designer von vorne beginnen oder [Werte und Texturen](../working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md) aus dem Material der 3D-Szene als Ausgangspunkt extrahieren.
 
-Wenn Sie mit der 3D-Szene fertig sind, können Sie die 3D-Szene [in eine neue Datei exportieren](../working-with-3d-scenes/exporting-scenes/exporting-scenes.md), um sie in einer anderen Anwendung zu importieren.
+Wenn Sie mit den 3D-Szenen fertig sind, können Sie sie [exportieren](../working-with-3d-scenes/exporting-scenes/exporting-scenes.md) in eine neue Datei, die in einer anderen Anwendung importiert werden soll.
 
-Beim Exportieren in USD-Formate kann dieser Workflow vollständig <b>nicht-destruktiv</b> sein, d. h., es werden nur Bearbeitungen und Ergänzungen exportiert.
+Beim Exportieren in USD Formate kann dieser Workflow vollständig <b>nicht-destruktiv</b> sein, d. h., es werden nur Bearbeitungen und Ergänzungen exportiert.
 
 Zuerst müssen Sie eine 3D-Szene laden, an der Sie arbeiten möchten, und in der Lage sein, ihren Status in Designer sitzungsübergreifend beizubehalten.
 
 ## Inhalte von 3D-Szenen
 
-Beim Laden einer 3D-Szene hat Designer eine eigene Szene erstellt, um diese zu hosten.
+Beim Laden einer 3D-Szene hat Designer eine eigene Szene erstellt, um sie zu hosten.
 
 Sie können mit den folgenden Inhalten der Szene interagieren:
 
-* <b>Materialien:</b> Alle in der Szene verwendeten Materialien können mit einer von Designer erstellten Kopie [überschrieben](../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) werden. Sie können die [Materialeigenschaften](../interface/3d-view/material-properties/material-properties.md) dieser Kopie mit Rohwerten oder Texturen aus einem Substance-Graphen bearbeiten.
-* <b>Gitter:</b> Die Geometrie kann direkt im Viewport oder im [Szenenbrowser](../interface/3d-view/scene-browser/scene-browser.md) ausgewählt werden, um auf die Materialaktionen zuzugreifen ([override](../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md), [reset](../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md), [In Substance-Diagramm extrahieren](../working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md)).
-* <b>Lichter:</b> Alle Lichter in der Szene können im [Szenenbrowser](../interface/3d-view/scene-browser/scene-browser.md) deaktiviert werden.
-* <b>Kameras:</b> jede in der Szene erkannte Kamera wird der von Designer hinzugefügten Kamera als Vorgabe hinzugefügt.
+* <b>Material:</b> Alle in der Szene verwendeten Material können [überschrieben](../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) werden, wobei eine von Designer erstellte Kopie vorhanden ist. Sie können die [Material-Eigenschaften](../interface/3d-view/material-properties/material-properties.md) dieser Kopie mit Rohwerten oder Texturen von einem Substance-Graf bearbeiten.
+* <b>Mesh:</b> Die Geometrie kann direkt im Viewport oder im [Szene-Browser](../interface/3d-view/scene-browser/scene-browser.md) ausgewählt werden, um auf die Material-Aktionen zuzugreifen ([override](../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md), [reset](../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md), [Auf Substance-Graf extrahieren](../working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md)).
+* <b>Lights:</b> Alle Lights in der Szene können im [Szene-Browser deaktiviert werden](../interface/3d-view/scene-browser/scene-browser.md).
+* <b>Kameras:</b> Alle in der Szene erkannten Kameras werden der von Designer hinzugefügten Kamera als Vorgabe hinzugefügt.
 
 ![Inhalt einer 3D-Szene](working-with-3d-scenes.resources/loaded3DScene.png "Inhalt einer 3D-Szene"){zoomable="yes"}
 
@@ -122,9 +122,9 @@ Alle von Designer erstellten Elemente werden im Szene-Browser mit <b>fetten Beze
 </tr>
 </table>
 
-## Szenenstatusdateien
+## Szene-Statusdateien
 
-Nachdem Sie Materialien, Kamera, Lichter usw. in der 3D-Ansicht eingerichtet haben, kann dieser Status in einer Szenenstatusdatei (.sbsscn) gespeichert werden, die später geladen werden kann, um diesen Status wiederherzustellen. Unter Umständen möchten Sie beispielsweise einige Szenen für die Vorschau verschiedener Materialarten oder für eine bestimmte Lichtumgebung einrichten.
+Nach dem Einrichten eines Materials, einer Kamera, einer Beleuchtung usw. in der 3D-Ansicht kann dieser Zustand in einer Szene-Statusdatei (.sbsscn) gespeichert werden, die später geladen werden kann, um diesen Zustand wiederherzustellen. Unter Umständen möchten Sie beispielsweise einige Szenen für die Vorschau verschiedener Materialien oder für eine bestimmte Lichtumgebung einrichten.
 
 ![Szenen-Statusdatei laden](working-with-3d-scenes.resources/loadSceneStateFile.gif "Szenen-Statusdatei laden"){zoomable="yes"}
 

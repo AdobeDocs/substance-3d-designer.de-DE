@@ -1,13 +1,11 @@
 ---
 title: 'Subtraktionsglättung '
 description: 'Designer > Substance-Compositing-Grafen > Knotenreferenz für Substance-Compositing-Grafen > Knotenbibliothek > SDF-Funktion > Operator > Subtraktionsablauf '
-source-git-commit: 68fa6e85c7fe7318a4dafd491f9dc9e945a458e2
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '116'
 ht-degree: 1%
-
 ---
-
 
 # Subtraktionsglättung
 
@@ -40,6 +38,6 @@ Subtrahiert das Volumen der SDF 1 -Form von der SDF 2 -Form, wobei eine anpassba
 
 |  |  |
 | :--- | :--- |
-| <b>SDF 1</b> *Gleitend* | Die SDF-Form, von der subtrahiert wird. |
-| <b>SDF 2</b> *Gleitend* | Die SDF-Form wird von der SDF 1-Form subtrahiert. |
-| <b>Smoothness</b> *Gleitend* | Die Glättung, die am Schnittpunkt der beiden Formen angewendet wird.<br><br><i>Hinweis:</i> harte Kanten können an den Schnittpunkten der Glättungsradien auftreten. |
+| <b>SDF 1</b> *Fließkommazahl* | Die SDF-Form, von der subtrahiert wird. |
+| <b>SDF 2</b> *Fließkommazahl* | Die SDF-Form wird von der SDF 1-Form subtrahiert. |
+| <b>Smoothness</b> *Fließkommazahl* | Die Glättung, die am Schnittpunkt der beiden Formen angewendet wird.<br><br><i>Hinweis:</i> harte Kanten können an den Schnittpunkten der Glättungsradien auftreten. |

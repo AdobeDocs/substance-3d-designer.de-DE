@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/getting-started/workflow-overview.html"
 breadcrumb-title: ""
-description: Lernen Sie den grundlegenden Workflow zur Erstellung von Verfahrensmaterialien in Substance 3D Designer kennen.
+description: Lernen Sie den grundlegenden Workflow zur Erstellung prozeduraler Materialien in Substance 3D Designer kennen.
 helpx_creative_field: ""
 helpx_description: Designer > Getting started > Workflow overview
 helpx_experience_level: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Workflow-Übersicht
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 21ee545724852c876444dcf3ed4a82af8d1e3715
+source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 0%
@@ -30,9 +30,9 @@ Das Arbeiten in Designer unterscheidet sich von anderen 2D-Bildbearbeitungsprogr
 Der Hauptvorteil besteht darin, dass Ihr Arbeitsablauf **nicht linear** wird: Im Gegensatz zu Aktionen, die manuell ausgeführt werden und in einen Verlaufsknoten gehen, können Sie einen Stapel jederzeit austauschen oder ändern.
 Wenn du feststellst, dass deine allererste Anpassung des Kontrasts, die das Endergebnis beeinflusst hat, zu intensiv war, kannst du immer noch zurückgehen und sie anpassen oder sogar ganz ausschneiden, ohne all die Arbeit zu verlieren, die du hinterher geleistet hast.
 
-![Graph-Instanzen vereinfacht](workflow-overview.resources/sub-graph.png "Graph-Instanzen vereinfacht")
+![Vereinfachte Grapheninstanzen](workflow-overview.resources/sub-graph.png "Vereinfachte Grapheninstanzen")
 
-## Arbeitsablauf für Grafikinstanzen
+## Arbeitsablauf für Grapheninstanzen
 
 Das Instanziieren von Grafen ist ein wichtiger Prozess in Designer. Sie können eigene Graf erstellen, indem Sie einen Knoten oder einen Teil eines Grafen als wiederverwendbaren Knoten verpacken. Diese werden [Instanzknoten](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) genannt und ermöglichen es Ihnen, effizienter zu arbeiten, indem Sie Graf wiederverwenden.\
 Beispiel: Haben Sie eine tolle Technik für Kantenverschleiß entwickelt? Teilen Sie diesen in einen separaten Graf auf und verwenden Sie ihn in anderen Projekten wieder!
@@ -116,7 +116,7 @@ In diesem Beispiel werden [Verknüpfungserstellungsmodi](../../interface/the-gra
 </td>
 <td style="border: 0;">
 
-### Substance-Funktionsdiagramme
+### Substance, Funktion Graf
 
 </td>
 </tr>
@@ -133,13 +133,13 @@ Funktionen können in vielen verschiedenen Kontexten verwendet werden, wobei die
 
 #### Beispiele
 
-Im Folgenden finden Sie einige Beispiele aus gängigen Anwendungsfällen für Substance-Funktionsdiagramme.
+Im Folgenden finden Sie einige Beispiele von gängigen Anwendungsfällen für Substance-Funktions-Graf.
 
 +++ Einfache Funktion
 
-![Einfaches Funktionsdiagramm](workflow-overview.resources/lerpfunction.png "Einfaches Funktionsdiagramm"){width="256px" zoomable="yes"}
+![Simple function Graf](workflow-overview.resources/lerpfunction.png "Simple function Graf"){width="256px" zoomable="yes"}
 
-Eine einfache Funktion im Kontext eines exponierten Parameters. Es erhält einen Eingangs-Gleitkommawert namens &quot;Intensität&quot;, der von 0 bis 1 geht (ein Bereich, der leicht zu verstehen ist) und weist ihn einem festgelegten Bereich von 0,1 bis 0,8 neu zu. Wenn der Benutzer also die Intensität auf 0 setzt, wird intern 0,1 verwendet, wenn die Benutzeroberfläche auf 1 gesetzt ist, wird 0,8 verwendet und jeder Wert dazwischen wird linear interpoliert. Dieser Funktionstyp wird häufig verwendet, wenn [&#x200B; Parameter &#x200B;](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) verfügbar macht, aber benutzerdefinierte Funktionen verwendet werden.
+Eine einfache Funktion im Kontext eines freigelegten Parameters. Es erhält einen Eingangs-Gleitkommawert namens &quot;Intensität&quot;, der von 0 bis 1 geht (ein Bereich, der leicht zu verstehen ist) und weist ihn einem festgelegten Bereich von 0,1 bis 0,8 neu zu. Wenn der Benutzer also die Intensität auf 0 setzt, wird intern 0,1 verwendet, wenn die Benutzeroberfläche auf 1 gesetzt ist, wird 0,8 verwendet und jeder Wert dazwischen wird linear interpoliert. Dieser Funktionstyp wird häufig verwendet, wenn [&#x200B; Parameter &#x200B;](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) legt, aber benutzerdefinierte Funktionen verwendet werden.
 
 Diese Funktion könnte auch als `lerp(0.1, 0.8, Intensity)` in einem Pseudocode ähnlich wie HLSL oder GLSL geschrieben werden.
 
@@ -149,9 +149,9 @@ Diese Funktion könnte auch als `lerp(0.1, 0.8, Intensity)` in einem Pseudocode 
 
 ![Erweiterte Funktion](workflow-overview.resources/pixel-function.png "Erweiterte Funktion"){width="512px" zoomable="yes"}
 
-Diese erweiterte Funktion zeigt die inneren Funktionen eines [Pixelprozessors](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md), der zum Anpassen des Farbtons einer Farbmapeingabe basierend auf der Intensität einer zweiten Graustufenmaskeneingabe vorgesehen ist.
+Diese erweiterte Funktion zeigt die Innenfunktionen eines [Pixelprozessors](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md), der zum Anpassen des Farbtons einer Farbmapeingabe basierend auf der Intensität einer zweiten Graustufenmaskeneingabe vorgesehen ist.
 
-Es erfasst beide Eingaben mit der Variablen &quot;$pos&quot; des Systems, entfernt dann das Alpha, konvertiert den Farbwert in HSL und ändert die Farbtonkomponente, indem es mit dem aufgenommenen Graustufenwert multipliziert wird. Anschließend wird der Vektor neu zusammengestellt, die HSL wieder in RGB konvertiert und das Alpha für die endgültige Ausgabe wieder hinzugefügt.
+Es erfasst beide Eingänge mit der Variablen &quot;$pos&quot; des Systems, entfernt dann das Alpha, konvertiert den Farbwert in HSL und modifiziert die Farbtonkomponente, indem es mit dem aufgenommenen Graustufenwert multipliziert wird. Anschließend wird der Vektor neu zusammengestellt, die HSL wieder in RGB konvertiert und das Alpha für die endgültige Ausgabe wieder hinzugefügt.
 
 im Pseudocode wäre dies eine viel kompliziertere Funktion, die nicht auf eine einzelne Zeile passen würde.
 
