@@ -1,7 +1,7 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/value-processor.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/value-processor.html"
 breadcrumb-title: ""
-description: Verwenden Sie den Knoten Wertprozessor , um Texturwerte mit mathematischen Operationen für benutzerdefinierte Anpassungen zu verarbeiten und zu bearbeiten.
+description: Verwenden Sie den Wertprozessor, um die Werte der Texturen mithilfe mathematischer Operationen zu verarbeiten und zu bearbeiten, um benutzerdefinierte Anpassungen vorzunehmen.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Value processor
 helpx_experience_level: ""
@@ -10,9 +10,10 @@ helpx_tags: ""
 title: Wertprozessor
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '156'
+source-wordcount: '170'
 ht-degree: 3%
 ---
 
@@ -22,16 +23,16 @@ ht-degree: 3%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomknoten: Wertprozessor](value-processor.resources/comp_valueprocessor_1.png "Atomischer Knoten: Wertprozessor "){width="100%"}
+![Elementare Knoten: Wertprozessor](../atomic-nodes.resources/comp_valueprocessor.png "Elementare Knoten: Wertprozessor"){width="200px"}
 
-<b>In:</b> Atomknoten
+<b>In:</b> Elementare Knoten
 
 </td>
 <td style="border: 0; width:66.66%; vertical-align:top" width="66.66%" valign="top">
 
-Berechnet ein [Substance-Funktionsdiagramm &#x200B;](../../../../function-graphs/the-function-graph/the-function-graph.md) und gibt dessen Ergebnis aus.
+Berechnet einen [Substance-Funktionswert Graf](../../../../function-graphs/the-function-graph/the-function-graph.md) und gibt sein Ergebnis aus.
 
-Er ist mit einem [Pixelprozessor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) vergleichbar, mit dem Unterschied, dass er nicht für jedes Pixel eine Funktion, sondern einen einzigen Wert berechnet und es [&#x200B; in einem Substance-Diagramm verfügbar macht](../../../../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md).
+Sie ist mit einem [Pixelprozessor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) vergleichbar, mit dem Unterschied, dass sie nicht für jeden Pixel eine Funktion berechnet, sondern einen einzigen Wert und ihn [ in einem Substance-Graf ](../../../../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md) verfügbar macht.
 
 </td>
 </tr>
@@ -48,18 +49,19 @@ Er ist mit einem [Pixelprozessor](../../../../compositing-graphs/nodes-reference
 
 >[!TIP]
 >
-> Dieser Knoten ist ein guter Ausgangspunkt für das Erlernen von [Substance-Funktionsdiagrammen](../../../../function-graphs/the-function-graph/the-function-graph.md).
+> Dieser Knoten ist ein guter Ausgangspunkt, um mehr über die [Substance-Grafen](../../../../function-graphs/the-function-graph/the-function-graph.md) zu erfahren.
+> Beachten Sie außerdem, dass die Arbeit mit diesem Knotentyp und die Durchführung mathematischer Operationen zwingend erforderlich sind, um diesen Graf vollständig zu entfernen.
 > 
-> Beachten Sie auch, dass die Arbeit mit dieser Art von Graphen und die Durchführung mathematischer Operationen zwingend erforderlich ist, um alles aus diesem Knoten herauszuholen.
+> Die Knotenseite [Pixelprozessor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) bietet nützliche Beispielprojekte für die Arbeit mit Grafen.
 
 
 ## Parameter
 
 |  |  |
 | --- | --- |
-| <b>Werteprozessorfunktion</b> *Beliebiger verfügbarer Werttyp* | [Substance-Funktionsgraph &#x200B;](../../../../function-graphs/the-function-graph/the-function-graph.md) zur Berechnung des Ausgabewerts ausgewertet. |
+| <b>Wertprozessor-Funktion</b> *Beliebiger verfügbarer Werttyp* | [Graf der Substance-Funktion ](../../../../function-graphs/the-function-graph/the-function-graph.md) zur Berechnung des Ausgabewerts ausgewertet. |
 
-## Eingangsanschlüsse
+## Eingabe-Verbindungen
 
 |  |  |
 | --- | --- |

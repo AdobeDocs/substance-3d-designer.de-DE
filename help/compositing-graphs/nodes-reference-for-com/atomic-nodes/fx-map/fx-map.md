@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/fx-map.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/fx-map.html"
 breadcrumb-title: ""
 description: Verwenden Sie den Knoten "FX-Map", um Funktions-Grafen auf Texturen anzuwenden, die prozedurale Muster und Effekte erzeugen.
 helpx_creative_field: ""
@@ -10,9 +10,10 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '321'
+source-wordcount: '331'
 ht-degree: 1%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Elementare Knoten: FX-Map](fx-map.resources/fxmap.png "Elementare Knoten: FX-Map"){width="100%"}
+![Elementare Knoten: FX-Map](../atomic-nodes.resources/comp_fxmaps.png "Elementare Knoten: FX-Map"){width="200px"}
 
 <b>In:</b> Elementare Knoten
 
@@ -57,7 +58,7 @@ Er ist einer der leistungsstärksten elementare Knoten und der komplexeste in de
 > Es wird empfohlen, sich mit allen Aspekten der Software vertraut zu machen und keine Probleme beim Erstellen von [mathematischen Funktionen](../../../../function-graphs/function-graphs.md) für Parameter zu haben, bevor Sie versuchen, den FX-Map-Knoten zu verwenden.
 
 
-Beachten Sie, dass im Gegensatz zu anderen Knoten der größte Teil des Verhaltens eines FX-Map nicht durch die Parameter bestimmt wird, sondern [&#x200B; durch Bearbeiten der FX-Map-Funktionen](../../../../function-graphs/fxmaps/fxmaps.md), die sich darin befinden.
+Beachten Sie, dass im Gegensatz zu anderen Knoten der größte Teil des Verhaltens eines FX-Map nicht durch die Parameter bestimmt wird, sondern [ durch Bearbeiten der FX-Map-Funktionen](../../../../function-graphs/fxmaps/fxmaps.md), die sich darin befinden.
 
 |  |  |
 | --- | --- |
@@ -65,7 +66,7 @@ Beachten Sie, dass im Gegensatz zu anderen Knoten der größte Teil des Verhalte
 | <b>Hintergrund</b> *Fließkommazahl/Fließkommazahl4* | Legt die Anfangsfarbe des Hintergrunds fest, mit der die Ergebnisse zusammengefügt werden. |
 | <b>Renderregion</b> *Fließkommazahl4* | Ermöglicht es Ihnen, den ersten Pixelbereich für jede Seite des FX-Map festzulegen, was zu einem dehnend Effekt führt. |
 | <b>Region der Kachelung</b> *Fließkommazahl4* | Ermöglicht das Versetzen der Kachelung des FX-Map. |
-| <b>Außerhalb abrufen</b> *Boolesche Wert* | Führt eine Optimierung durch [Auslesen von &#x200B;](../../../../glossary/glossary.md) Mustern durch, die außerhalb des normalen Bereichs liegen. |
+| <b>Außerhalb abrufen</b> *Boolesche Wert* | Führt eine Optimierung durch [Auslesen von ](../../../../learning-tutorials/essentials/glossary/glossary.md#c) Mustern durch, die außerhalb des normalen Bereichs liegen. |
 | <b>Rauheit</b> *Fließkommazahl* | Funktioniert als Tiefe- und Deckkraftmultiplikator. Es wendet eine Voreinstellung auf den FX-Map-Mischprozess an. |
 | <b>Globale Deckkraft</b> *Fließkommazahl* | Legt die globale Deckkraft der Ausgabe der FX-Map fest. |
 
@@ -84,3 +85,10 @@ Beachten Sie, dass im Gegensatz zu anderen Knoten der größte Teil des Verhalte
 ## Beispiele
 
 ![](fx-map.resources/image2015-9-10-17-28-32.png)
+
+## Beispielprojekte
+
+<table style="border: 0">
+{{sample-fx-maps-Raster}}
+{{sample-fx-maps-Rauschen}}
+</table>

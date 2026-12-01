@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/text.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/text.html"
 breadcrumb-title: ""
 description: Verwenden Sie den Knoten "Text", um Texturen mit anpassbaren Schriftarten und Stilen zum Erstellen textbasierter Muster zu generieren.
 helpx_creative_field: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Text
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 1%
@@ -22,9 +23,9 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomknoten: Text](text.resources/comp_text_1.png "Elementare Knoten: Text"){width="100%"}
+![Elementare Knoten: Text](../atomic-nodes.resources/comp_text.png "Elementare Knoten: Text"){width="200px"}
 
-<b>In:</b> Atomknoten
+<b>In:</b> Elementare Knoten
 
 </td>
 <td style="border: 0; width:66.66%; vertical-align:top" width="66.66%" valign="top">
@@ -55,17 +56,17 @@ Wenn ein Graf, der Text verwendet, in sbsar veröffentlicht wird, wird die Schri
 
 |  |  |
 | --- | --- |
-| <b>Farbmodus</b> *Boolescher Wert* | Schaltet zwischen einem Graustufen- und einem Farbausgabebild um. |
+| <b>Farbmodus</b> *Boolesche Wert* | Schaltet zwischen einem Graustufen- und einem Farbausgabebild um. |
 | <b>Text</b> *Zeichenfolge* | Legt die Textbeschreibung fest. |
 | <b>Schrift</b> *Zeichenfolge* | Die Schriftenressource, die zum Rendern des Textes verwendet wird. |
-| <b>Schriftgröße</b> *Gleitend* | Die Schriftgröße für den Text in Punkt. |
-| <b>Ausrichtung</b> *Integer* | Legt die Textausrichtung als links, zentriert (Standard) oder rechts fest. |
-| <b>Transformation</b> *Float4* | Die 2x2-Transformationsmatrix, die auf den gerenderten Text angewendet wird. |
-| <b>Position</b> *Float2* | Die Position des Textes im Ausgabebild. |
-| <b>Hintergrund</b> *Gleitend/Gleitend4* | Die Hintergrundfarbe des Ausgabebilds. |
-| <b>Schriftfarbe</b> *Gleitend/Gleitend4* | Die Farbe des Textes. |
+| <b>Schriftgröße</b> *Fließkommazahl* | Die Schriftgröße für den Text in Punkt. |
+| <b>Ausrichtung</b> *Ganzzahl* | Legt die Textausrichtung als links, zentriert (Standard) oder rechts fest. |
+| <b>Transformation</b> *Fließkommazahl4* | Die 2x2-Transformationsmatrix, die auf den gerenderten Text angewendet wird. |
+| <b>Position</b> *Fließkommazahl2* | Die Position des Textes im Ausgabebild. |
+| <b>Hintergrund</b> *Fließkommazahl/Fließkommazahl4* | Die Hintergrundfarbe des Ausgabebilds. |
+| <b>Schriftfarbe</b> *Fließkommazahl/Fließkommazahl4* | Die Farbe des Textes. |
 
-## Eingangsanschlüsse
+## Eingabe-Verbindungen
 
 |  |  |
 | --- | --- |
