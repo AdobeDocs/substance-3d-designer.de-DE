@@ -63,7 +63,7 @@ SDF-Funktion-Nodes sind für die Verwendung in dedizierten Substance-Funktions-G
 Knotenparameter, die als Funktion ausgedrückt werden sollen, verwenden einen &#39;Edit function&#39;-Button.
 
 Was Sie über Substance-Funktions-Graf wissen müssen:
-* Ähnlich wie Substance-Graf sind Knoten-Verbindungen *spezialisiert*, d. h., sie können nur mit anderen Verbindungen von *zusammenpassender Farbe* [verbunden werden, die ihren Typ ](../../../function-graphs/nodes-reference-for-fun/function-nodes-overview/function-nodes-overview.md#color-coding) darstellen.
+* Ähnlich wie Substance-Graf sind Knoten-Verbindungen *spezialisiert*, d. h., sie können nur mit anderen Verbindungen von *zusammenpassender Farbe* [verbunden werden, die ihren Typ &#x200B;](../../../function-graphs/nodes-reference-for-fun/function-nodes-overview/function-nodes-overview.md#color-coding) darstellen.
 * Knoten haben keine Parameter, sie können nur Eingaben haben. (Mit einigen wenigen Ausnahmen)
 * Der Graf verfügt über einen einzigen Ausgabeknoten. Klicken Sie mit der rechten Maustaste auf einen Knoten, und wählen Sie `Set as output` aus, um ihn als Ausgabeknoten festzulegen.
 * Ähnlich wie Substance-Graf gibt es *atomic* Nodes - die Basisbausteine - und *instance* Nodes, die andere Substance-Funktionsknoten darstellen.
@@ -89,7 +89,7 @@ Der Knoten [Physische Sonne/Himmel](../../../compositing-graphs/nodes-reference-
 
 >[!TIP]
 > 
-> <table style="border: none"><tr style="border: none"><td style="border: none; vertical-align: top"><p>Alle SDF-Funktion-Nodes sowie ihre Eingabe-Verbindungen enthalten QuickInfos, die Ihnen mehr über ihren Zweck und ihre Verwendung verraten.</p><p>Schauen Sie sie sich an!</p></td><td style="border: none; width: 33%; vertical-align: top"><img src="working-with-sdf-functions.resources/working-with-sdf-tooltips.png" alt="QuickInfo für die Eingabe von Verbindung auf dem Knoten "SDF-Funktion"." /></td></tr></table>
+> <table style="border: none"><tr style="border: none"><td style="border: none; vertical-align: top"><p>Alle SDF-Funktion-Nodes sowie ihre Eingabe-Verbindungen enthalten QuickInfos, die Ihnen mehr über ihren Zweck und ihre Verwendung verraten.</p><p>Schauen Sie sie sich an!</p></td><td style="border: none; width: 33%; vertical-align: top"><img src="working-with-sdf-functions.resources/working-with-sdf-tooltips.png" alt="QuickInfo für die Eingabe von Verbindung auf dem Knoten &quot;SDF-Funktion&quot;." /></td></tr></table>
 
 ### Knotenwerte festlegen
 
@@ -104,7 +104,7 @@ Die meisten Eingabeknoten von SDF-Funktion-Verbindungen haben einen Standardwert
 
 >[!TIP]
 > 
-> <table style="border: none"><tr style="border: none"><td style="border: none; vertical-align: top"><p>Wenn Sie einige Werte nicht immer sichtbar halten müssen, docken Sie Knoten mit der Taste "<code>D</code>" an, um Platz zu sparen und den Graf zu optimieren.</p><p>Sie können die Werte auch mithilfe von Kommentaren verfolgen.</p></td><td style="border: none; width: 67%; vertical-align: top"><img src="working-with-sdf-functions.resources/working-with-sdf-docked-nodes.png" alt="QuickInfo für die Eingabe von Verbindung auf dem Knoten "SDF-Funktion"." /></td></tr></table>
+> <table style="border: none"><tr style="border: none"><td style="border: none; vertical-align: top"><p>Wenn Sie einige Werte nicht immer sichtbar halten müssen, docken Sie Knoten mit der Taste "<code>D</code>" an, um Platz zu sparen und den Graf zu optimieren.</p><p>Sie können die Werte auch mithilfe von Kommentaren verfolgen.</p></td><td style="border: none; width: 67%; vertical-align: top"><img src="working-with-sdf-functions.resources/working-with-sdf-docked-nodes.png" alt="QuickInfo für die Eingabe von Verbindung auf dem Knoten &quot;SDF-Funktion&quot;." /></td></tr></table>
 
 
 ### Der Begrenzungs-Rahmen
@@ -268,10 +268,10 @@ Nachdem Sie eine SDF-Funktion im Kontext des 3D-Anzeigeknotens abgeschlossen hab
 Setzen Sie den **Shape type**-Parameter auf `SDF function`, wechseln Sie dann zum **Pattern SDF-Funktion**-Parameter und klicken Sie auf die Schaltfläche **Edit function**, um den Funktions-Graf des Parameters zu öffnen.
 Anschließend können Sie die Funktion, die Sie vom 3D-Anzeigeknoten kopiert haben, in diesen Graf einfügen. (Vergessen Sie nicht, den Ausgabeknoten des Grafen erneut einzustellen!)
 
-Stellen Sie sicher, dass Sie den **SDF-Begrenzungsparameter size** auf den [Begrenzungsparameter ](#the-bounding-frame) anpassen, den Sie im 3D-Anzeigeknoten verwendet haben, und stellen Sie sicher, dass die Form korrekt Rahmen wird.
+Stellen Sie sicher, dass Sie den **SDF-Begrenzungsparameter size** auf den [Begrenzungsparameter &#x200B;](#the-bounding-frame) anpassen, den Sie im 3D-Anzeigeknoten verwendet haben, und stellen Sie sicher, dass die Form korrekt Rahmen wird.
 
 ![Arbeiten mit sdf-shape-splatter-v2.png](working-with-sdf-functions.resources/working-with-sdf-shape-splatter-v2.png)\
-*Form platzieren v2 mit einem **Formentyp**, der auf `SDF function` festgelegt ist. Beachten Sie, dass die Größe des **SDF-Rahmens für den Begrenzungsrahmen**an die Form angepasst wurde.*
+*Form platzieren v2 mit einem **Formentyp**, der auf `SDF function` festgelegt ist. Beachten Sie, dass die Größe des **SDF-Rahmens für den Begrenzungsrahmen**&#x200B;an die Form angepasst wurde.*
 
 >[!TIP]
 > 
@@ -296,7 +296,7 @@ Setzen Sie im 3D-Anzeigeknoten den Parameter **Ausgabe** auf `Material ID`, um d
 
 Material-IDs können von Shape splatter v2 Companion Nodes genutzt werden:
 * [Shape-Splatter v2-Zuordnungsknoten](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2-mapper-color/shape-splatter-v2-mapper-color.md) können diese Material-IDs verwenden, um unterschiedliche Muster zuzuweisen.
-* [Der Formspritzer v2 zum Maskieren von ](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2-to-mask/shape-splatter-v2-to-mask.md) kann Teile von Formen gemäß ihrer Material-ID maskieren.
+* [Der Formspritzer v2 zum Maskieren von &#x200B;](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2-to-mask/shape-splatter-v2-to-mask.md) kann Teile von Formen gemäß ihrer Material-ID maskieren.
 
 <table style="border: none; margin-top: 32px">
     <tr style="border: 0">
