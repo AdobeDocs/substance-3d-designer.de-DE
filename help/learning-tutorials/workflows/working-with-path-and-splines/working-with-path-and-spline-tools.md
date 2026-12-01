@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: Erfahre, wie du mit Pfaden und Spline-Werkzeugen prozedurale Muster und organische Formen in Grafen erstellst.
 helpx_creative_field: ""
@@ -11,7 +11,7 @@ title: Arbeiten mit Pfad-Spline-Werkzeugen
 user-guide-description: ""
 user-guide-title: ""
 hold: true
-source-git-commit: f9d18a20cc884fa5d010504bbd081d0f89c9f268
+source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -85,7 +85,7 @@ Pfad und Spline-Werkzeuge erfordern umfangreiche Berechnungen, sodass Sie einige
 
 Wenn Sie eine dieser beiden Einstellungen in den empfohlenen Zustand ändern, sollten Sie eine deutliche Leistungsverbesserung bemerken.
 
-![Pfadwerkzeuge in Bibliothek](working-with-path-and-spline-tools.resources/PathsTools.jpg "Pfadwerkzeuge in Bibliothek")
+![Pfadwerkzeuge in Bibliothek](working-with-path-and-spline-tools.resources/PathsTools.jpg "Pfadwerkzeuge in Bibliothek"){align="center" width="80%" zoomable="yes"}
 
 ## Pfadwerkzeuge
 
@@ -96,7 +96,7 @@ Das [Pfade-Polygon](../../../compositing-graphs/nodes-reference-for-com/node-lib
 Alternativ können Pfade aus einem Graustufenbild mithilfe des Knotens &quot;[Mask to Paths](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md)&quot; extrahiert werden.\
 Dies ist derzeit die einzige Möglichkeit, komplexe Formen zu erstellen. Sie können die gesamte Library von [Substance Graf Nodes](../../../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md) nutzen, um die Formen zu erstellen, die schließlich in Pfade konvertiert werden.
 
-![Knoten zur Pfaderzeugung](working-with-path-and-spline-tools.resources/paths_generation.png "Knoten zur Pfaderzeugung"){width="600px"}
+![Knoten zur Pfaderzeugung](working-with-path-and-spline-tools.resources/paths_generation.png "Knoten zur Pfaderzeugung"){align="center" width="80%" zoomable="yes"}
 
 ### Bearbeiten von Pfaden
 
@@ -136,7 +136,7 @@ Eine sehr nützliche Kombination, um das Splines-Toolset über Pfade hinweg zu n
 
 <b>Maske > Nach Pfaden maskieren > Pfade nach Spline</b>
 
-![Pfade zu Spline](working-with-path-and-spline-tools.resources/paths_to_spline.png "Pfade zu Spline")
+![Pfade zu Spline](working-with-path-and-spline-tools.resources/paths_to_spline.png "Pfade zu Spline"){align="center" width="80%" zoomable="yes"}
 
 ### Spezifikationen für Pfadformate
 
@@ -145,7 +145,7 @@ Diese Codierung folgt einer Spezifikation, die auf der Seite &quot;[Paths Format
 
 Mit dieser Spezifikation können Sie eigene Scheitelpunkt mit diesem Format erstellen und die [Pfadknoten-Prozessor](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md) optimal nutzen.
 
-![Spline-Werkzeuge in Library](working-with-path-and-spline-tools.resources/SplineTools.jpg "Spline-Werkzeuge in Library")
+![Spline-Werkzeuge in Library](working-with-path-and-spline-tools.resources/SplineTools.jpg "Spline-Werkzeuge in Library"){align="center" width="80%" zoomable="yes"}
 
 ## Spline-Werkzeuge
 
@@ -184,7 +184,7 @@ Daher ist es sehr wichtig, die Reihenfolge zu berücksichtigen, in der Sie Splin
 
 Dies wirkt sich auf Knoten aus, die Splines miteinander kombinieren müssen, z. B. [Spline Bridge (List)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-list/spline-bridge-list.md), [Spline Bridge Mapper](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md) und [Spline Merge List](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-merge-list/spline-merge-list.md).
 
-![Anfügen von Splines mit Link-Erstellungsmodi](working-with-path-and-spline-tools.resources/splines_link_modes.gif "Anfügen von Splines mit Link-Erstellungsmodi")
+![Anfügen von Splines mit Link-Erstellungsmodi](working-with-path-and-spline-tools.resources/splines_link_modes.gif "Anfügen von Splines mit Link-Erstellungsmodi"){align="center" width="80%" zoomable="yes"}
 
 ### Spline-Eingänge und -Ausgänge
 
@@ -211,7 +211,7 @@ Diese Vorschau kann in den Knotenparametern mithilfe der Parameter in der Gruppe
 </td>
 <td style="border: 0;" valign="top">
 
-![Vorschauausgabe auf Spline-Knoten](working-with-path-and-spline-tools.resources/spline_preview_output.png "Vorschauausgabe auf Spline-Knoten")
+![Vorschauausgabe auf Spline-Knoten](working-with-path-and-spline-tools.resources/spline_preview_output.png "Vorschauausgabe auf Spline-Knoten"){zoomable="yes"}
 
 </td>
 </tr>
@@ -219,7 +219,7 @@ Diese Vorschau kann in den Knotenparametern mithilfe der Parameter in der Gruppe
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 ### Als Segmente rendern
 
@@ -228,7 +228,7 @@ Splines sind Kurven ohne inhärente Auflösung. Sie können also unbegrenzt skal
 Um Spline als Pixel zu zeichnen, werden sie von der Werkzeuggruppe in Linien oder Segmente unterteilt, die entlang der Bahn der Splines gezeichnet werden.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
 ![Spline als Segmente gerendert](working-with-path-and-spline-tools.resources/Spline_Segments.jpg "Spline als Segmente gerendert")
 
