@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/home.html"
+helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/home.html"
 breadcrumb-title: ""
 description: Erfahre, wie du mit Substance 3D Designer prozedurale Materialien, Texturen und 3D-Elemente mit knotenbasierten Workflows erstellen kannst.
 helpx_creative_field: ""
@@ -30,7 +30,7 @@ ht-degree: 37%
 </td>
 <td width="90%" style="border: 0;" valign="top">
 
-[Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html) ist eine Material-Authoring-Software, mit der Sie **Texturen** aus prozeduralen Mustern und Rauschen mithilfe eines **Node-Grafen** generieren können. Es enthielt auch leistungsstarke Lösungen zur Visualisierung von 3D-Szenen und **Baking-Texturen**.
+[Substance 3D Designer](https://www.adobe.com/de/products/substance3d-designer.html) ist eine Material-Authoring-Software, mit der Sie **Texturen** aus prozeduralen Mustern und Rauschen mithilfe eines **Node-Grafen** generieren können. Es enthielt auch leistungsstarke Lösungen zur Visualisierung von 3D-Szenen und **Baking-Texturen**.
 
 </td>
 </tr>

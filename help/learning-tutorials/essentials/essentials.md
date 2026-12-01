@@ -42,7 +42,7 @@ Eine Sammlung relevanter Begriffe und Definitionen für die Arbeit in Designer.
 </td>
 <td width="50%" style="border: 0;" valign="top">
 
-[![PBR-Leitfaden](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![PBR-Leitfaden](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/de/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 Verschaffen Sie sich einen genauen Überblick über physikalisch basiertes Rendering (PBR) und wie Sie seine Prinzipien beim Erstellen von Materialien anwenden können.
 
