@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Verlaufsumsetzung
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '1160'
 ht-degree: 2%
@@ -22,7 +23,7 @@ ht-degree: 2%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Elementare Knoten: Verlaufsumsetzung](gradient-map.resources/comp_gradient_1.png "Elementare Knoten: Verlaufsumsetzung"){width="100%"}
+![Elementare Knoten: Verlaufsumsetzung](../atomic-nodes.resources/comp_gradient.png "Elementare Knoten: Verlaufsumsetzung"){width="200px"}
 
 <b>In:</b> Elementare Knoten
 
@@ -163,7 +164,7 @@ Spiegelt die Positionen der ausgewählten Nadeln auf dem Verlauf.
 
 <b>Alle löschen</b>
 
-Entfernt alle Pins aus dem Verlaufsbalken.
+Entfernt alle Nadeln aus dem Verlaufsbalken.
 
 </td>
 <td style="border: 0;" valign="top">
@@ -176,27 +177,27 @@ Entfernt alle Pins aus dem Verlaufsbalken.
 
 <b>Farben umkehren</b>
 
-Mit dieser Schaltfläche werden die Farben der ausgewählten Pins auf ein Negativ gesetzt.
+Mit dieser Schaltfläche werden die Farben der ausgewählten Nadeln auf ein Negativ gesetzt.
 
 <b>Sättigung verringern</b>
 
-Diese Schaltfläche reduziert die Sättigung der Farben, die auf den ausgewählten Pins gesetzt wurden.
+Durch Klicken auf diese Schaltfläche wird die Sättigung der Farben reduziert, die für die ausgewählten Nadeln festgelegt wurden.
 
 ### Interpolationsmodi
 
-Sobald die Pins eingerichtet sind, können Sie mithilfe der verfügbaren Interpolationsmodi steuern, wie Farben von einem Pin zum nächsten übergehen:
+Sobald die Nadeln eingerichtet sind, können Sie mit den verfügbaren Interpolationsmodi steuern, wie Farben von einer Nadel zur nächsten übergehen:
 
 +++Linear
-Standardinterpolationsmodus: wendet eine einfache lineare Interpolation zwischen jedem Pin an, sodass der Verlauf gleichmäßig verläuft.
+Standardinterpolationsmodus: wendet eine einfache lineare Interpolation zwischen den einzelnen Nadeln an, sodass der Verlauf gleichmäßig verläuft.
 
 +++
 
 +++Flache Tangenten
-Wenn Sie sich den Übergang zwischen Verläufen als Bézier-Kurven vorstellen, bei denen Pins Punkte der Kurve sind, legt dieser Modus für diese Punkte horizontale Tangenten fest.
+Wenn Sie sich den Übergang zwischen Verläufen als Bézier-Kurven vorstellen, bei denen Nadeln Kurvenpunkte sind, legt dieser Modus für diese Punkte horizontale Tangenten fest.
 
 Dies führt zu einem Übergang, der an eine stufenlose Interpolation erinnert.
 
-Wenn dieser Modus ausgewählt ist, ist der Parameter <b>Mittelpunkt</b> aktiviert, mit dem Sie die horizontale Position des vertikalen Mittelpunkts der Kurve zwischen den Punkten versetzen können. Dadurch wird die Skala zwischen der &quot;Aus&quot;- und der &quot;In&quot;-Tangente effektiv getippt.
+Wenn dieser Modus ausgewählt ist, ist der Parameter <b>Mittelpunkt</b> aktiviert, mit dem Sie die horizontale Position des vertikalen Mittelpunkts der Kurve zwischen den Punkten versetzen können. Dadurch wird die Skala zwischen der Out- und In-Tangente effektiv geändert.
 
 +++
 
@@ -208,9 +209,9 @@ Wenn dieser Modus aktiviert ist, ist der Parameter <b>Smoothness</b> aktiviert. 
 +++
 
 +++Keine Interpolation
-Die Farbe ändert sich nur an der Position der Pins und bleibt bis zum nächsten Pin entlang des Verlaufsbalkens konstant.
+Die Farbe ändert sich nur an der Position einer Nadel und bleibt bis zur nächsten Nadel entlang des Verlaufsbalkens konstant.
 
-Dies führt zu harten Schritten zwischen den Farben, und nur die von den Pins festgelegten Farben sind auf dem Verlauf vorhanden.
+Dies führt zu sehr intensiven Farbübergängen, sodass nur die von den Nadeln festgelegten Farben auf dem Verlauf vorhanden sind.
 
 +++
 
@@ -289,7 +290,7 @@ In der unteren Hälfte wird die zuvor verwendete Farbe angezeigt. Doppelklicken 
 </tr>
 </table>
 
-Wenn mehrere Pins ausgewählt sind, werden die Schieberegler für RGB, HSV und Alpha in Delta-()-Schieberegler umgewandelt, d. h., sie werden verwendet, um den Wert jedes Pins um denselben Wert zu verschieben.
+Wenn mehrere Nadeln ausgewählt sind, werden die Regler &quot;RGB&quot;, &quot;HSV&quot; und &quot;Alpha&quot; zu Delta-Reglern (), d. h., sie werden verwendet, um den Wert jeder Nadel um denselben Wert zu versetzen.
 
 <table>
 <tr style="border: 0;">
@@ -307,7 +308,7 @@ Darüber hinaus stehen die folgenden Funktionen unter der Farbminiatur als Schal
 
 <b>sRGB</b>: Verwenden Sie den sRGB-Farbraum, um Farben anzuzeigen. Ist die Option deaktiviert, wird der lineare Farbraum verwendet.
 
-<b>Gleitkommawert:</b> Zeigt die Werte der RGB-, HSV- und Alpha-Schieberegler in Gleitkommawerten an.
+<b>Fließkommazahl:</b> Zeigt die Werte der RGB-, HSV- und Alpha-Schieberegler in Gleitkommawerten an.
 
 </td>
 <td width="25.00%" style="border: 0;" valign="top">
@@ -326,7 +327,7 @@ Die Verlaufs-Pipette ist eine der nützlichsten Funktionen dieses Knotens, da Si
 
 Der Regler <b>Genauigkeit</b> hilft Ihnen beim Anpassen des neu erstellten Verlaufs, indem Sie die Anzahl der Tasten erhöhen oder verringern: Je niedriger die Werte sind, desto präziser stimmt der Verlauf mit den ausgewählten Werten überein.
 
-## Eingangsanschlüsse
+## Eingabe-Verbindungen
 
 |  |  |
 | --- | --- |

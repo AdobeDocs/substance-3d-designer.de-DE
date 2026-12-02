@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/blur.html"
 breadcrumb-title: ""
-description: Verwenden Sie den Weichzeichnungsknoten, um Weichzeichnungseffekte auf Texturen anzuwenden, um Details zu glätten und einen weichen Fokuseffekt zu erzeugen.
+description: Verwenden Sie den Weichzeichnungsknoten, um Unschärfe-Effekte auf Texturen anzuwenden, um Details zu glätten und einen Weichzeichnungseffekt zu erzeugen.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > Blur
 helpx_experience_level: ""
@@ -10,9 +10,10 @@ helpx_tags: ""
 title: Weichzeichnen
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: a22681c0410386966a80a0170c62fae57da6ef74
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '170'
+source-wordcount: '172'
 ht-degree: 6%
 ---
 
@@ -22,9 +23,9 @@ ht-degree: 6%
 <tr style="border: 0;">
 <td width="41.60%" style="border: 0;" valign="top">
 
-![Symbol für Weichzeichnerknoten](blur.resources/blur-9.png)
+![Elementare Knoten: Weichzeichnen](../atomic-nodes.resources/comp_blur.png "Elementare Knoten: Weichzeichnen"){width="200px"}
 
-**In:** Atomknoten
+**In:** Elementare Knoten
 
 **Einfach**
 

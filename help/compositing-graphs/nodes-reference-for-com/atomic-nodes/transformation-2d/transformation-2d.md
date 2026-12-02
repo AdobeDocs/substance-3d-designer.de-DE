@@ -10,7 +10,8 @@ helpx_tags: ""
 title: 2D-Transformation
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '375'
 ht-degree: 5%
@@ -22,7 +23,7 @@ ht-degree: 5%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Elementare Knoten: Transformation 2D](transformation-2d.resources/comp_transformation_1.png "Elementare Knoten: Transformation 2D"){width="100%"}
+![Elementare Knoten: Transformation 2D](../atomic-nodes.resources/comp_transformation.png "Elementare Knoten: Transformation 2D"){width="200px"}
 
 <b>In:</b> Elementare Knoten
 
@@ -54,7 +55,7 @@ Es kann jedoch für bestimmte Anwendungen nicht perfekt geeignet sein, sodass di
 >
 > Deaktivieren der Kachelung
 > 
-> Legen Sie die [Vererbung-Methode](../../../../glossary/glossary.md) des [Basisparameters &#x200B;](../../../../glossary/glossary.md) für den &#39;Kachelung-Modus&#39; auf &#39;Absolut&#39; fest. Dann können Sie den Parameterwert auf &#39;Keine Kachelung&#39; festlegen:
+> Legen Sie die [Vererbung-Methode](../../../../learning-tutorials/essentials/glossary/glossary.md#i) des [Basisparameters &#x200B;](../../../../learning-tutorials/essentials/glossary/glossary.md#b) für den &#39;Kachelung-Modus&#39; auf &#39;Absolut&#39; fest. Dann können Sie den Parameterwert auf &#39;Keine Kachelung&#39; festlegen:
 > 
 > ![](transformation-2d.resources/tilingmode.png)
 
@@ -69,8 +70,8 @@ Es kann jedoch für bestimmte Anwendungen nicht perfekt geeignet sein, sodass di
 | --- | --- |
 | <b>Transformationsmatrix</b> *Fließkommazahl4* | Öffne die zugrunde liegende Transformationsmatrix zur direkten Bearbeitung. Ermöglicht es Ihnen, die Drehung und Skalierung zu ändern. Kann auch durch das Gizmo in der 2D-Ansicht angepasst werden.   Warnung: Sie korrelieren nicht direkt mit der Ansicht und sind relative Anpassungen, die in Schritten angewendet werden können. |
 | <b>Offset</b> *Fließkommazahl2* | Definiert den 2D-Versatz des Bilds. Ermöglicht das Ändern der Position oder des Versatzes. Kann auch über das Gizmo in der 2D-Ansicht angepasst werden.   Bezieht sich direkt auf die 2D-Ansicht-Ausgabe. |
-| <b>Mipmap-Modus</b> *Ganzzahl* | Ermöglicht den Wechsel zu einer manuellen [Mipmap](../../../../glossary/glossary.md)-Ebene, die Artefakte in einem Bild mithilfe von Filterungen zur Textur reduziert. |
-| <b>Mipmap-Stufe</b> *Ganzzahl* | Legt die zu verwendende [Mipmap](../../../../glossary/glossary.md)-Ebene fest.     *Verfügbar, wenn &#39;Mipmap mode&#39; auf &#39;Manual&#39; festgelegt ist* |
+| <b>Mipmap-Modus</b> *Ganzzahl* | Ermöglicht den Wechsel zu einer manuellen [Mipmap](../../../../learning-tutorials/essentials/glossary/glossary.md#m)-Ebene, die Artefakte in einem Bild mithilfe von Filterungen zur Textur reduziert. |
+| <b>Mipmap-Stufe</b> *Ganzzahl* | Legt die zu verwendende [Mipmap](../../../../learning-tutorials/essentials/glossary/glossary.md#m)-Ebene fest.     *Verfügbar, wenn &#39;Mipmap mode&#39; auf &#39;Manual&#39; festgelegt ist* |
 | <b>Matte Farbe</b> *Fließkommazahl4* | Die Farbe, die als Hintergrund verwendet wird, wenn die Kachelung der Transformation deaktiviert ist. Legt also die Farbe fest, die verwendet wird, wenn die transformieren Eingabe einen Bereich der Ausgabe nicht abdeckt.   Kann transparent gemacht werden, wenn mit RGBA-Farbe gearbeitet wird. |
 | <b>Filterung</b> *Ganzzahl* | Legt die verwendete Neuberechnungsmethode fest. Funktioniert nicht besonders gut, wenn die Mipmap-Stufe reduziert wird. |
 

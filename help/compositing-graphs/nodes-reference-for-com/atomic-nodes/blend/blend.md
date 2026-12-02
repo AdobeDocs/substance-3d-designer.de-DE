@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Überblenden
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '329'
 ht-degree: 8%
@@ -22,7 +23,7 @@ ht-degree: 8%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Elementare Knoten: Überblendung](blend.resources/comp_blend_1.png "Elementare Knoten: Überblendung"){width="100%"}
+![Elementare Knoten: Überblendung](../atomic-nodes.resources/comp_blend.png "Elementare Knoten: Überblendung"){width="200px"}
 
 <b>In:</b> Elementare Knoten
 
@@ -58,9 +59,9 @@ Die Funktionalität ähnelt der von zwei Ebenen übereinander in [Substance 3D P
 |  |  |
 | --- | --- |
 | <b>Deckkraft</b> *Fließkommazahl* | Deckkraft der Ebene &quot;Vordergrund&quot;, die mit dem Hintergrund verschmilzt. Sie arbeitet unabhängig von der Deckkrafteingabe und dient ihr als zusätzlicher Multiplikator. |
-| <b>Füllmethode</b> *Ganzzahl* [Statisch](../../../../glossary/glossary.md) | Legt den zu verwendenden Mischvorgang fest.   Weitere Informationen finden Sie auf der [dedizierten Seite zu den Füllmethoden](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md). |
-| <b>Alpha-Überblendung</b> *Ganzzahl* [Statisch](../../../../glossary/glossary.md) | Legt das Füllverhalten fest, wenn Farbeingaben Alphakanal aufweisen:<ul data-preserve-html="true"> <li data-preserve-html="true">Quelle Alpha verwenden</li> <li data-preserve-html="true">Alpha ignorieren</li> <li data-preserve-html="true">Gerade Alpha-Überblendung</li> <li data-preserve-html="true">Vormultiplizierte Alpha-Überblendung</li> </ul> |
-| <b>Zuschneidebereich</b> *Fließkommazahl4* [Statisch](../../../../glossary/glossary.md) | Legen Sie einen benutzerdefinierten Zuschneidebereich fest, der sich wie eine zusätzliche Deckkraftmaske verhält. Jeder zugeschnittene Bereich zeigt nur den Hintergrund. |
+| <b>Füllmethode</b> *Ganzzahl* [Statisch](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | Legt den zu verwendenden Mischvorgang fest.   Weitere Informationen finden Sie auf der [dedizierten Seite zu den Füllmethoden](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md). |
+| <b>Alpha-Überblendung</b> *Ganzzahl* [Statisch](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | Legt das Füllverhalten fest, wenn Farbeingaben Alphakanal aufweisen:<ul data-preserve-html="true"> <li data-preserve-html="true">Quelle Alpha verwenden</li> <li data-preserve-html="true">Alpha ignorieren</li> <li data-preserve-html="true">Gerade Alpha-Überblendung</li> <li data-preserve-html="true">Vormultiplizierte Alpha-Überblendung</li> </ul> |
+| <b>Zuschneidebereich</b> *Fließkommazahl4* [Statisch](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | Legen Sie einen benutzerdefinierten Zuschneidebereich fest, der sich wie eine zusätzliche Deckkraftmaske verhält. Jeder zugeschnittene Bereich zeigt nur den Hintergrund. |
 
 ## Eingabe-Verbindungen
 

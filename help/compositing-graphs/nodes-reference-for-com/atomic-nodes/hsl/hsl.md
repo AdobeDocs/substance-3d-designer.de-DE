@@ -1,7 +1,7 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/hsl.html"
 breadcrumb-title: ""
-description: Verwenden Sie den HSL-Knoten, um Farbton, Sättigung und Helligkeit von Texturen für die Farbbearbeitung und -korrektur anzupassen.
+description: Verwenden Sie den HSL, um Farbton, Sättigung und Helligkeit von Texturen für die Farbbearbeitung und -korrektur anzupassen.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Atomic nodes > HSL
 helpx_experience_level: ""
@@ -10,7 +10,8 @@ helpx_tags: ""
 title: HSL
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '152'
 ht-degree: 9%
@@ -22,9 +23,9 @@ ht-degree: 9%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomknoten: HSL](hsl.resources/comp_hsl_1.png "Atomknoten: HSL"){width="100%"}
+![Elementare Knoten: HSL](../atomic-nodes.resources/comp_hsl.png "Elementare Knoten: HSL"){width="200px"}
 
-<b>In:</b> Atomknoten
+<b>In:</b> Elementare Knoten
 
 </td>
 <td style="border: 0; width:66.66%; vertical-align:top" width="66.66%" valign="top">
@@ -53,11 +54,11 @@ Wenn Sie nach anderen Möglichkeiten suchen, die Farbtöne eines Bildes zu bearb
 
 |  |  |
 | --- | --- |
-| <b>Farbton</b> *Gleitend* | Bestimmt die Farbe des Eingabebildes.   Werte unter 0,5 verschieben den Farbton negativ, Werte über 0,5 verschieben ihn positiv. |
-| <b>Sättigung</b> *Gleitend* | Bestimmt die Sättigung der Farbe des Eingabebilds.   Werte unter 0,5 verringern die Sättigung, Werte über 0,5 erhöhen sie. |
-| <b>Helligkeit</b> *Gleitend* | Bestimmt die Helligkeit des Eingabebildes Werte unter 0,5 verringern die Helligkeit, Werte über 0,5 erhöhen sie. |
+| <b>Farbton</b> *Fließkommazahl* | Legt die Farbe des Eingabebilds fest.   Werte unter 0,5 verschieben den Farbton negativ, Werte über 0,5 verschieben ihn positiv. |
+| <b>Sättigung</b> *Fließkommazahl* | Bestimmt die Sättigung der Farbpalette des Eingabebilds.   Werte unter 0,5 verringern die Sättigung, Werte über 0,5 erhöhen sie. |
+| <b>Helligkeit</b> *Fließkommazahl* | Bestimmt die Helligkeit des Eingabebilds Werte unter 0,5 verringern die Helligkeit, Werte über 0,5 erhöhen sie. |
 
-## Eingangsanschlüsse
+## Eingabe-Verbindungen
 
 |  |  |
 | --- | --- |

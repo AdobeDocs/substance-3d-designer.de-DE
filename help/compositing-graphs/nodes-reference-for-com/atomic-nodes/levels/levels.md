@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Tonwertkorrektur
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '552'
 ht-degree: 3%
@@ -22,7 +23,7 @@ ht-degree: 3%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Elementare Knoten: Stufen](levels.resources/comp_levels_1.png "Elementare Knoten: Stufen"){width="100%"}
+![Elementare Knoten: Stufen](../atomic-nodes.resources/comp_levels.png "Elementare Knoten: Stufen"){width="200px"}
 
 <b>In:</b> Elementare Knoten
 
@@ -75,9 +76,9 @@ Die hervorgehobene gelbe Schaltfläche schaltet die Schnittstelle zwischen den S
 | <b>Tiefen in Eingabebild</b> *Fließkommazahl/Fließkommazahl4* | Definiert die Schwachlichtlevel des Eingabebilds. Ordnet die eingegebenen niedrigen Werte neu zu, um vollständig schwarz zu werden. |
 | <b>Lichter in Eingabebild</b> *Fließkommazahl/Fließkommazahl4* | Definiert die Hervorhebungsstufen des Eingabebilds.  Ordnet die eingegebenen hohen Werte neu zu, um vollständig weiß zu werden. |
 | <b>Mitten in Eingabebild</b> *Fließkommazahl/Fließkommazahl4* | Definiert die Mitteltöne des Eingabebilds.  Ordnet die eingegebenen Mittelwerte neu zu, sodass sie mittelgrau sind. |
-| <b>Ebene niedrig</b> *Fließkommazahl/Fließkommazahl4* | Definiert die niedrigen Helligkeitsstufen des Ausgabebilds.  Klammert die Ausgabewerte für Schwarz, um den Grenzwert festzulegen. |
-| <b>Ebene hoch</b> *Gleitend/Gleitend4* | Definiert die Markierungsstufen des Ausgabebilds.  Beschränkt die Ausgabe Weißwerte, um Limit festzulegen. |
-| <b>Zwischenklemme</b> *Boolescher Wert* | Bestimmt, ob der transformieren Eingangswert vor der Berechnung des Ausgangspegels auf [0, 1] geklemmt wird. |
+| <b>Ebene niedrig</b> *Fließkommazahl/Fließkommazahl4* | Definiert die niedrigen Helligkeitsstufen des Ausgabebilds.  Beschränkt Schwarze Werte für die Ausgabe, um einen Grenzwert festzulegen. |
+| <b>Lichter in Ausgabebild</b> *Fließkommazahl/Fließkommazahl4* | Definiert die Markierungsstufen des Ausgabebilds.  Beschränkt die Ausgabe Weißwerte, um Limit festzulegen. |
+| <b>Zwischenklemme</b> *Boolesche Wert* | Bestimmt, ob der transformieren Eingangswert vor der Berechnung des Ausgangspegels auf [0, 1] geklemmt wird. |
 
 ## Benutzerhandbuch
 
@@ -109,7 +110,7 @@ Der Schieberegler-Editor verzichtet auf jeden visuellen Editor und stellt nur nu
 
 Die Schieberegler ändern sich je nach Farb- oder Graustufeneingabe: Farbeingaben erzeugen vier Regler für jeden RGBA-Kanal. Graustufen verfügt nur über einen Regler, was die Arbeit erleichtert. Eine Erklärung zu jedem Regler finden Sie oben in der Parameterliste.
 
-## Eingangsanschlüsse
+## Eingabe-Verbindungen
 
 |  |  |
 | --- | --- |

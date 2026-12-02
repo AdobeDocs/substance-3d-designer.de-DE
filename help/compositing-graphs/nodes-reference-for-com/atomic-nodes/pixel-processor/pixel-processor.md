@@ -10,9 +10,10 @@ helpx_tags: ""
 title: Pixelprozessor
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '359'
 ht-degree: 1%
 ---
 
@@ -22,7 +23,7 @@ ht-degree: 1%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Elementare Knoten: Pixelprozessor](pixel-processor.resources/comp_pixelprocessor_1.png "Elementare Knoten: Pixelprozessor"){width="100%"}
+![Elementare Knoten: Pixelprozessor](../atomic-nodes.resources/comp_pixelprocessor.png "Elementare Knoten: Pixelprozessor"){width="200px"}
 
 <b>In:</b> Elementare Knoten
 
@@ -51,18 +52,16 @@ Es ist bei weitem der vielseitigste Knoten, da er es ermöglicht, jede mathemati
 
 Der Pixelprozessor ähnelt dem [Wertprozessor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md), der nur mit Einzelwerten ausgeführt wird und im Vergleich zum Pixelprozessor eine gute Optimierung bieten kann.
 
-Für alle, die es gewohnt sind, [Shader](../../../../glossary/glossary.md)-Funktionen in knotenbasierten Editoren zu erstellen, sollte der Pixelprozessor eine vertraute Umgebung bieten.
-
+Für alle, die es gewohnt sind, [Shader](../../../../learning-tutorials/essentials/glossary/glossary.md#s)-Funktionen in knotenbasierten Editoren zu erstellen, sollte der Pixelprozessor eine vertraute Umgebung bieten.
 
 >[!TIP]
 >
-> Eine kommentierte Projektdatei, die die einfache Verwendung des Pixelprozessor-Knotens veranschaulicht, ist im Abschnitt [Beispiel-Substance-Graf](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) dieser Dokumentation verfügbar.
+> Im Abschnitt [Beispielprojekte](#sample-projects) finden Sie Informationen zu den ersten Schritten mit Pixelprozessoren und [Substance-Grafen](../../../../function-graphs/the-function-graph/the-function-graph.md).
+> Die Arbeit mit diesem Knotentyp und die Durchführung mathematischer Operationen sind zwingend erforderlich, um diesen Graf vollständig zu entfernen.
+>
+> Der Knoten [Wertprozessor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) ist auch ein guter Ausgangspunkt zum Erlernen von .
 > 
-> Der Knoten [Wertprozessor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) ist ein guter Ausgangspunkt für das Erlernen von [Substance-Grafen](../../../../function-graphs/the-function-graph/the-function-graph.md).
-> 
-> Beachten Sie außerdem, dass die Arbeit mit diesem Knotentyp und die Durchführung mathematischer Operationen zwingend erforderlich sind, um diesen Graf vollständig zu entfernen.
-> 
-> Wir empfehlen außerdem, mit dem Konzept von [UVs](../../../../glossary/glossary.md), [Textur Sampling](../../../../glossary/glossary.md) und Vektoren vertraut zu sein.
+> Wir empfehlen außerdem, mit dem Konzept von [UVs](../../../../learning-tutorials/essentials/glossary/glossary.md#u), [Textur Sampling](../../../../learning-tutorials/essentials/glossary/glossary.md#t) und Vektoren vertraut zu sein.
 
 
 ## Parameter
@@ -70,7 +69,7 @@ Für alle, die es gewohnt sind, [Shader](../../../../glossary/glossary.md)-Funkt
 |  |  |
 | --- | --- |
 | <b>Farbmodus</b> *Boolesche Wert* | Schaltet zwischen einem Graustufen- und einem Farbausgabebild um. |
-| <b>Pro Pixelfunktion</b> *Fließkommazahl/Fließkommazahl4* | [Graf der Substance-Funktion &#x200B;](../../../../function-graphs/the-function-graph/the-function-graph.md) pro Pixel im Ausgabebild ausgewertet.   Verwenden Sie den Knoten [Get Fließkommazahl2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md), der auf die Variable <b>$pos</b> festgelegt ist, um auf die [normalisierte](../../../../glossary/glossary.md) Position des aktuellen Pixels zuzugreifen. |
+| <b>Pro Pixelfunktion</b> *Fließkommazahl/Fließkommazahl4* | [Graf der Substance-Funktion &#x200B;](../../../../function-graphs/the-function-graph/the-function-graph.md) pro Pixel im Ausgabebild ausgewertet.   Verwenden Sie den Knoten [Get Fließkommazahl2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md), der auf die Variable <b>$pos</b> festgelegt ist, um auf die [normalisierte](../../../../learning-tutorials/essentials/glossary/glossary.md#n) Position des aktuellen Pixels zuzugreifen. |
 
 ## Eingabe-Verbindungen
 
@@ -82,3 +81,13 @@ Für alle, die es gewohnt sind, [Shader](../../../../glossary/glossary.md)-Funkt
 ## Beispiele
 
 *Demnächst verfügbar.*
+
+
+## Beispielprojekte
+
+<table style="border: 0">
+{{sample-pixel-processor}}
+{{sample-pixel-processor-convolution}}
+{{sample-pixel-processor-loop}}
+{{sample-functions-in-sbs-graphs}}
+</table>

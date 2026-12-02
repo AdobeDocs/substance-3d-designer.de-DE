@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Richtungsunschärfe
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '200'
 ht-degree: 8%
@@ -22,7 +23,7 @@ ht-degree: 8%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Elementare Knoten: Richtungsunschärfe](directional-blur.resources/comp_dirmotionblur_1.png "Elementare Knoten: Richtungsunschärfe"){width="100%"}
+![Elementare Knoten: Richtungsunschärfe](../atomic-nodes.resources/comp_dirmotionblur.png "Elementare Knoten: Richtungsunschärfe"){width="200px"}
 
 <b>In:</b> Elementare Knoten
 
@@ -83,7 +84,7 @@ Diese Bilder unten zeigen die Richtungsunschärfe und die [Anisotrope Unschärfe
 
 |  |  |
 | --- | --- |
-| <b>Eingabe</b> *Graustufen/Farbe* [PRIMÄR](../../../../glossary/glossary.md) | Das zu verarbeitende Bild. |
+| <b>Eingabe</b> *Graustufen/Farbe* [PRIMÄR](../../../../learning-tutorials/essentials/glossary/glossary.md#p) | Das zu verarbeitende Bild. |
 
 
 ## Beispiele

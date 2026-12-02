@@ -10,7 +10,8 @@ helpx_tags: ""
 title: Kanäle mischen
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 11ab41b58a2dfcb6dd048c55f7a6138a003a2833
+hold: true
+source-git-commit: dca782d34e74722a885501029add7863e005a53f
 workflow-type: tm+mt
 source-wordcount: '267'
 ht-degree: 7%
@@ -22,7 +23,7 @@ ht-degree: 7%
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Elementare Knoten: Kanäle mischen](channel-shuffle.resources/comp_shuffle.png "Elementare Knoten: Kanäle mischen"){width="100%"}
+![Elementare Knoten: Kanäle mischen](../atomic-nodes.resources/comp_shuffle.png "Elementare Knoten: Kanäle mischen"){width="200px"}
 
 <b>In:</b> Elementare Knoten
 
