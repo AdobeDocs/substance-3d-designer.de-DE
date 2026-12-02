@@ -89,6 +89,6 @@ Beachten Sie, dass im Gegensatz zu anderen Knoten der größte Teil des Verhalte
 ## Beispielprojekte
 
 <table style="border: 0">
-{{sample-fx-maps-Raster}}
-{{sample-fx-maps-Rauschen}}
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
 </table>
