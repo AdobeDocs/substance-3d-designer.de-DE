@@ -20,7 +20,7 @@ ht-degree: 0%
 
 Designer unterstützt das Extrahieren der Arbeitsfläche und der Ebenen von Adobe Photoshop-Dateien (`.psd`) in [Bitmap-Ressourcen](../../resources/bitmap-resource/bitmap-resource.md).
 
-[Ebenen](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) sind die Einzelkomponente eines Bildmaterials in einer Photoshop-Datei. Jede Ebene wird in eine separate Bitmapressource extrahiert.
+[Ebenen](https://helpx.adobe.com/de/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) sind die Einzelkomponente eines Bildmaterials in einer Photoshop-Datei. Jede Ebene wird in eine separate Bitmapressource extrahiert.
 
 </td>
 </tr>

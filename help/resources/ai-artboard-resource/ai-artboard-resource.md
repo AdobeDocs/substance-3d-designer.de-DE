@@ -20,7 +20,7 @@ ht-degree: 0%
 
 Designer unterstützt das Extrahieren der Zeichenflächen von Adobe Illustrator-Dateien (`.ai`) in [Bitmap-Ressourcen](../../resources/bitmap-resource/bitmap-resource.md).
 
-[Zeichenflächen](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) sind die einzelnen Arbeitsflächen in einer Illustrator-Datei. Jede Zeichenfläche wird in eine separate Bitmapressource extrahiert.
+[Zeichenflächen](https://helpx.adobe.com/de/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) sind die einzelnen Arbeitsflächen in einer Illustrator-Datei. Jede Zeichenfläche wird in eine separate Bitmapressource extrahiert.
 
 </td>
 </tr>
