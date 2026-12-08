@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-graph-view/graph-items/navigation-pin.html"
+helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/interface/the-graph-view/graph-items/navigation-pin.html"
 breadcrumb-title: ""
 description: Mit den Navigations-Nadeln in der Graphansicht können Sie schnell zwischen verschiedenen Positionen in Substance 3D Designer Graf wechseln.
 helpx_creative_field: ""

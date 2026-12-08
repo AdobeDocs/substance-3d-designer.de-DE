@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/home-screen.html"
+helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/interface/home-screen.html"
 breadcrumb-title: ""
 description: Verwenden Sie den Startbildschirm in Substance 3D Designer, um auf aktuelle Projekte, Vorlagen und Lernressourcen zuzugreifen.
 helpx_creative_field: ""
@@ -90,7 +90,7 @@ Unten links auf dem Bildschirm werden nützliche Links wie folgt aufgeführt:
 
 * **Über Designer:** Zeigt den Bildschirm &quot;Über Designer&quot; an (siehe oben).
 * **Onlinedokumentation:** Öffnet eine Webseite zu [dieser Dokumentation](../../home/home.md)
-* **Website:** Öffnet eine Webseite zur Substance 3D Designer [Produktseite](https://www.adobe.com/products/substance3d-designer.html)
+* **Website:** Öffnet eine Webseite zur Substance 3D Designer [Produktseite](https://www.adobe.com/de/products/substance3d-designer.html)
 * **Foren:** Öffnet eine Webseite für die [Support Community](https://community.adobe.com/t5/substance-3d-designer/ct-p/ct-substance-3d-designer?page=1&sort=latest_replies&filter=all&lang=all&tabid=discussions) von Substance 3D Designer.
 * **Community-Assets:** Öffnet eine Webseite zu Substance 3D [Community-Assets](https://substance3d.adobe.com/community-assets/)
 

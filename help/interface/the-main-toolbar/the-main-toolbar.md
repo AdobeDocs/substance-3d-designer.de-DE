@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/the-main-toolbar.html"
+helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/interface/the-main-toolbar.html"
 breadcrumb-title: ""
 description: Erfahren Sie mehr über die Hauptsymbolleiste in Substance 3D Designer, um auf allgemeine Werkzeuge und Befehle für Ihren Arbeitsablauf zuzugreifen.
 helpx_creative_field: ""
@@ -112,8 +112,8 @@ Die Hauptsymbolleiste von Designer am oberen Rand des Hauptfensters besteht aus 
 | **Anmelden/Abmelden** \* | Ermöglicht die Anmeldung bei/aus Ihrem Adobe-Konto. |
 | **Startbildschirm** | Zeigt das Dialogfeld [Startbildschirm](../../interface/home-screen/home-screen.md) an. |
 | **Neue Funktionen** | Zeigt einen Bildschirm an, in dem die Funktionen hervorgehoben werden, die der neuesten Version von Designer hinzugefügt wurden |
-| **Begrüßungsbildschirm** \* | Zeigt einen Bildschirm an, der neue Benutzer durch Designers Zweck und seine Position im [Substance 3D-Ökosystem führt](https://helpx.adobe.com/substance-3d.html) |
+| **Begrüßungsbildschirm** \* | Zeigt einen Bildschirm an, der neue Benutzer durch Designers Zweck und seine Position im [Substance 3D-Ökosystem führt](https://helpx.adobe.com/de/substance-3d.html) |
 | **Partner** | Hier erhalten Sie Zugriff auf die Haftungsausschlüsse und Hinweise zu Integrationen von Drittanbietern von unseren Partnern in Designer. |
 | **Über Substance 3D Designer** | Zeigt Informationen über die Anwendung und ihre Komponenten an, z. B. die Versionsnummer. |
 
-\*: Diese Optionen sind nur in der Designer-Version verfügbar, die über [Adobe Creative Cloud Desktop](https://creativecloud.adobe.com/en/apps/download/creative-cloud) installiert wurde. Hierfür ist ein [Substance 3D-Abonnement](https://www.adobe.com/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar) erforderlich.
+\*: Diese Optionen sind nur in der Designer-Version verfügbar, die über [Adobe Creative Cloud Desktop](https://creativecloud.adobe.com/en/apps/download/creative-cloud) installiert wurde. Hierfür ist ein [Substance 3D-Abonnement](https://www.adobe.com/de/creativecloud/plans.html?amp%3Bplan=individual#filter=3dar) erforderlich.

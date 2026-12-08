@@ -88,7 +88,7 @@ ht-degree: 0%
 - [X] Erfahren Sie, wie wir Seiten live testen können, ohne öffentlich zugänglich zu sein oder in das Inhaltsverzeichnis aufgenommen zu werden:
   - Seite: `hold: true` zum Titelblatt hinzufügen
   - Inhaltsverzeichnis: `{hide-from-toc}`-Tag für Inhaltsverzeichniselemente hinzufügen
-- [X] Filterungen-Optionen für die Beispielliste erkunden: Microsite? ([Beispiel](https://experienceleague.adobe.com/en/tools/campaign-error-codes))
+- [X] Filterungen-Optionen für die Beispielliste erkunden: Microsite? ([Beispiel](https://experienceleague.adobe.com/de/tools/campaign-error-codes))
   - Evaluierung einer In-App-Bibliothek
 - [ ] Erstellung des Beispielelements automatisieren
   - [ ] Metadaten aus Datei importieren (JSON, YAML, ...) —> SBS verwenden (Graf-Attribute + Metadaten, falls vorhanden)

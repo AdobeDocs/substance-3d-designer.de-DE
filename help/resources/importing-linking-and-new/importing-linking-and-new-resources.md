@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/importing-linking-and-new-resources.html"
+helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/resources/importing-linking-and-new-resources.html"
 breadcrumb-title: ""
 description: Hier erfahren Sie, wie Sie in Substance 3D Designer neue Ressourcen für Ihre Material-Projekte importieren, verknüpfen und erstellen.
 helpx_creative_field: ""

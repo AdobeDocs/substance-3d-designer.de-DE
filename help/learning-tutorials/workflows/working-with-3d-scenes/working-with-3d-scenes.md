@@ -20,7 +20,7 @@ ht-degree: 0%
 
 ![Arbeiten mit 3D-Szenen](working-with-3d-scenes.resources/workingWith3DScenes.png "Arbeiten mit 3D-Szenen"){zoomable="yes"}
 
-Mit Designer können Sie [3D-Szenen](../../essentials/glossary/glossary.md#0-9) laden, um Materialien im Kontext zu bearbeiten. Eine Liste der unterstützten Dateiformate für 3D-Szenen [finden Sie hier](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats).
+Mit Designer können Sie [3D-Szenen](../../essentials/glossary/glossary.md#0-9) laden, um Materialien im Kontext zu bearbeiten. Eine Liste der unterstützten Dateiformate für 3D-Szenen [finden Sie hier](https://experienceleague.adobe.com/de/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats).
 
 Beim Arbeiten im Kontext wird [&#128279;](overriding-scene-materials/overriding-scene-materials.md)eines der [Material](../../essentials/glossary/glossary.md#m) der Szene überschrieben, um es durch ein in Designer erstelltes Material zu ersetzen.\
 Sie können mit einer beliebigen Substance-Graf-Vorlage in Designer von vorne beginnen oder [Werte und Texturen](extracting-materials/extracting-materials.md) aus dem Material der 3D-Szene als Ausgangspunkt extrahieren.

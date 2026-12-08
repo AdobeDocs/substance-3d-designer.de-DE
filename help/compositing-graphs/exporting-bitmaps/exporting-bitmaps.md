@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/exporting-bitmaps.html"
+helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/exporting-bitmaps.html"
 breadcrumb-title: ""
 description: Erfahren Sie, wie Sie Texturen und Bitmaps aus Substance-Compositing-Grafen für die Verwendung in externen Anwendungen und Workflows exportieren.
 helpx_creative_field: ""

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources/bitmap-resource/bitmap-painting-tools.html"
+helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/resources/bitmap-resource/bitmap-painting-tools.html"
 breadcrumb-title: ""
 description: Verwenden Sie die Bitmap-Malwerkzeuge in Substance 3D Designer zum direkten Malen von Bitmap-Ressourcen für die Bearbeitung von Texturen.
 helpx_creative_field: ""

@@ -66,7 +66,7 @@ user-guide-title: ""
 
 * Englisch ist die Quelle der Wahrheit; alle anderen Sprachen sind davon Kamera bewogen.
 * Alle Links zu anderen Dokumentationsseiten müssen **relative** Links sein. Alle Verknüpfungen zu externen Ressourcen müssen **absolute** Verknüpfungen sein.
-* Der Inhalt ist in Markdown mit GitHub-Geschmack mit benutzerdefinierten Erweiterungen/Gotchas von Experience League geschrieben und [hier](https://experienceleague.adobe.com/en/docs/contributor/contributor-guide/writing-essentials/markdown) dokumentiert. Lesen Sie `.agents/skills/write-experience-league-markdown/SKILL.md`, bevor Sie Seiten unter `help/` bearbeiten. Lesen Sie außerdem `.agents/skills/generate-node-documentation/SKILL.md` für Änderungen an Knotenverweisen.
+* Der Inhalt ist in Markdown mit GitHub-Geschmack mit benutzerdefinierten Erweiterungen/Gotchas von Experience League geschrieben und [hier](https://experienceleague.adobe.com/de/docs/contributor/contributor-guide/writing-essentials/markdown) dokumentiert. Lesen Sie `.agents/skills/write-experience-league-markdown/SKILL.md`, bevor Sie Seiten unter `help/` bearbeiten. Lesen Sie außerdem `.agents/skills/generate-node-documentation/SKILL.md` für Änderungen an Knotenverweisen.
 * Jede übermittelte Änderung durchläuft automatisierte Lint-Prüfungen und Link-Validierung in CI (siehe unten). Überprüfen Sie `markdownlint_custom.json` und `linkcheckexclude.json`, bevor Sie davon ausgehen, dass eine Regel gilt oder ein Link repariert werden muss.
 
 ## Validierung/CI

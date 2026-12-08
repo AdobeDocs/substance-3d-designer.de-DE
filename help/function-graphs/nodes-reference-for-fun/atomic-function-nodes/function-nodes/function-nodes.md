@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/atomic-function-nodes/function-nodes.html"
+helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/atomic-function-nodes/function-nodes.html"
 breadcrumb-title: ""
 description: Greifen Sie in Substance 3D Designer-Funktions-Grafen auf Funktionsknoten zu, um benutzerdefinierte Funktions-Grafen aufzurufen und auszuführen.
 helpx_creative_field: ""
