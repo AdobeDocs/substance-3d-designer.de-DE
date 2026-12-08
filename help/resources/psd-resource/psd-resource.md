@@ -1,10 +1,9 @@
 ---
-hold: true
 title: Importieren von Photoshop-Dateien
 description: Designer > Ressourcen > Photoshop-Dateien importieren
-source-git-commit: 2b17a030b82d3a96f02aa4c0c1bef76c6526df65
+source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
 workflow-type: tm+mt
-source-wordcount: '641'
+source-wordcount: '640'
 ht-degree: 0%
 ---
 
@@ -14,14 +13,14 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td width="15%" style="border: 0;" valign="top">
 
-<img src="psd-resource.resources/psd-filetype-icon.png" alt="Adobe Illustrator-Dateisymbol">
+![Photoshop-Dateisymbol](psd-resource.resources/psd-filetype-icon.png){width="128"}
 
 </td>
 <td width="85%" style="border: 0;" valign="top">
 
 Designer unterstützt das Extrahieren der Arbeitsfläche und der Ebenen von Adobe Photoshop-Dateien (`.psd`) in [Bitmap-Ressourcen](../../resources/bitmap-resource/bitmap-resource.md).
 
-[Ebenen](https://helpx.adobe.com/de/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) sind die Einzelkomponente eines Bildmaterials in einer Photoshop-Datei. Jede Ebene wird in eine separate Bitmapressource extrahiert.
+[Ebenen](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) sind die Einzelkomponente eines Bildmaterials in einer Photoshop-Datei. Jede Ebene wird in eine separate Bitmapressource extrahiert.
 
 </td>
 </tr>
@@ -107,6 +106,6 @@ Wenn die Quelldatei &quot;`.psd`&quot; bearbeitet und in Photoshop gespeichert w
 
 ## Photoshop-Dateien in der Bibliothek
 
-Photoshop-Dateien können in der Designer Library aufgelistet werden, wenn sie an einem Speicherort vorhanden sind, der [&#x200B; der Library &#x200B;](../../interface/preferences-window/project-settings/project-settings.md#library) hinzugefügt wurde, und ein Bibliotheksfilter [eingerichtet wurde, um sie auffindbar zu machen](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md).
+Photoshop-Dateien können in der Designer Library aufgelistet werden, wenn sie an einem Speicherort vorhanden sind, der [ der Library ](../../interface/preferences-window/project-settings/project-settings.md#library) hinzugefügt wurde, und ein Bibliotheksfilter [eingerichtet wurde, um sie auffindbar zu machen](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md).
 
 Die Ebenen der Photoshop-Datei werden auch aufgelistet, wenn die Einstellung **Ebenen in Photoshop-Dokumenten anzeigen** sich über der Liste der hinzugefügten Speicherorte in den Projekteinstellungen befindet.

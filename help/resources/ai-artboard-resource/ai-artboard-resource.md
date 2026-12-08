@@ -1,10 +1,9 @@
 ---
-hold: true
 title: Importieren von Illustrator-Dateien
 description: Designer > Ressourcen > Illustrator-Dateien importieren
-source-git-commit: 2b17a030b82d3a96f02aa4c0c1bef76c6526df65
+source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
 workflow-type: tm+mt
-source-wordcount: '604'
+source-wordcount: '603'
 ht-degree: 0%
 ---
 
@@ -14,14 +13,14 @@ ht-degree: 0%
 <tr style="border: 0;">
 <td width="15%" style="border: 0;" valign="top">
 
-<img src="ai-artboard-resource.resources/ai-filetype-icon.png" alt="Adobe Illustrator-Dateisymbol">
+![Illustrator-Dateisymbol](ai-artboard-resource.resources/ai-filetype-icon.png){width="128"}
 
 </td>
 <td width="85%" style="border: 0;" valign="top">
 
 Designer unterstützt das Extrahieren der Zeichenflächen von Adobe Illustrator-Dateien (`.ai`) in [Bitmap-Ressourcen](../../resources/bitmap-resource/bitmap-resource.md).
 
-[Zeichenflächen](https://helpx.adobe.com/de/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) sind die einzelnen Arbeitsflächen in einer Illustrator-Datei. Jede Zeichenfläche wird in eine separate Bitmapressource extrahiert.
+[Zeichenflächen](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) sind die einzelnen Arbeitsflächen in einer Illustrator-Datei. Jede Zeichenfläche wird in eine separate Bitmapressource extrahiert.
 
 </td>
 </tr>
@@ -106,6 +105,6 @@ Wenn die Quelldatei &quot;`.ai`&quot; bearbeitet und in Illustrator gespeichert 
 
 ## Illustrator-Dateien in der Bibliothek
 
-Illustrator-Dateien können in der Designer Library aufgelistet werden, wenn sie an einem Speicherort vorhanden sind, der [&#x200B; der Library &#x200B;](../../interface/preferences-window/project-settings/project-settings.md#library) hinzugefügt wurde, und ein Bibliotheksfilter [eingerichtet wurde, um sie auffindbar zu machen](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md).
+Illustrator-Dateien können in der Designer Library aufgelistet werden, wenn sie an einem Speicherort vorhanden sind, der [ der Library ](../../interface/preferences-window/project-settings/project-settings.md#library) hinzugefügt wurde, und ein Bibliotheksfilter [eingerichtet wurde, um sie auffindbar zu machen](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md).
 
 Die Zeichenflächen der Illustrator-Datei werden auch aufgelistet, wenn die Einstellung **Ebenen in Photoshop-Dokumenten anzeigen** sich über der Liste der hinzugefügten Speicherorte in den Projekteinstellungen befindet.
