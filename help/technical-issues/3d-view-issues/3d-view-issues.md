@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/technical-issues/3d-view-issues.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/technical-issues/3d-view-issues.html"
 breadcrumb-title: ""
 description: Beheben Sie Probleme mit der 3D-Ansicht in Substance 3D Designer, einschließlich Rendering-, Anzeige- und Leistungsproblemen.
 helpx_creative_field: ""
@@ -10,9 +10,9 @@ helpx_tags: ""
 title: Probleme mit 3D-Ansichten
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '1723'
+source-wordcount: '1727'
 ht-degree: 0%
 ---
 
@@ -41,18 +41,18 @@ Benutzer mit einer <b>Nvidia dGPU</b> können beispielsweise Folgendes tun:
 
 >[!WARNING]
 >
-> Beachten Sie, dass integrierte GPUs (iGPU) *nicht unterstützt werden*. Weitere Informationen finden Sie auf der Seite [Systemanforderungen](../../getting-started/system-requirements/system-requirements.md).
+> Beachten Sie, dass integrierte GPUs (iGPU) *nicht unterstützt werden*. Weitere Informationen finden Sie auf der Seite [Systemanforderungen](../../before-you-start/system-requirements/system-requirements.md).
 
 ## Geringe Performance: Versatz auf Meshs mit hohem Poly-Gehalt
 
 ![(Fehler)](3d-view-issues.resources/error.svg) **Problem**
 
-Wenn Sie die neuen 3D-Renderer (Rasterprogramm und GPU-Pathtracer) verwenden, ist die 3D-Ansicht möglicherweise leistungsschwach, wenn Sie Versatz auf Meshs mit hohem Poly-Anteil verwenden.
+Bei Verwendung der neuen 3D-Renderer (Rasterprogramm und GPU-Pfadverfolgung) kann die 3D-Ansicht bei der Verwendung von Versatz auf Meshs mit hohem Poly-Anteil eine niedrige Leistung aufweisen.
 
 ![(tick)](3d-view-issues.resources/check.svg) **Empfohlene Schritte**
 
 Die in der 3D-Ansicht verfügbare Tessellation-Technik, die Mesh unterteilt, um bei der Verwendung von Versatz mehr Details anzubieten, umfasst einen Vorbereitungsschritt, der unabhängig von der tatsächlich angewendeten Tessellation ausgeführt wird.
-Der [Tipp in diesem Abschnitt &#x200B;](../../interface/3d-view/displacement/displacement.md#per-mesh) behebt das Leistungsproblem, indem der Tessellation-Prozess für `Mesh` Objekte in der Szene deaktiviert wird.
+Der [Tipp in diesem Abschnitt ](../../interface/3d-view/displacement/displacement.md#per-mesh) behebt das Leistungsproblem, indem der Tessellation-Prozess für `Mesh` Objekte in der Szene deaktiviert wird.
 
 ## 3D-Objekt ist flach
 
@@ -102,9 +102,9 @@ Version 15.0 und höher
 
 Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) hat unsere neuen internen [3D-Renderer](../../interface/3d-view/3d-renderers/3d-renderers.md) eingeführt, die moderne Technologien verwenden und daher von älteren GPUs nicht unterstützt werden.
 
-Zu den unterstützten GPUs gehören die NVIDIA RTX 20-Serie (Turing) oder höher gemäß den [Systemanforderungen von Designer](../../getting-started/system-requirements/system-requirements.md).
+Zu den unterstützten GPUs gehören die NVIDIA RTX 20-Serie (Turing) oder höher gemäß den [Systemanforderungen von Designer](../../before-you-start/system-requirements/system-requirements.md).
 
-Sie können den OpenGL-Renderer standardmäßig weiterhin verwenden, indem Sie die Option [neu in den Projekteinstellungen &#x200B;](../../interface/preferences-window/project-settings/project-settings.md) verwenden:
+Sie können den OpenGL-Renderer standardmäßig weiterhin verwenden, indem Sie die Option [neu in den Projekteinstellungen ](../../interface/preferences-window/project-settings/project-settings.md) verwenden:
 
 1. Gehen Sie zu Bearbeiten > Voreinstellungen > Projekte .
 2. Die letzte Projektdatei in der Liste auswählen
@@ -132,7 +132,7 @@ In den Versionen 15.0.0 und höher wird die Meldung &quot;Renderer not supported
 
 Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) hat unsere neuen internen [3D-Renderer](../../interface/3d-view/3d-renderers/3d-renderers.md) eingeführt, die moderne Technologien verwenden und daher von älteren GPUs nicht unterstützt werden.
 
-Zu den unterstützten GPUs gehören die NVIDIA RTX 20-Serie (Turing) oder höher gemäß den [Systemanforderungen von Designer](../../getting-started/system-requirements/system-requirements.md).
+Zu den unterstützten GPUs gehören die NVIDIA RTX 20-Serie (Turing) oder höher gemäß den [Systemanforderungen von Designer](../../before-you-start/system-requirements/system-requirements.md).
 
 In den Standardeinstellungen werden die 3D-Ansichten automatisch auf den OpenGL-Renderer zurückgesetzt, wenn die Option &quot;Standard-Renderer&quot; in den [Projekteinstellungen](../../interface/preferences-window/project-settings/project-settings.md) auf &quot;Standard (vordefinierter Renderer)&quot; festgelegt ist.
 
@@ -213,13 +213,13 @@ Nach dem Upgrade von Designer auf Version 15.0.0 kann ich den Parameter &quot;Te
 
 ![(tick)](3d-view-issues.resources/check.svg) **Empfohlene Schritte**
 
-Wenn Sie die neuen Renderer (Rasterprogramm und GPU-Pathtracer) verwenden, finden Sie den &quot;Tessellation-Faktor&quot; in den Eigenschaften dieser Renderer. Wechseln Sie in der 3D-Ansicht zu <b>Renderer > Einstellungen bearbeiten</b>. Die Eigenschaft wird im Eigenschaften-Dock aufgelistet.
+Bei Verwendung der neuen Renderer (Rasterprogramm und GPU-Pfadverfolgung) finden Sie den &quot;Tessellation-Faktor&quot; in den Eigenschaften dieser Renderer. Wechseln Sie in der 3D-Ansicht zu <b>Renderer > Einstellungen bearbeiten</b>. Die Eigenschaft wird im Eigenschaften-Dock aufgelistet.
 
 >[!NOTE]
 >
 > Der Umfang der Tessellation variiert je nach Renderer:
 > 
-> * Rastergerät/GPU-Pathtracer: einem eindeutigen Wert, der global auf die gesamte Szene angewendet wird.
+> * Rasterizer/GPU-Pfadverfolgung: einem eindeutigen Wert, der global auf die gesamte Szene angewendet wird.
 > * OpenGL: ein Wert pro Material.
 > * Iray: ein Wert pro Mesh.
 
@@ -231,7 +231,7 @@ Die Schattierung von Objekten beruht auf ihren Normal-, Tangente- und binormal-V
 
 Beispiel: Eine Skala von 2 und ein Bias von -1 passen den x-Wert von `[0, 1]` an `[-1, 1]` an: `x * 2 - 1`
 
-Designer wendet keine Standardskala und -abweichung an, es sei denn, sie werden von einem 3D-Mesh angegeben. Wenn diese Informationen fehlen, wird in der Konsole eine Warnung ausgelöst, wenn [eines der Material überschrieben wird](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md):
+Designer wendet keine Standardskala und -abweichung an, es sei denn, sie werden von einem 3D-Mesh angegeben. Wenn diese Informationen fehlen, wird in der Konsole eine Warnung ausgelöst, wenn [eines der Material überschrieben wird](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md):
 
 ```
 [SceneGraph]No 'scale' or 'bias' defined on the UsdUVTexture shader '/root/material/<materialName>' (the rendering may be incorrect)
@@ -242,7 +242,7 @@ Designer wendet keine Standardskala und -abweichung an, es sei denn, sie werden 
 
 Für Szenen, die vor einiger Zeit in USD exportiert wurden: Exportieren Sie die Szene erneut mit einer aktuellen Version von USD, die die erforderlichen Daten enthält. Achten Sie auf Eigenschaften im Zusammenhang mit der normalen Skalierung und der Voreinstellung, sofern vorhanden, die von der Software abhängen, die zum Exportieren der Szene verwendet wird.
 
-Wenn [&#x200B; ein Material &#x200B;](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) überschreibt, verarbeitet Designer den Mesh und berechnet alle fehlenden Daten, die sich auf seine Normalen, Tangenten und Binormalitäten beziehen. Wenn Designers Standardskalierung und -abweichung zufällig mit den für den Mesh erforderlichen übereinstimmen, sieht der Mesh richtig aus, wenn er überschrieben wird.
+Wenn [ ein Material ](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) überschreibt, verarbeitet Designer den Mesh und berechnet alle fehlenden Daten, die sich auf seine Normalen, Tangenten und Binormalitäten beziehen. Wenn Designers Standardskalierung und -abweichung zufällig mit den für den Mesh erforderlichen übereinstimmen, sieht der Mesh richtig aus, wenn er überschrieben wird.
 
 ## Absturz beim Starten der 3D-Ansicht
 
@@ -252,7 +252,7 @@ Designer-Absturz beim Starten der 3D-Ansicht, beim Erstellen eines Projekts, bei
 
 ![(tick)](3d-view-issues.resources/check.svg) **Empfohlene Schritte**
 
-Stellen Sie zunächst sicher, dass Ihr System die [Systemanforderungen](../../getting-started/system-requirements/system-requirements.md) von Designer erfüllt.
+Stellen Sie zunächst sicher, dass Ihr System die [Systemanforderungen](../../before-you-start/system-requirements/system-requirements.md) von Designer erfüllt.
 
 Aktualisieren Sie dann Ihre Grafiktreiber. Sie können die neuesten Treiber für Ihre GPU finden, indem Sie auf diese Links klicken:   [NVIDIA](https://www.nvidia.com/Download/index.aspx?lang=en-us)  | [AMD](https://www.amd.com/en/support)  | [Intel](https://downloadcenter.intel.com/product/80939/Graphics-Drivers)
 

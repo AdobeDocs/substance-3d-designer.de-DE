@@ -1,24 +1,24 @@
 ---
 title: Unendlicher Boden
 description: Designer > Substance-Compositing-Graf > Knotenreferenz für Substance-Compositing-Graf > Knotenbibliothek > SDF-Funktion > Primitiv > Ebene des unendlichen Bodens
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '102'
-ht-degree: 1%
+source-wordcount: '104'
+ht-degree: 3%
 ---
 
 # Unendlicher Boden
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Icon für unendliche Boden](./3d-sdf-ground-plane.png "Ebene für unendlichen Boden")
 
-<b>In:</b> SDF-Funktion > Primitiv
+**In:** SDF-Funktion > Primitiv
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Beschreibung
 
@@ -28,15 +28,13 @@ Eine SDF-Funktion für einen unendlichen Boden, mit verstellbarem Height.
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](../../working-with-sdf-functions.md)
+> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Eingaben
 
-|  |  |
+| Name | Beschreibung |
 | :--- | :--- |
-| <b>Height</b> *Fließkommazahl* | Das Z-Up-Height der Ebene.<br><br><i>Standard: 0</i> |
-| <b>P</b> *Fließkommazahl3* | Die transformieren Position des Welt-Raums. Verwenden Sie diese Eingabe, um zusätzliche Transformationen mit den Knoten <b>Offset P</b> und <b>Rotate P</b> anzuwenden.<br><br><i>Standard: Die Position des nicht transformierten Welt-Raums.</i> |
+| **Height** *Fließkommazahl* | Das Z-Up-Height der Ebene.<br><br><i>Standard: 0</i> |
+| **P** *Fließkommazahl3* | Die transformieren Position des Welt-Raums. Verwenden Sie diese Eingabe, um zusätzliche Transformationen mit den Knoten <b>Offset P</b> und <b>Rotate P</b> anzuwenden.<br><br><i>Standard: Die Position des nicht transformierten Welt-Raums.</i> |

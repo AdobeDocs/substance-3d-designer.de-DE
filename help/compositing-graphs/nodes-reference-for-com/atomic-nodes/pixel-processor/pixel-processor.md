@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/pixel-processor.html"
 breadcrumb-title: ""
 description: Verwenden Sie den Pixelknoten, um individuelle Pixelprozessor mit benutzerdefinierten Expressions für die erweiterte Bearbeitung von Texturen zu verarbeiten.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Pixelprozessor
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '359'
 ht-degree: 1%
@@ -30,7 +29,7 @@ ht-degree: 1%
 </td>
 <td style="border: 0; width:66.66%; vertical-align:top" width="66.66%" valign="top">
 
-Generiert ein Bild, bei dem der Wert jedes Pixels das Ergebnis des angegebenen [Substance-Funktions-Grafen &#x200B;](../../../../function-graphs/the-function-graph/the-function-graph.md) ist.
+Generiert ein Bild, bei dem der Wert jedes Pixels das Ergebnis des angegebenen [Substance-Funktions-Grafen ](../../../../function-graphs/the-function-graph/the-function-graph.md) ist.
 
 Mit dem Pixelprozessor können Sie eine benutzerdefinierte Funktion für jeden Pixel ausführen, der als Ausgabe zurückgegeben wird, und zwar an einer optionalen Eingabe.
 
@@ -69,7 +68,7 @@ Für alle, die es gewohnt sind, [Shader](../../../../learning-tutorials/essentia
 |  |  |
 | --- | --- |
 | <b>Farbmodus</b> *Boolesche Wert* | Schaltet zwischen einem Graustufen- und einem Farbausgabebild um. |
-| <b>Pro Pixelfunktion</b> *Fließkommazahl/Fließkommazahl4* | [Graf der Substance-Funktion &#x200B;](../../../../function-graphs/the-function-graph/the-function-graph.md) pro Pixel im Ausgabebild ausgewertet.   Verwenden Sie den Knoten [Get Fließkommazahl2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md), der auf die Variable <b>$pos</b> festgelegt ist, um auf die [normalisierte](../../../../learning-tutorials/essentials/glossary/glossary.md#n) Position des aktuellen Pixels zuzugreifen. |
+| <b>Pro Pixelfunktion</b> *Fließkommazahl/Fließkommazahl4* | [Graf der Substance-Funktion ](../../../../function-graphs/the-function-graph/the-function-graph.md) pro Pixel im Ausgabebild ausgewertet.   Verwenden Sie den Knoten [Get Fließkommazahl2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md), der auf die Variable <b>$pos</b> festgelegt ist, um auf die [normalisierte](../../../../learning-tutorials/essentials/glossary/glossary.md#n) Position des aktuellen Pixels zuzugreifen. |
 
 ## Eingabe-Verbindungen
 
@@ -89,5 +88,5 @@ Für alle, die es gewohnt sind, [Shader](../../../../learning-tutorials/essentia
 {{sample-pixel-processor}}
 {{sample-pixel-processor-convolution}}
 {{sample-pixel-processor-loop}}
-{{sample-functions-in-sbs-graphs}}
+{{sample-functions-in-sbs-Grafen}}
 </table>

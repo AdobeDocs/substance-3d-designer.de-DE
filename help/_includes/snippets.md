@@ -1,5 +1,5 @@
 ---
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '813'
 ht-degree: 1%
@@ -63,7 +63,7 @@ ht-degree: 1%
     </td>
     <td style="border: 0">
         <h3>Ornamentierter Stoff</h3>
-        <p>Dieses Projekt, das in unserer Tutorialreihe <a href="../getting-started/getting-started.md"> "Erste Schritte" </a> verwendet wird, veranschaulicht, wie mithilfe verschiedener Techniken ein Fabric-Material mit einem kunstvollen Muster erstellt wird.<br>Das Muster ist in einem <a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">Untergraph</a> erstellt.</p>
+        <p>Dieses Projekt, das in unserer Tutorialreihe <a href="/help/learning-tutorials/getting-started/getting-started.md"> "Erste Schritte" </a> verwendet wird, veranschaulicht, wie mithilfe verschiedener Techniken ein Fabric-Material mit einem kunstvollen Muster erstellt wird.<br>Das Muster ist in einem <a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">Untergraph</a> erstellt.</p>
         <p><i>Mindestversion: 13,0,0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="92">

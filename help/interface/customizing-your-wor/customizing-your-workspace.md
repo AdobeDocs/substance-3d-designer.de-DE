@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/interface/customizing-your-workspace.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/customizing-your-workspace.html"
+breadcrumb-title: ""
 description: Erfahren Sie, wie Sie Ihren Arbeitsbereich in Substance 3D Designer anpassen, um Ihren Arbeitsablauf und Ihre Layout-Einstellungen zu optimieren.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > Customizing your workspace
@@ -8,27 +8,25 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Anpassen des Arbeitsbereichs
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 9297416d538a70b80b8be3b2d23a3c442a79a23b
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '820'
 ht-degree: 0%
-
 ---
-
 
 # Anpassen des Arbeitsbereichs
 
-Auf dieser Seite werden die Möglichkeiten zum Anordnen der Bedienfelder in der [Adobe Substance 3D Designer-Benutzeroberfläche](https://www.adobe.com/de/products/substance3d-designer.html) und zum Optimieren Ihrer Arbeitsabläufe beschrieben.
-
-<table>
-<tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+Auf dieser Seite werden die Möglichkeiten zum Anordnen der Bedienfelder in der [Adobe Substance 3D Designer-Benutzeroberfläche](https://www.adobe.com/products/substance3d-designer.html) und zum Optimieren Ihrer Arbeitsabläufe beschrieben.
 
 ## Windows-Menü
 
 In diesem Menü können Sie die Hauptelemente der Benutzeroberfläche von Designer verwalten. Jede Option wird im Abschnitt <b>Windows</b> von [dieser Seite](../the-main-toolbar/the-main-toolbar.md) zur Hauptsymbolleiste beschrieben. Hier stellen wir weitere Konzepte zu diesem Menü zur Verfügung.
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="70.00%" style="border: 0;" valign="top">
 
 ### Anzeigen/Ausblenden einer Ansicht
 
@@ -44,35 +42,41 @@ Mit den Optionen <b>Neuer Explorer</b>, <b>Neue 3D-Ansicht</b> und <b>Neue Bibli
 * Wenn leere Docks *nicht* verfügbar sind, wird ein *neues Dock* erstellt, das die neue Ansicht enthält.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
-![Windows-Menü](customizing-your-workspace.resources/windows-menu-1.png "Windows-Menü")
+![Windows-Menü](customizing-your-workspace.resources/windows-menu-1.png "Windows-Menü"){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-## Skalieren von Docks
++++ Skalieren von Docks
 
 Die Größe von Docks kann durch Verschieben der Kanten angepasst werden. Die Größe anderer Docks wird dynamisch an die Größe angepasst.
 
 ![Größe von Docks ändern](customizing-your-workspace.resources/interface-customisation-resize.gif "Größe von Docks ändern")
 
-## Bewegte Docks
++++
+
++++ Bewegte Docks
 
 Ein beliebiges Dock kann mithilfe der Titelleiste ** um das Hauptfenster verschoben werden. Je nach Position, an die das Dock verschoben wird, werden die Docks entsprechend skaliert.
 
 ![Laufende Docks](customizing-your-workspace.resources/interface-customisation-move.gif "Laufende Docks")
 
-## Tabulatordocks
++++
+
++++ Tabulatordocks
 
 Docks können in Registerkarten gestapelt werden. Dies ist nützlich, um Bildschirmfläche oder aggregierte Ansichten zu speichern, die in irgendeiner Weise miteinander in Beziehung stehen.
 
-Sie können Docks mit der Tabulatortaste verschieben, indem Sie ein Dock mit der Titelleiste *über ein vorhandenes Dock* verschieben, z. B. Docks werden nicht skaliert oder verschoben, aber um das Zieldock wird ein *Frame* angezeigt.
+Sie können Docks mit der Tabulatortaste verschieben, indem Sie ein Dock mit der Titelleiste *über ein vorhandenes Dock* verschieben, z. B. Docks werden nicht skaliert oder verschoben, aber um das Zieldock wird ein *Rahmen* angezeigt.
 
 ![Tab-Docks](customizing-your-workspace.resources/interface-customisation-tab.gif "Tab-Docks")
 
-## Ausdocken
++++
+
++++ Ausdocken
 
 Ein Dock kann in einem *schwebenden Fenster* abgedockt werden, dessen Größe geändert und aus dem Hauptfenster verschoben werden kann, einschließlich in eine andere Anzeige.
 
@@ -81,9 +85,12 @@ Dies kann auf zwei Arten erfolgen:
 * Das Dock wird mit der Titelleiste ** verschoben und entweder *aus dem Hauptfenster* oder in einem Bereich des Hauptfensters, der *kein Dock* ist, platziert. Sie können dieses Dock erneut andocken, indem Sie es entweder an ein anderes Dock *im Hauptfenster* verschieben oder auf die Schaltfläche <b>![](customizing-your-workspace.resources/dock-icons-redock.png) &quot;Redock</b>&quot; klicken.
 * Klicken auf die Schaltfläche <b>![](customizing-your-workspace.resources/dock-icons-undock.png) Undock</b>. Ein Dock, das mit dieser Methode abgedockt wurde, kann nur *angedockt* werden, indem auf die Schaltfläche <b>![](customizing-your-workspace.resources/dock-icons-redock.png) Redock</b> geklickt wird.
 
+
 ![Abdocken](customizing-your-workspace.resources/interface-customisation-undock.gif "Abdocken")
 
-## Maximieren von Docks
++++
+
++++ Maximieren von Docks
 
 Jedes Dock kann maximiert werden, damit es in den Bereich oder das *übergeordnete Fenster* passt:
 
@@ -116,13 +123,15 @@ Maximierte Docks können auf die Größe und den Ort minimiert werden, an dem si
 
 ![Maximieren von Docks](customizing-your-workspace.resources/interface-customisation-maximise.gif "Maximieren von Docks")
 
-## Anheften von Docks
++++
+
++++ Anheften von Docks
 
 Das Anheften eines Docks *verhindert, dass es mit anderem Inhalt oder einer anderen Ansicht aufgefüllt wird*.
 
 Wenn ein Dock angeheftet ist, erstellt jeder zukünftige Inhalt, der in seinem angezeigt werden soll, stattdessen *ein neues Dock*, um es zu hosten. Dieses neue Dock wird nicht angeheftet und kann daher neue Inhalte aktualisieren und hosten.
 
-Um ein Dock anzuheften, klicken Sie auf die Schaltfläche ![](customizing-your-workspace.resources/dock-icons-pin.png) <b>Anheften</b>. Sie können es dann *lösen*, indem Sie die ![](customizing-your-workspace.resources/dock-icons-pinned.png) <b>lösen</b>-Schaltfläche verwenden, um es erneut *verfügbar* zu machen, um neue Inhalte zu hosten.
+Klicken Sie zum Nadeln eines Docks auf die Schaltfläche ![](customizing-your-workspace.resources/dock-icons-pin.png) <b>Nadel</b>. Sie können es dann *lösen*, indem Sie die ![](customizing-your-workspace.resources/dock-icons-pinned.png) <b>lösen</b>-Schaltfläche verwenden, um es erneut *verfügbar* zu machen, um neue Inhalte zu hosten.
 
 *Es können mehrere* Docks gleichzeitig angeheftet werden, einschließlich mehrerer Docks des *gleichen Typs*.
 
@@ -130,11 +139,13 @@ Das Anheften von Docks bietet folgende Möglichkeiten:
 
 * Anzeigen und Anpassen von Eigenschaften mehrerer Knoten gleichzeitig
 * Anzeigen von zwei oder mehr Bitmaps gleichzeitig
-* Gleichzeitiges Arbeiten an mehreren Graphen
+* Gleichzeitiges Arbeiten an mehreren Grafen
 
 ![Anheften von Docks](customizing-your-workspace.resources/interface-customisation-pin.gif "Anheften von Docks")
 
-## Schließende Docks
++++
+
++++ Schließende Docks
 
 Ein beliebiges Dock kann durch Klicken auf die Schaltfläche ![](customizing-your-workspace.resources/dock-icons-close.png) <b>Schließen</b> geschlossen werden.
 
@@ -145,3 +156,5 @@ Die gesamte Benutzeroberfläche kann auf das Standardlayout zurückgesetzt werde
 Ihr Anzeigestatus wird ebenfalls zurückgesetzt, was bedeutet, dass geschlossene Docks *erneut geöffnet* (z. B. 3D-Ansicht) und angezeigte Docks *geschlossen* (z. B. Konsole, Abhängigkeitsmanager, von Plug-ins erstellte Docks) sein können.
 
 ![Layout zurücksetzen](customizing-your-workspace.resources/interface-customisation-reset.gif "Layout zurücksetzen")
+
++++

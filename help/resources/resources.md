@@ -1,42 +1,46 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/resources.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/resources.html"
+breadcrumb-title: ""
 description: Erfahre, wie du in Substance 3D Designer Ressourcen wie Bitmaps, Schriften und 3D-Szenen importieren, erstellen und verwalten kannst.
 helpx_creative_field: ""
-helpx_description: Designer > Resources
+helpx_description: Designer > resources
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Ressourcen
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: fde9d7a455c1c7b366323c119f4c1f9a2c114952
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 674869263a4c5baf7d33a619299035e974106518
 workflow-type: tm+mt
-source-wordcount: '155'
-ht-degree: 7%
-
+source-wordcount: '197'
+ht-degree: 4%
 ---
-
 
 # Ressourcen
 
-Ressourcen sind der Inhalt der Pakete von Substance 3D Designer. Sie werden verwendet, um Material- und Texturdaten zu erstellen, zu generieren und in der Vorschau anzuzeigen. Die Ressourcen können in zwei Hauptkategorien unterteilt werden: Diagrammressourcen und Nicht-Diagrammressourcen. Die zum Erstellen oder Importieren von Ressourcen verwendete Methode unterscheidet sich je nach Typ. Sie können die dedizierte Seite über [Verknüpfen, Importieren und neue Ressourcen](../resources/importing-linking-and-new/importing-linking-and-new-resources.md) lesen, um dies besser zu verstehen.
+Ressourcen sind der Inhalt der Pakete von Substance 3D Designer.
+
+Die Methode zum Erstellen oder Importieren von Ressourcen unterscheidet sich je nach Typ.\
+Weitere Informationen finden Sie auf der entsprechenden Seite: [Verknüpfen, Importieren und neue Ressourcen](../resources/importing-linking-and-new/importing-linking-and-new-resources.md)
+
+
+## Ressourcenarten
 
 <table>
 <tr style="border: 0;">
-<td width="16.67%" style="border: 0;" valign="top">
+<td width="15.00%" style="border: 0;" valign="top">
 
-![](resources.resources/graph-5.png)
+![icon-Graf-2-dark.png](../assets/icons/icon-graph-2-dark.png)
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="85.00%" style="border: 0;" valign="top">
 
-## Diagrammressourcen
+**Graf**
 
-Diagrammressourcen sind die wichtigsten Ressourcen, die in Designer erstellt wurden. Jeder hat seinen eigenen Bereich in der Dokumentation. Es gibt drei Haupttypen:
+Graf-Ressourcen sind die wichtigsten Ressourcen, die in Designer erstellt werden. Jeder hat seinen eigenen Bereich in der Dokumentation. Es gibt drei Haupttypen:
 
 * [Substance-Graphen](../compositing-graphs/substance-compositing-graphs.md)
-* [Funktionsdiagramme](../function-graphs/function-graphs.md)
+* [Funktions-Grafen](../function-graphs/function-graphs.md)
 
 </td>
 </tr>
@@ -44,21 +48,60 @@ Diagrammressourcen sind die wichtigsten Ressourcen, die in Designer erstellt wur
 
 <table>
 <tr style="border: 0;">
-<td width="16.67%" style="border: 0;" valign="top">
+<td width="15.00%" style="border: 0;" valign="top">
 
-![](resources.resources/folder-4.png)
+![icon-resource-3d-Szene-dark.png](../assets/icons/icon-resource-3d-scene-dark.png)
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="85.00%" style="border: 0;" valign="top">
 
-### RESSOURCEN OHNE DIAGRAMM
+**Unterstützte Ressourcen**
 
-Ressourcen, die keine Diagramme sind, sind in der Regel Hilfsressourcen, die als zusätzliche Daten in Diagrammen oder zur Visualisierung von Ergebnissen aus Diagrammen verwendet werden. Die folgenden Typen sind vorhanden und verfügen in diesem Abschnitt der Dokumente jeweils über eine Unterseite:
+Zu den unterstützten Ressourcen gehören Dateitypen, die direkt in Designer verwendet werden können, indem sie an Graf weitergeleitet oder mit ihnen verbunden werden.
 
 * [Bitmap](bitmap-resource/bitmap-resource.md)
 * [Vektorgrafiken (SVG)](vector-graphics-svg-res/vector-graphics-svg-resource.md)
 * [3D-Szenen](3d-scene-resource/3d-scene-resource.md)
 * [Schriftart](font-resource/font-resource.md)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr style="border: 0;">
+<td width="15.00%" style="border: 0;" valign="top">
+
+![resources-ps-ai.png](resources.resources/resources-ps-ai.png)
+
+</td>
+<td width="85.00%" style="border: 0;" valign="top">
+
+**Extrahierte Ressourcen**
+
+Diese Dateitypen können nicht direkt in Designer verwendet werden, aber ihr Inhalt kann in Ressourcen extrahiert werden, die verwendet werden können.
+
+* [Photoshop-Dateien (PSD)](psd-resource/psd-resource.md)
+* [Illustrator-Dateien (AI)](ai-artboard-resource/ai-artboard-resource.md)
+* [AxF-Dateien (AXF)](axf-appearance-exchange/axf-appearance-exchange-format.md)
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr style="border: 0;">
+<td width="15.00%" style="border: 0;" valign="top">
+
+![icon-resource-generic-dark.png](../assets/icons/icon-resource-generic-dark.png)
+
+</td>
+<td width="85.00%" style="border: 0;" valign="top">
+
+**Allgemeine Ressourcen**
+
+Jede Datei kann mit einem Paket als generische Ressource verknüpft werden, die als relevanter Teil des Projekts referenziert und verfolgt werden kann.\
+Generische Ressourcen können in Designer nicht angezeigt, bearbeitet oder verwendet werden.
 
 </td>
 </tr>

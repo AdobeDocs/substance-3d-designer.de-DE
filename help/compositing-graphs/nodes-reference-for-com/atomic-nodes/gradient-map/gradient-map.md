@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/gradient-map.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/gradient-map.html"
 breadcrumb-title: ""
 description: Verwenden Sie den Knoten Verlaufs-Map , um Farben mithilfe von Verlaufsrampen Graustufenwerte für Färbungen und Effekte zuzuordnen.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Verlaufsumsetzung
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1160'
 ht-degree: 2%
@@ -65,17 +64,14 @@ Sie kann auf folgende Weise über die <b>Eigenschaften</b> des Verlaufs-Map-Knot
 * Klicken Sie auf der Schaltfläche <b>Verlaufseditor</b> auf LMB.
 * Doppelklicken Sie auf LMB auf einer Nadel in der Verlaufsleiste. Die angeklickte Nadel wird dann automatisch im Verlaufseditor ausgewählt, sodass Sie ihre Werte direkt bearbeiten können.
 
-![Verlaufseditor](gradient-map.resources/image2017-2-17-16-13-5.png "Verlaufseditor")
+![Verlaufseditor](gradient-map.resources/gradient_editor.png "Verlaufseditor")
 
 ### Bearbeiten der Nadeln für Verläufe
 
 Die Farben und ihre Position entlang des Verlaufs werden durch Nadeln entlang des Verlaufsbalkens festgelegt.
 
-Jede Nadel legt eine Farbe an ihrer Position entlang des Verlaufs fest.
-
+Jede Nadel legt eine Farbe an ihrer Position entlang des Verlaufs fest.\
 Die Abschnitte des Verlaufs vor und nach der ersten bzw. letzten Nadel werden auf die Farben dieser Nadel festgelegt.
-
-![Verlaufseditor - Verlaufsansicht](gradient-map.resources/image2017-2-17-17-27-46.png "Verlaufseditor - Verlaufsansicht")
 
 Die folgenden Steuerelemente sind zum Bearbeiten von Nadeln verfügbar:
 
@@ -92,7 +88,7 @@ Die neue Nadel wird an dieser Stelle auf die Verlaufsfarbe gesetzt.
 </td>
 <td style="border: 0;" valign="top">
 
-![Verlaufseditor - Nadel hinzufügen](gradient-map.resources/move-pin.gif "Verlaufseditor - Nadel hinzufügen")
+![Verlaufseditor - Nadel hinzufügen](gradient-map.resources/insertpin.gif "Verlaufseditor - Nadel hinzufügen")
 
 </td>
 </tr>
@@ -108,12 +104,12 @@ Halten Sie die LMB-Taste gedrückt und ziehen Sie die ausgewählten Nadeln entla
 
 Sie können die Position einer Nadel auch mit einem numerischen Wert festlegen, indem Sie sie auswählen und den Parameter <b>Position</b> verwenden. Die Position ist ein Wert im Bereich [0;1], wobei 0 der Anfang des Farbverlaufs und 1 sein Ende ist.
 
-![Verlaufseditor - Parameter für die Nadel](gradient-map.resources/image2015-8-27-13-56-2.png "Verlaufseditor - Parameter für die Nadel")
+![Verlaufseditor - Parameter für die Nadel](gradient-map.resources/pinposition.png "Verlaufseditor - Parameter für die Nadel")
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Verlaufseditor - Nadel verschieben](gradient-map.resources/movepin2.gif "Verlaufseditor - Nadel verschieben")
+![Verlaufseditor - Nadel verschieben](gradient-map.resources/movepin.gif "Verlaufseditor - Nadel verschieben")
 
 </td>
 </tr>
@@ -152,7 +148,7 @@ Spiegelt die Positionen der ausgewählten Nadeln auf dem Verlauf.
 </td>
 <td style="border: 0;" valign="top">
 
-![Verlaufseditor: Umkehren von Positionen](gradient-map.resources/invert.gif "Verlaufseditor: Positionen umkehren")
+![Verlaufseditor - Positionen umkehren](gradient-map.resources/invert.gif "Verlaufseditor - Positionen umkehren")
 
 </td>
 </tr>
@@ -169,7 +165,7 @@ Entfernt alle Nadeln aus dem Verlaufsbalken.
 </td>
 <td style="border: 0;" valign="top">
 
-![Verlaufseditor - Alle löschen](gradient-map.resources/remove.gif "Verlaufseditor - Alle löschen")
+![Verlaufseditor - Alle löschen](gradient-map.resources/clearall.gif "Verlaufseditor - Alle löschen")
 
 </td>
 </tr>
@@ -186,6 +182,8 @@ Durch Klicken auf diese Schaltfläche wird die Sättigung der Farben reduziert, 
 ### Interpolationsmodi
 
 Sobald die Nadeln eingerichtet sind, können Sie mit den verfügbaren Interpolationsmodi steuern, wie Farben von einer Nadel zur nächsten übergehen:
+
+![Verlaufseditor - Interpolationsmodi](gradient-map.resources/interpolationmodes.gif "Verlaufseditor - Interpolationsmodi")
 
 +++Linear
 Standardinterpolationsmodus: wendet eine einfache lineare Interpolation zwischen den einzelnen Nadeln an, sodass der Verlauf gleichmäßig verläuft.
@@ -217,7 +215,7 @@ Dies führt zu sehr intensiven Farbübergängen, sodass nur die von den Nadeln f
 
 ### Farbwähler
 
-![Verlaufseditor - Farbwähler](gradient-map.resources/image2017-2-17-18-21-29.png "Verlaufseditor - Farbwähler")
+![Verlaufseditor - Farbwähler](gradient-map.resources/colorpicker.png "Verlaufseditor - Farbwähler")
 
 Mit dem Farbwähler können Sie eine Farbe auf verschiedene Weise festlegen:
 
@@ -232,7 +230,7 @@ Mit dem Farbwähler können Sie eine Farbe auf verschiedene Weise festlegen:
   </td>
   <td style="border: 0;" valign="top">
 
-  ![Farbwähler - Farbverlaufsbereich und Farbtonleiste](gradient-map.resources/colorpalette.gif "Farbwähler - Farbverlaufsbereich und Farbtonleiste")
+  ![Farbwähler - Verlaufsbereich und Farbtonleiste](gradient-map.resources/colorpalette.gif "Farbwähler - Verlaufsbereich und Farbtonleiste")
 
   </td>
   </tr>
@@ -251,7 +249,7 @@ Mit dem Farbwähler können Sie eine Farbe auf verschiedene Weise festlegen:
   </td>
   <td style="border: 0;" valign="top">
 
-  ![Farbwähler - RGB-, HSV- und Alpha-Schieberegler](gradient-map.resources/image2017-2-17-18-31-41.png "Farbwähler - RGB-, HSV- und Alpha-Schieberegler")
+  ![Farbwähler - RGB-, HSV- und Alpha-Schieberegler](gradient-map.resources/sliders.png "Farbwähler - RGB-, HSV- und Alpha-Schieberegler")
 
   </td>
   </tr>
@@ -284,7 +282,7 @@ In der unteren Hälfte wird die zuvor verwendete Farbe angezeigt. Doppelklicken 
 </td>
 <td width="16.67%" style="border: 0;" valign="top">
 
-![Farbwähler - Farbe zurücksetzen](gradient-map.resources/image2015-8-27-14-40-39.png "Farbwähler - Farbe zurücksetzen")
+![Farbwähler - Farbe zurücksetzen](gradient-map.resources/revertcolor.png "Farbwähler - Farbe zurücksetzen")
 
 </td>
 </tr>
@@ -313,7 +311,7 @@ Darüber hinaus stehen die folgenden Funktionen unter der Farbminiatur als Schal
 </td>
 <td width="25.00%" style="border: 0;" valign="top">
 
-![Farbwähler - Schaltflächen](gradient-map.resources/invert2.gif "Farbwähler - Schaltflächen")
+![Farbwähler - Schaltflächen](gradient-map.resources/colorthumb_buttons.gif "Farbwähler - Schaltflächen")
 
 </td>
 </tr>
@@ -323,7 +321,7 @@ Darüber hinaus stehen die folgenden Funktionen unter der Farbminiatur als Schal
 
 Die Verlaufs-Pipette ist eine der nützlichsten Funktionen dieses Knotens, da Sie komplexe Verläufe erstellen können, indem Sie einfach eine Linie auf einem Referenzbild zeichnen.
 
-![Verlaufseditor - Verlaufsauswahl](gradient-map.resources/pickgradient.gif "Verlaufseditor - Verlaufsauswahl")
+![Verlaufseditor - Verlaufsauswahl](gradient-map.resources/gradient_eyedropper.gif "Verlaufseditor - Verlaufsauswahl")
 
 Der Regler <b>Genauigkeit</b> hilft Ihnen beim Anpassen des neu erstellten Verlaufs, indem Sie die Anzahl der Tasten erhöhen oder verringern: Je niedriger die Werte sind, desto präziser stimmt der Verlauf mit den ausgewählten Werten überein.
 

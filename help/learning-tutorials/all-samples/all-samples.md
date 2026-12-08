@@ -1,8 +1,7 @@
 ---
 title: Alle Beispiele
 description: Hier finden Sie alle vom Substance 3D Designer-Team erstellten Beispielprojekte und Graf, einschließlich der in den Tutorials verwendeten Beispieldateien.
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '90'
 ht-degree: 0%
@@ -14,7 +13,7 @@ Dies ist der vollständige Katalog mit Projektbeispielen, der vom Substance 3D D
 
 >[!TIP]
 >
-> Der [Substance 3D Assets-Katalog &#x200B;](https://substance3d.adobe.com/assets/allassets?assetType=SubstanceMaterial) enthält die **SBS** für viele seiner Material.\
+> Der [Substance 3D Assets-Katalog ](https://substance3d.adobe.com/assets/allassets?assetType=SubstanceMaterial) enthält die **SBS** für viele seiner Material.\
 > Suchen Sie das `SBSAR & SBS`-Tag auf den Elementen nach Verfügbarkeit und erkunden Sie die Graf!
 
 <table style="border: 0; table-layout:auto">

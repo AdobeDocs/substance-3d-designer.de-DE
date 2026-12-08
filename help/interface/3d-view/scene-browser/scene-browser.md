@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/interface/3d-view/scene-browser.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view/scene-browser.html"
 breadcrumb-title: ""
 description: Verwenden Sie den Szene-Browser, um im Viewport zu 3D-Szenen, Materialien und Objekten zu navigieren und diese zu verwalten.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Szenenbrowser
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '789'
 ht-degree: 1%
@@ -20,7 +20,7 @@ ht-degree: 1%
 
 Im Szenen-Browser der 3D-Ansicht sind alle Elemente der Szene und ihre Hierarchie aufgelistet.
 
-Es bietet Steuerelemente zum Auswählen von Objekten, zum Umschalten ihrer Sichtbarkeit sowie zum Auswählen, welches Material [&#x200B; ein Szene-Material überschreiben soll](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md).
+Es bietet Steuerelemente zum Auswählen von Objekten, zum Umschalten ihrer Sichtbarkeit sowie zum Auswählen, welches Material [ ein Szene-Material überschreiben soll](../../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md).
 
 Da Designer [USD](https://openusd.org/release/index.html) für die Beschreibung und Verwaltung seiner Szenen verwendet, befinden sich die Terminologie und Konzepte in dieser Szene.
 
@@ -32,16 +32,16 @@ Sie wird angezeigt, indem Sie auf die dedizierte Umschaltfläche &quot;![](scene
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 Der Szene-Browser zeigt eine Liste von Objekten an, die in einer hierarchischen Baumstruktur angeordnet sind.
 
 Objekte werden anderen Objekten übergeordnet, bis zum Stamm der Szene. Ein übergeordnetes Objekt verfügt über eine Pfeilschaltfläche, mit der die Liste der ihm untergeordneten Objekte ein- oder ausgeblendet wird.
 
-Einige Objekte verfügen über Eigenschaften, die bei Auswahl im Dock [Eigenschaften](../../../interface/properties/properties.md) angezeigt und bearbeitet werden können: Umgebung, Kamera, Lichter, `Mesh` Objekte und Material [überschreibt](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md).
+Einige Objekte verfügen über Eigenschaften, die bei Auswahl im Dock [Eigenschaften](../../../interface/properties/properties.md) angezeigt und bearbeitet werden können: Umgebung, Kamera, Lichter, `Mesh` Objekte und Material [überschreibt](../../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md).
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 ![Szene-Browser - Szene-Struktur](scene-browser.resources/sceneBrowser-sceneTree.png "Szene-Browser - Szene-Struktur"){zoomable="yes"}
 
@@ -61,16 +61,16 @@ Mesh verfügen über zusätzliche Informationen: Anzahl der Scheitelpunkt, Anzah
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 Designer fügt jeder geladenen Szene einige Objekte hinzu. Von Designer hinzugefügte Objekte sind mit <b>bold</b> gekennzeichnet.
 
 Bei Verwendung des Editors ... in den Menüs &quot;Lights&quot;, &quot;Kamera&quot; und &quot;Environment&quot; festgelegt sind, handelt es sich um die Objekte, die bearbeitet werden, unabhängig davon, ob andere Lights, Kameras oder Umgebungen in der Szene vorhanden sind.
 
-Diese Objekte sind in der Szene enthalten, wenn [&#x200B; &#x200B;](../../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md) exportiert hat.
+Diese Objekte sind in der Szene enthalten, wenn [ ](../../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md) exportiert hat.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 ![Szene-Browser: Von Designer hinzugefügte Objekte, fett aufgelistet](scene-browser.resources/sceneBrowser-addedByDesigner.png "Szene-Browser: Von Designer hinzugefügte Objekte, fett markiert"){zoomable="yes"}
 
@@ -136,9 +136,9 @@ Mit dem Szene-Browser können Sie auch alle außer Kraft gesetzten Material mit 
 
 Bei den von Designer aufgelisteten Materialien handelt es sich um die Material-Objekte in der Szene, die auf mindestens einem Mesh verwendet werden.
 
-Wenn [diese Material überschreiben](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md), wird von Designer eine Kopie mit einem numerischen Suffix erstellt.
+Wenn [diese Material überschreiben](../../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md), wird von Designer eine Kopie mit einem numerischen Suffix erstellt.
 
-Ein überschriebenes Material bietet ein zusätzliches Element in seinem Kontextmenü: Das Untermenü &quot;[Verbundenes Material](../../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)&quot; listet alle anderen verfügbaren Material auf, mit denen dieses Material überschrieben werden kann.
+Ein überschriebenes Material bietet ein zusätzliches Element in seinem Kontextmenü: Das Untermenü &quot;[Verbundenes Material](../../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)&quot; listet alle anderen verfügbaren Material auf, mit denen dieses Material überschrieben werden kann.
 
 </td>
 <td style="border: 0;" valign="top">

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/working-with-path-and-spline-tools.html"
 breadcrumb-title: ""
 description: Erfahre, wie du mit Pfaden und Spline-Werkzeugen prozedurale Muster und organische Formen in Grafen erstellst.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Arbeiten mit Pfad-Spline-Werkzeugen
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 6327072f1c7ba5ef620b4feacd7df766f133adff
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '1544'
 ht-degree: 0%
@@ -34,7 +33,7 @@ Jede kann geschlossene oder offene Formen erstellen.
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### Knotenausgabe
 
@@ -43,7 +42,7 @@ Die Knoten geben Bilder aus, die <b> codierte Daten </b> enthalten, die Pfade un
 Das Bild auf der rechten Seite stellt den Bildausgang beispielsweise durch einen Knoten vom Typ [Pfade Polygon](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) dar.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Ausgabe von Pfaden-Polygonen](working-with-path-and-spline-tools.resources/PathsPolygon_Data.jpg "Ausgabe von Pfaden-Polygonen")
 
@@ -57,7 +56,7 @@ Während Sie mit Pfaden und Splines arbeiten, können Sie diese Objekte, die ein
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### Wechselwirkung zwischen 2D-Ansichten
 
@@ -66,7 +65,7 @@ Eine beträchtliche Anzahl von Knoten in der Toolset bietet die Möglichkeit, Ä
 Beispielsweise können Sie mithilfe von Spline-Generierungsknoten wie [Spline (Cubic)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md) oder [Spline (Poly Quadratic)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md) die Kontrollpunkte der Splines verschieben. Für Pfade hat [Quad Transformieren on Path](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md) ähnliche Steuerelemente, wenn es ausgewählt ist.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Spline Cubic in 2D-Ansicht](working-with-path-and-spline-tools.resources/SplineCubic-Demo.gif "Spline Cubic in 2D-Ansicht")
 
@@ -108,7 +107,7 @@ Eine komplexere Verarbeitung kann an jedem Punkt eines Pfades mithilfe des Schei
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### Pfadevorschauknoten
 
@@ -118,7 +117,7 @@ Dieser Knoten hat keine Ausgaben. Doppelklicken Sie auf LMB auf dem Knoten, um d
 Separate Pfade haben in der Vorschau eine eindeutige Farbe, sodass sie jeden Pfad leicht voneinander unterscheiden können.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Pfadevorschauknoten](working-with-path-and-spline-tools.resources/paths_preview_node.png "Pfadevorschauknoten")
 

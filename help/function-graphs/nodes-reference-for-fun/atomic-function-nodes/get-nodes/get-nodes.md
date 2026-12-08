@@ -1,67 +1,46 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/atomic-function-nodes/get-nodes.html"
-breadcrumb-title: ''
-description: Greifen Sie auf Get-Knoten in Substance 3D Designer-Funktionsdiagrammen zu, um Variablenwerte und Daten abzurufen.
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/function-graphs/nodes-reference-for-function-graphs/atomic-function-nodes/get-nodes.html"
+breadcrumb-title: ""
+description: Greifen Sie auf Get-Graf in Substance 3D Designer-Funktionen zu, um Variablenwerte und Daten abzurufen.
 helpx_creative_field: ""
 helpx_description: Designer > Function graphs > Nodes reference for function graphs > Variables
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Variablen
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f28a2ba2531cfc4456744ff151432ed8308275ec
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 18c89f424367002db13a6cd646228e3795ce3155
 workflow-type: tm+mt
 source-wordcount: '477'
-ht-degree: 6%
-
+ht-degree: 1%
 ---
-
 
 # Variablen
 
-Variablen sind eine Möglichkeit, <b>Werte</b> zu speichern, um sie später abzurufen (<b>Get</b>) und/oder zu ändern (<b>Set</b>).
+Variablen sind eine Möglichkeit, **Werte** zu speichern, um sie später abzurufen (**Get**) und/oder zu ändern (**Set**).
 
-![Substance-Funktionsdiagramm - Get float](get-nodes.resources/assign-getfloat.gif "Substance-Funktionsdiagramm - Get float"){zoomable="yes"}
+![Substance-Funktions-Graf - Get float](get-nodes.resources/assign-getfloat.gif "Substance-Funktions-Graf - Get float"){width="80%" zoomable="yes" align="center"}
 
 Ein Get-Knoten übernimmt im Grunde eine dynamische Variable, die er aus der Ausgabe des Get-Nodes zur Verwendung in einer Funktion zurückgibt. Diese Get-Eingabeparameter bilden die Verknüpfung zwischen den in den [Parameterparametern](../../../../compositing-graphs/graph-parameters/graph-parameters.md) und [Parameterfunktionen](../../../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) definierten Graf.
 
-Jedes Mal, wenn Sie einen Get-Knoten verwenden, müssen Sie einen verfügbaren Wert aus dem Dropdown-Menü auswählen. Die Get-Knoten nehmen <b> einen Wert des entsprechenden Typs </b>. Das bedeutet, dass Sie nur gültige Optionen im Menü eines Get-Knotens sehen. Sie können niemals eine ungültige Option auswählen. Wenn eine Variable nicht verfügbar ist, bedeutet dies, dass ein Typkonflikt vorliegt
+Jedes Mal, wenn Sie einen Get-Knoten verwenden, müssen Sie einen verfügbaren Wert aus dem Dropdown-Menü auswählen. Die Get-Knoten nehmen **einen Wert des entsprechenden Typs**. Das bedeutet, dass Sie nur gültige Optionen im Menü eines Get-Knotens sehen. Sie können niemals eine ungültige Option auswählen. Wenn eine Variable nicht verfügbar ist, bedeutet dies, dass ein Typkonflikt vorliegt
 
-Es gibt eine Reihe von <b> &quot;System&quot;-Variablen</b>: vordefinierten speziellen Variablen, die Sie nicht selbst deklarieren können. Diese sind sehr wichtig, und für die unten stehenden Knoten wird aufgelistet, welche Systemvariablen verfügbar sind.
+Es gibt eine Reihe von **integrierten Variablen**: vordefinierten speziellen Variablen, die Sie nicht selbst deklarieren können. Diese sind sehr wichtig, und für die unten stehenden Knoten wird aufgelistet, welche Systemvariablen verfügbar sind.
 
 Wenn ein Parameter [gelegt](../../../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) ist, besteht er darin, eine Parameterfunktion darauf anzuwenden, die nur einen Get-Knoten des richtigen Typs enthält.
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
 
 ## Herunterladen
 
-</td>
-<td style="border: 0;" valign="top">
-
-### Festgelegt
-
-</td>
-<td style="border: 0;" valign="top">
-
-### Ist definiert
-
-</td>
-</tr>
-</table>
-
-## Herunterladen
-
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="25.00%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
 ![Gleitkomma2 abrufen - Symbol](get-nodes.resources/fn_variables_getfloat2.png "Gleitkomma2 abrufen - Symbol"){width="200px"}
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 Mit diesen Knoten können Sie den Wert einer Variablen abrufen, die im aktuellen Bereich *vorhanden ist*.
 
@@ -73,101 +52,123 @@ Der Name der abgerufenen Variable wird im Eigenschaften-Dock festgelegt.
 
 &quot;Get&quot;-Knoten einige Einschränkungen, die Sie beachten müssen:
 
-* <b>Sie sind typisiert</b>. Daher müssen Sie sicherstellen, dass die Variable einen Wert vom gleichen Typ wie der Knoten enthält. In der Konsole werden nicht übereinstimmende Typen gemeldet.
-* <b>Sie prüfen nicht, ob die Variable </b> im aktuellen Bereich vorhanden ist. In der Konsole werden nicht gefundene Variablen gemeldet.
-* Achten Sie bei komplexen Funktionen, die Kontrollflussknoten wie Sequenz verwenden, auf die <b>Reihenfolge, in der Sie Variablen festlegen und abrufen</b>. Wenn Designer einen Fall von &quot;Get before Set&quot; erkennt, wird dieser in der Konsole gemeldet.
+* **Sie sind typisiert**. Daher müssen Sie sicherstellen, dass die Variable einen Wert vom gleichen Typ wie der Knoten enthält. In der Konsole werden nicht übereinstimmende Typen gemeldet.
+* **Sie prüfen nicht, ob die Variable** im aktuellen Bereich vorhanden ist. In der Konsole werden nicht gefundene Variablen gemeldet.
+* Achten Sie bei komplexen Funktionen, die Kontrollflussknoten wie Sequenz verwenden, auf die **Reihenfolge, in der Sie Variablen festlegen und abrufen**. Wenn Designer einen Fall von &quot;Get before Set&quot; erkennt, wird dieser in der Konsole gemeldet.
 
 >[!NOTE]
 >
-> Integrierte Variablen
+> Mehrere Get-Knoten bieten integrierte Variablen für den Zugriff auf vorhandene Werte entsprechend dem aktuellen Kontext an, z. B.: die aktuelle Pixelposition in einem Pixelprozessor, die aktuelle Kachelung eines Knotens, ...
 > 
-> Mehrere Get-Knoten bieten integrierte Variablen für den Zugriff auf vorhandene Werte entsprechend dem aktuellen Kontext an, z. B.: die aktuelle Pixelposition in einem Pixelprozessor, der aktuelle Kachelmodus eines Knotens, ...
-> 
-> Alle integrierten Variablen sind in [dieser dedizierten Seite &#x200B;](../../../../function-graphs/variables/system-variables/system-variables.md) aufgeführt.
+> Alle integrierten Variablen sind in [dieser dedizierten Seite ](../../../../function-graphs/variables/system-variables/system-variables.md) aufgeführt.
 
 ### Knoten abrufen
 
-+++Floats
-![Gleitkommawert abrufen - Symbol](get-nodes.resources/fn_variables_getfloat.png "Gleitkommawert abrufen - Symbol"){width="200px"}
++++ Fließkommazahlen
+
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0">
+<td width="25%" style="border: 0;" valign="top">
+
+![Gleitkommawert abrufen - Symbol](get-nodes.resources/fn_variables_getfloat.png "Gleitkommawert abrufen - Symbol"){width="200px"}\
+**Fließkommazahl abrufen**
+
+</td>
+<td width="25%" style="border: 0;" valign="top">
+
+![Gleitkomma2 abrufen - Symbol](get-nodes.resources/fn_variables_getfloat2.png "Gleitkomma2 abrufen - Symbol"){width="200px"}\
+**Fließkommazahl abrufen2**
+
+</td>
+<td width="25%" style="border: 0;" valign="top">
 
 
+![Gleitkommawert abrufen3 - Symbol](get-nodes.resources/fn_variables_getfloat3.png "Gleitkommawert abrufen3 - Symbol"){width="200px"}\
+**Fließkommazahl abrufen3**
 
-Float abrufen
+</td>
+<td width="25%" style="border: 0;" valign="top">
 
-![Gleitkomma2 abrufen - Symbol](get-nodes.resources/fn_variables_getfloat2.png "Gleitkomma2 abrufen - Symbol"){width="200px"}
+![Gleitkomma4 abrufen - Symbol](get-nodes.resources/fn_variables_getfloat4.png "Gleitkomma4 abrufen - Symbol"){width="200px"}\
+**Fließkommazahl abrufen4**
 
-
-
-Float2 abrufen
-
-![Gleitkommawert abrufen3 - Symbol](get-nodes.resources/fn_variables_getfloat3.png "Gleitkommawert abrufen3 - Symbol"){width="200px"}
-
-
-
-Float3 abrufen
-
-![Gleitkomma4 abrufen - Symbol](get-nodes.resources/fn_variables_getfloat4.png "Gleitkomma4 abrufen - Symbol"){width="200px"}
-
-
-
-Float4 abrufen
-
-+++
-
-+++Ganzzahlen
-![Ganzzahl abrufen - Symbol &#x200B;](get-nodes.resources/fn_variables_getint.png "Ganzzahl abrufen - Symbol "){width="200px"}
-
-
-
-Integer abrufen
-
-![Ganzzahl abrufen2 - Symbol &#x200B;](get-nodes.resources/fn_variables_getint2.png "Ganzzahl abrufen2 - Symbol "){width="200px"}
-
-
-
-Integer2 abrufen
-
-![Ganzzahl abrufen3 - Symbol](get-nodes.resources/fn_variables_getint3.png "Ganzzahl abrufen3 - Symbol"){width="200px"}
-
-
-
-Integer3 abrufen
-
-![Ganzzahl abrufen4 - Symbol &#x200B;](get-nodes.resources/fn_variables_getint4.png "Ganzzahl abrufen4 - Symbol "){width="200px"}
-
-
-
-Integer4 abrufen
+</td>
+</tr>
+</table>
 
 +++
 
-+++Sonstige
-![Boolesch abrufen - Symbol](get-nodes.resources/fn_variables_getboolean.png "Boolesch abrufen - Symbol"){width="200px"}
++++ Ganzzahlen
 
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0">
+<td width="25%" style="border: 0;" valign="top">
 
+![Ganzzahl abrufen - Symbol](get-nodes.resources/fn_variables_getint.png "Ganzzahl abrufen - Symbol"){width="200px"}
+**Ganzzahl abrufen**
 
-Booleschen Wert abrufen
+</td>
+<td width="25%" style="border: 0;" valign="top">
 
-![Zeichenfolge abrufen - Symbol](get-nodes.resources/fn_variables_getstring.png "Zeichenfolge abrufen - Symbol"){width="200px"}
+![Ganzzahl2 abrufen - Symbol](get-nodes.resources/fn_variables_getint2.png "Ganzzahl2 abrufen - Symbol"){width="200px"}\
+**Ganzzahl abrufen2**
 
+</td>
+<td width="25%" style="border: 0;" valign="top">
 
+![Ganzzahl3 abrufen - Symbol](get-nodes.resources/fn_variables_getint3.png "Ganzzahl3 abrufen - Symbol"){width="200px"}\
+**Ganzzahl abrufen3**
 
-Zeichenfolge abrufen
+</td>
+<td width="25%" style="border: 0;" valign="top">
+
+![Ganzzahl4 abrufen - Symbol](get-nodes.resources/fn_variables_getint4.png "Ganzzahl4 abrufen - Symbol"){width="200px"}\
+**Ganzzahl abrufen4**
+
+</td>
+</tr>
+</table>
+
++++
+
++++ Sonstige
+
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0">
+<td width="25%" style="border: 0;" valign="top">
+
+![Boolesch abrufen - Symbol](get-nodes.resources/fn_variables_getboolean.png "Boolesch abrufen - Symbol"){width="200px"}\
+**Boolesche Wert abrufen**
+
+</td>
+<td width="25%" style="border: 0;" valign="top">
+
+![Zeichenfolge abrufen - Symbol](get-nodes.resources/fn_variables_getstring.png "Zeichenfolge abrufen - Symbol"){width="200px"}\
+**Zeichenfolge abrufen**
+
+</td>
+
+<td width="25%" style="border: 0;" valign="top">
+</td>
+<td width="25%" style="border: 0;" valign="top">
+</td>
+</tr>
+</table>
 
 +++
 
 ## Festgelegt
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="25.00%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![Festlegen: Knotensymbol &#x200B;](get-nodes.resources/fn_variables_set.png "Festlegen: Knotensymbol "){width="200px"}
+![Festlegen: Knotensymbol ](get-nodes.resources/fn_variables_set.png "Festlegen: Knotensymbol "){width="200px"}
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
-Text
+Beschreibung noch nicht verfügbar.
 
 </td>
 </tr>
@@ -175,16 +176,16 @@ Text
 
 ## Ist definiert
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="25.00%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![&quot; ist definiert: Knotensymbol &#x200B;](get-nodes.resources/fn_variables_isdefined.png "Ist definiert: Knotensymbol "){width="200px"}
+![&quot; ist definiert: Knotensymbol ](get-nodes.resources/fn_variables_isdefined.png "Ist definiert: Knotensymbol "){width="200px"}
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
-Text
+Beschreibung noch nicht verfügbar.
 
 </td>
 </tr>

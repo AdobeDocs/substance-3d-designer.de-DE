@@ -1,24 +1,24 @@
 ---
 title: Metallität einstellen
 description: Legen Sie die Metallität des Materials einer SDF-Szene fest.
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '84'
-ht-degree: 2%
+source-wordcount: '86'
+ht-degree: 4%
 ---
 
 # Metallität einstellen
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Symbol für Metalität festlegen](set-metalness.png "Metalität festlegen")
 
-<b>In:</b> 3D-Funktionen > Material
+**In:** 3D-Funktionen > Material
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Beschreibung
 
@@ -32,18 +32,11 @@ Dieser Wert kann dann für alle verstreuten SDF-Formen in der *SDF-Metalness*-Au
 
 >[!INFO]
 > 
-> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](../../working-with-sdf-functions.md)
+> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Eingaben
 
-|                          |                             |
+| Name | Beschreibung |
 |--------------------------|-----------------------------|
-| <b>SDF-Szene</b> *Fließkommazahl* | Die Eingabe-SDF-Szene. |
-| <b>Metalität</b> *Fließkommazahl* | Der festzulegende Metalitätswert. |
-
-
-
-
-
-
-
+| **SDF-Szene** *Fließkommazahl* | Die Eingabe-SDF-Szene. |
+| **Metalität** *Fließkommazahl* | Der festzulegende Metalitätswert. |

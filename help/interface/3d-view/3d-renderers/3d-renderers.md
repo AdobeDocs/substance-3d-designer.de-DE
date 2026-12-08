@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/interface/3d-view/3d-renderers.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/interface/3d-view/3d-renderers.html"
+breadcrumb-title: ""
 description: Wählen Sie in der 3D-Ansicht zwischen Renderern für Raster und Pathtracer für unterschiedliche Vorschauqualität und -leistung.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > 3D view > 3D renderers
@@ -8,22 +8,20 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: 3D-Renderer
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: c7bf2522b15bef308d1471ca234c6619091f95fc
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 8c00de634e31b4f71866b51f65904f33d032fe70
 workflow-type: tm+mt
-source-wordcount: '1632'
+source-wordcount: '1638'
 ht-degree: 7%
-
 ---
-
 
 # 3D-Renderer
 
 Die 3D-Ansicht bietet vier Renderer:
 
-* Zwei Versionen des internen 3D-Renderers von Adobe: Rastereffekt für Echtzeit-Visualisierung mit Unterstützung für Schatten und GPU-Pathtracer zum präzisen Rendern von Schatten, Reflexionen, komplexen Materialeigenschaften und mehr.
-* Zwei veraltete Renderer von Drittanbietern: OpenGL und NVIDIA&#39;s Iray.
+* Zwei Versionen des internen 3D-Renderers von Adobe: Rasterfunktion für Echtzeit-Visualisierung mit Unterstützung für Schatten und GPU-Pfadverfolgung für präzises Rendern von Schatten, Reflexionen, komplexen Material-Eigenschaften und mehr.
+* Zwei veraltete Renderer von Drittanbietern: OpenGL- und NVIDIA-Iray.
 
 >[!NOTE]
 >
@@ -33,7 +31,7 @@ Die 3D-Ansicht bietet vier Renderer:
 > 
 > Hier finden Sie Treiber: [NVIDIA](https://www.nvidia.com/Download/index.aspx?lang=en-us) [AMD](https://www.amd.com/en/support) [Intel](https://downloadcenter.intel.com/product/80939/Graphics-Drivers)
 
-+++ Vergleich von Rasterbildern und GPU-Pfadfindern
++++ Vergleich von Rasterprogramm und GPU-Pfadverfolgung
 
 <table>
   <tr>
@@ -43,18 +41,18 @@ Die 3D-Ansicht bietet vier Renderer:
     </td>
     <td>
       <img src="3d-renderers.resources/3dRendererPathtracer-2.jpg" alt="3dRendererPathtracer-2">
-      <br><i>GPU-Pathtracer</i>
+      <br><i>GPU-Pfadverfolgung</i>
     </td>
   </tr>
 </table>
 
 +++
 
-Der 3D-Renderer von Adobe ist von Grund auf für die Unterstützung moderner Technologien wie [MaterialX](https://materialx.org/) Szenensprache und die [USD](https://openusd.org/release/index.html) Szenenbeschreibung erstellt und bietet vollständige visuelle Konsistenz im gesamten Substance 3D-Ökosystem.
+Der 3D-Renderer von Adobe wurde vom Boden bis zur Unterstützung moderner Technologien wie der Schattierung [MaterialX](https://materialx.org/) und der Beschreibung der [USD](https://openusd.org/release/index.html)-Szene erstellt und ist bereit, im gesamten Substance 3D-Ökosystem vollständige visuelle Konsistenz zu bieten.
 
-Dank der Abhängigkeit von USD kann das Adobe-Plugin [USDFileFormat](https://github.com/adobe/USD-Fileformat-plugins) genutzt werden, um viele 3D-Szenenformate wie FBX und GLTF zu importieren und diese vollständig zu rendern, einschließlich Materialien, Texturen, Kameras und Lichter.
+Dank seiner Abhängigkeit von USD kann es das [USDFileFormat-Plugin von Adobe ](https://github.com/adobe/USD-Fileformat-plugins) nutzen, um viele Datenformate wie FBX und GLTF zu importieren und diese Szenen vollständig zu rendern, einschließlich Materials, Texturen, Kameras und 3D-Szenen.
 
-+++ Szenenimport: Rasterizer und OpenGL im Vergleich
++++ Import von Szenen: Rasterizer und OpenGL im Vergleich
 
 <table>
   <tr>
@@ -73,7 +71,7 @@ Dank der Abhängigkeit von USD kann das Adobe-Plugin [USDFileFormat](https://git
 
 >[!TIP]
 >
-> Sie können den standardmäßig verwendeten Renderer auswählen, wenn Sie eine neue 3D-Ansicht im Abschnitt &quot;[&quot;3D-Ansicht&quot; der Projekteinstellungen &quot;](../../../interface/preferences-window/project-settings/project-settings.md)&quot; starten.
+> Sie können den standardmäßig verwendeten Renderer auswählen, wenn Sie eine neue 3D-Ansicht im Abschnitt &quot;[&quot;3D view&quot; der Projekteinstellungen &quot;](../../../interface/preferences-window/project-settings/project-settings.md)&quot; starten.
 
 <a name="rasterizer"></a>
 
@@ -83,17 +81,17 @@ Dank der Abhängigkeit von USD kann das Adobe-Plugin [USDFileFormat](https://git
 
 |                                                                 |                                                                                                                                                                                                                                                                             |
 |-----------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Beispiele** Gleitkomma | Gibt die Anzahl der Pixel-Samples an, die berechnet werden müssen, bevor das Bild als konvergiert gilt. |
-| **Deckkraft der Verdeckung** Gleitend | Gibt den Wert der Deckkraft für die Umgebungsverdeckung an. |
-| **Versatz aktivieren** Boolescher Wert | Gibt an, ob Versatz aktiviert werden soll. |
-| **Schwellenwert für Versatz** Gleitkommawert | Legt einen Schwellenwert zum Aktivieren/Deaktivieren der GPU-Tesselierung fest. |
-| **Rückseitenauslesung aktivieren** Boolescher Wert | Ein echter Wert ermöglicht das Keulen von Dreiecksgittern, deren Normale von der Kamera abgewandt sind. Ein falscher Wert deaktiviert die Rückseitenauslesung. |
-| **Diagnosemodus** Ganze Zahl | Gibt den Diagnosemodus vor, der gerendert werden soll. |
-| **Rasterizer-Schattenmodus** Ganze Zahl | Gibt die Technik zum Rendern von Schatten an:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Keine Schatten:</i> Es werden keine Schatten gerendert.</li> <li data-preserve-html="true"><i>Voxel marschierte:</i> März-Schattenstrahlen in eine voxelisierte Szene.</li> </ul> |
-| **Rasterizer-Schattenbeispielanzahl** Ganze Zahl | Legt fest, wie viele Schattenstrahlen pro Pixel verfolgt werden. |
-| **Rasterizer-Schattendeckkraft** Gleitend | Legt die Deckkraft der Schatten fest, von 0,0 (keine Schatten) bis 1,0 (volle Schatten). |
-| **Für die Rasterizer-Reihenfolge unabhängige Transparenz aktiviert** Boolescher Wert | Berücksichtigt beim Rendern nicht die Reihenfolge der transparenten Flächen. Dadurch wird eine gewisse Genauigkeit für ein schnelleres Rendern transparenter Oberflächen eingebüßt. |
-| **SSS für Rasterzeichen aktivieren** Boolescher Wert | Schaltet den Effekt Volumenstreuung um. |
+| **Beispiele** Fließkommazahl | Gibt die Anzahl der Pixel-Samples an, die berechnet werden müssen, bevor das Bild als konvergiert gilt. |
+| **Fließkommazahl der Ambient occlusion-Deckkraft** | Gibt den Wert der Deckkraft für die Umgebungsverdeckung an. |
+| **Versatz aktivieren** Boolesche Wert | Gibt an, ob Versatz aktiviert werden soll. |
+| **Versatz-Schwellenwert** Fließkommazahl | Legt einen Schwellenwert zum Aktivieren/Deaktivieren der GPU-Tesselierung fest. |
+| **Rückseiten-Ausblendung aktivieren** Boolesche Wert | Ein True-Wert ermöglicht die Keulung von dreieckigen Meshs mit Normalen, die von der Kamera weg Fläche werden. Mit dem Wert false wird die Rückseiten-Ausblendung deaktiviert. |
+| **Diagnosemodus** Ganzzahl | Gibt den Diagnosemodus vor, der gerendert werden soll. |
+| **Rasterizer-Schattenmodus** Ganzzahl | Gibt die Technik zum Rendern von Schatten an:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Keine Schatten:</i> Es werden keine Schatten gerendert.</li> <li data-preserve-html="true"><i>Voxel marschierte:</i> März-Schattenstrahlen in eine voxelisierte Szene.</li> </ul> |
+| **Anzahl der Rasterizer-Schattenbeispiele** Ganzzahl | Legt fest, wie viele Schattenstrahlen pro Pixel verfolgt werden. |
+| **Rasterizer-Schattendeckkraft** Fließkommazahl | Legt die Deckkraft der Schatten fest, von 0,0 (keine Schatten) bis 1,0 (volle Schatten). |
+| **Rasterizer Order Independent Transparency aktiviert** Boolesche Wert | Berücksichtigt beim Rendern nicht die Reihenfolge der transparenten Flächen. Dadurch wird eine gewisse Genauigkeit für ein schnelleres Rendern transparenter Oberflächen eingebüßt. |
+| **Rastern SSS aktivieren** Boolesche Wert | Schaltet den Effekt Volumenstreuung um. |
 | **Rasterizer SSS-Beispielanzahl** Ganzzahl | Gibt an, wie viele Samples pro Pixel für die Rendering-Volumenstreuung aufgenommen werden. |
 | **Rasterakkumulations-Antialiasing aktivieren** Boolesche Wert | Schaltet das Akkumulations-Antialiasing um, das die Smoothness oder Kanten im gerenderten Bild verbessert, indem Renderings durcheinander gerendert und die lokale Durchschnittsfarbe jedes Pixels kumulativ berechnet wird. D.h. es sammelt Werte, aus denen ein Mittelwert berechnet wird. |
 | **Rasterizer voxel Raster Resolution** Ganzzahl | Legt die Auflösung des Voxel-Rasters fest, der beim Marschieren des Voxels durch den Raster verwendet wird.   Höhere Werte führen zu präziseren Schatten auf Kosten der Leistung. |
@@ -115,18 +113,18 @@ Dank der Abhängigkeit von USD kann das Adobe-Plugin [USDFileFormat](https://git
 
 <a name="gpu-pathtracer"></a>
 
-## GPU-Pathtracer
+## GPU-Pfadverfolgung
 
 +++ Parameter
 
 |                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 |-----------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Beispiele** Gleitkomma | Gibt die Anzahl der Pixel-Samples an, die berechnet werden müssen, bevor das Bild als konvergiert gilt. |
-| **Versatz aktivieren** Boolescher Wert | Gibt an, ob Versatz aktiviert werden soll. |
-| **Schwellenwert für Versatz** Gleitkommawert | Legt einen Schwellenwert zum Aktivieren/Deaktivieren der GPU-Tesselierung fest. |
-| **Rückseitenauslesung aktivieren** Boolescher Wert | Ein echter Wert ermöglicht das Keulen von Dreiecksgittern, deren Normale von der Kamera abgewandt sind. Ein falscher Wert deaktiviert die Rückseitenauslesung. |
+| **Beispiele** Fließkommazahl | Gibt die Anzahl der Pixel-Samples an, die berechnet werden müssen, bevor das Bild als konvergiert gilt. |
+| **Versatz aktivieren** Boolesche Wert | Gibt an, ob Versatz aktiviert werden soll. |
+| **Versatz-Schwellenwert** Fließkommazahl | Legt einen Schwellenwert zum Aktivieren/Deaktivieren der GPU-Tesselierung fest. |
+| **Rückseiten-Ausblendung aktivieren** Boolesche Wert | Ein True-Wert ermöglicht die Keulung von dreieckigen Meshs mit Normalen, die von der Kamera weg Fläche werden. Mit dem Wert false wird die Rückseiten-Ausblendung deaktiviert. |
 | **Ganzzahl für Pixelzyklustyp** | Gibt die Technik an, die zum Verringern der Rechenauflösung für interaktives Rendering verwendet werden soll:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Kein Durchlauf:</i> Deaktiviert den Pixeldurchlauf und berechnet jedes vollständige Pixelmuster.</li> <li data-preserve-html="true"><i>Optimales Gerät:</i> Wählt die ideale Auflösung für den Pixelzyklus basierend auf dem Gerät aus, das zum Rendern verwendet wird.</li> <li data-preserve-html="true"><i>4x4:</i> Samples 1/16 der Pixel pro Zyklusdurchgang.</li> <li data-preserve-html="true"><i>8x8:</i> Samples 1/64 der Pixel pro Zyklusdurchgang.</li><li data-preserve-html="true"><i>Blue Rauschen:</i> Samples adaptiv eine Anzahl von Rahmen und teilen sie auf eine objektive Pixelrate.</li> </ul> |
-| **Diagnosemodus** Ganze Zahl | Gibt den Diagnosemodus vor, der gerendert werden soll. |
+| **Diagnosemodus** Ganzzahl | Gibt den Diagnosemodus vor, der gerendert werden soll. |
 | **Hintergrund durch Übertragung anzeigen** Boolesche Wert | Ein echter Wert ermöglicht es, das Hintergrundbild durch transmissive oder refraktive Objekte zu sehen.   Wenn dieser Wert falsch ist, zeigen transmissive-Objekte das gebrochene Bild der Umgebung der Szene. |
 
 +++
@@ -145,7 +143,7 @@ Dank der Abhängigkeit von USD kann das Adobe-Plugin [USDFileFormat](https://git
 
 +++
 
-![GPU-Pathtracer - Beispiel 1](3d-renderers.resources/3dRendererPathtracer.jpg "GPU-Pathtracer - Beispiel 1"){zoomable="yes"}
+![GPU-Pfadverfolgung - Beispiel 1](3d-renderers.resources/3dRendererPathtracer.jpg "GPU-Pfadverfolgung - Beispiel 1"){zoomable="yes"}
 
 <a name="opengl"></a>
 
@@ -159,9 +157,9 @@ Ein Materialmodell mit wachsender Unterstützung, das von großen Branchenakteur
 
 Zur Visualisierung des Heights stehen zwei Techniken zur Verfügung:
 
-<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Verformung und Verdeckung.
+<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Deformation und Verdeckung.
 
-<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkte entlang ihrer Normalen.
+<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkt entlang ihrer Normalen.
 
 Weitere Informationen zu OpenPBR in Designer [finden Sie hier](../material-properties/material-properties.md#openpbr).
 
@@ -174,11 +172,11 @@ Adobe ist standardisierter Shader. Sorgt für ein korrektes Aussehen zwischen al
 
 Zur Visualisierung des Heights stehen zwei Techniken zur Verfügung:
 
-<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Verformung und Verdeckung.
+<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Deformation und Verdeckung.
 
-<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkte entlang ihrer Normalen.
+<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkt entlang ihrer Normalen.
 
-Das Adobe Standard Material ist in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/substance-3d/general-knowledge/asm/adobe-standard-material) unserer Dokumentation ausführlich dokumentiert.
+Das Adobe Standard Material ist in [diesem Abschnitt](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material) unserer Dokumentation ausführlich dokumentiert.
 
 +++
 
@@ -188,9 +186,9 @@ Ein Shader zum Visualisieren von Materialien, die aus [AxF-Dateien](../../../res
 
 Zur Visualisierung des Heights stehen zwei Techniken zur Verfügung:
 
-<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Verformung und Verdeckung.
+<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Deformation und Verdeckung.
 
-<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkte entlang ihrer Normalen.
+<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkt entlang ihrer Normalen.
 
 Dieser Shader ist derzeit *in Bearbeitung* und bietet einen Überblick über die Merkmale der Material, sollte jedoch nicht für Feinanpassungen verwendet werden, und einige Funktionen werden noch nicht unterstützt.
 
@@ -202,21 +200,21 @@ Dieser Shader ist derzeit *in Bearbeitung* und bietet einen Überblick über die
 
 Zur Visualisierung des Heights stehen zwei Techniken zur Verfügung:
 
-<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Verformung und Verdeckung.
+<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Deformation und Verdeckung.
 
-<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkte entlang ihrer Normalen.
+<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkt entlang ihrer Normalen.
 
 +++
 
 +++ Lambert
 
-Sehr einfacher Lambert-Lichtschattierer, unterstützt nur Diffuse-Kanal. Verwendet das alte Punktlichtsystem und unterstützt keine HDR-Bildbeleuchtung.
+Sehr simple Lambert-Beleuchtung Shader, unterstützt nur Diffuse-Kanal. Verwendet das alte Punktlichtsystem und unterstützt keine HDR. Bildbeleuchtung.
 
 +++
 
-+++ Gitterinformationen
++++ Informationen zum Mesh
 
-Debuggen Sie unlit shader, um die folgenden Geometriedaten zu visualisieren:
+Debuggen Sie unbeleuchteten Shader, um die folgenden Geometriedaten zu visualisieren:
 
 * Normale
 
@@ -230,7 +228,7 @@ Debuggen Sie unlit shader, um die folgenden Geometriedaten zu visualisieren:
 
 * Vertexfarben
 
-* Position (Weltraum)
+* Position (Welt-Raum)
 
 Die Visualisierung ist auf [0, 1] geklemmt. Es ist daher nicht möglich, eine direkte Ablesung von Werten außerhalb dieses Bereichs auf dem Bildschirm zu erhalten.
 
@@ -238,59 +236,59 @@ Die Visualisierung ist auf [0, 1] geklemmt. Es ist daher nicht möglich, eine di
 
 +++ Metallische Rauheit
 
-PBR-Standardmaterial für das Modell &quot;Metallische Raueit&quot;. Verwendet die Kanäle &quot;Grundfarbe&quot;, &quot;Metallisch&quot; und &quot;Raueit&quot;.
+PBR-Standardmodell für die Metallische Rauheit Material. Nutzt Kanäle für Grundfarbe, Metallic und Rauheit.
 
 Zur Visualisierung des Heights stehen zwei Techniken zur Verfügung:
 
-<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Verformung und Verdeckung.
+<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Deformation und Verdeckung.
 
-<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkte entlang ihrer Normalen.
+<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkt entlang ihrer Normalen.
 
 +++
 
-+++ Metallische Rauhigkeit - beschichtet
++++ Metallische Rauheit - beschichtet
 
-Beschichtetes PBR-Material für das Modell Metallic Roughness. Verwendet Basisfarbe, Metallic- und Raueitskanäle sowie zusätzliche &quot;Coat&quot;-Kanäle.
+Beschichtetes PBR-Material für die Metallische Rauheit. Verwendet Grundfarbe-, Metallic und Rauheit-Kanäle sowie zusätzliche &quot;Coat&quot;-Kanäle.
 
 Zur Visualisierung des Heights stehen zwei Techniken zur Verfügung:
 
-<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Verformung und Verdeckung.
+<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Deformation und Verdeckung.
 
-<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkte entlang ihrer Normalen.
+<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkt entlang ihrer Normalen.
 
 +++
 
-+++ Metallische Raueit - SSS
++++ METALLISCHE RAUHEIT - SSS
 
-PBR-Material für das Modell &quot;Metallische Raueit&quot;, das auf die Oberfläche verteilt wird. Verwendet Basisfarbe, Metall- und Raueitskanäle sowie zusätzliche Streukanäle.
+PBR-Material für das Metallische Rauheit-Modell mit Sub-Oberflächenstreuung. Verwendet Grundfarbe-, Metallic und Rauheit-Kanäle sowie zusätzliche Streukanäle.
 
 Zur Visualisierung des Heights stehen zwei Techniken zur Verfügung:
 
-<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Verformung und Verdeckung.
+<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Deformation und Verdeckung.
 
-<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkte entlang ihrer Normalen.
+<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkt entlang ihrer Normalen.
 
 +++
 
 +++ Spiegelglanz
 
-PBR-Standardmaterial für das Specular Glossiness Model. Verwendet Diffuse-, Specular- und Glossiness-Kanäle.
+Standard-PBR-Material für das Specular-Glanz-Modell. Nutzt Diffuse-, Specular- und Glanz-Kanäle.
 
 Zur Visualisierung des Heights stehen zwei Techniken zur Verfügung:
 
-<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Verformung und Verdeckung.
+<b>Parallax Verdeckung</b> - Fakes Height-Versatz ohne Änderung der Geometrie durch lokalisierte UV-Deformation und Verdeckung.
 
-<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkte entlang ihrer Normalen.
+<b>Tesselation + Versatz</b> - Unterteilt die Geometrie und verschiebt die Scheitelpunkt entlang ihrer Normalen.
 
 +++
 
 +++ Unlit
 
-Unlit Debug Shader zur Visualisierung von Texturmaps ohne Beleuchtung. Verwendet nur einen Farbkanal.
+Unlit Debug Shader zur Visualisierung von Textur Maps ohne Beleuchtung. Verwendet nur einen Farbkanal.
 
 +++
 
-Designer bietet außerdem die Möglichkeit, eigene Shader für den OpenGL-Renderer [&#x200B; mithilfe von GLSLFX-Dateien zu konfigurieren](../../../interface/3d-view/glslfx-shaders/glslfx-shaders.md).
+Designer bietet außerdem die Möglichkeit, eigene Shader für den OpenGL-Renderer &quot;[&quot; mithilfe von GLSLFX &quot;](../../../interface/3d-view/glslfx-shaders/glslfx-shaders.md)&quot; zu konfigurieren.
 
 >[!IMPORTANT]
 > 

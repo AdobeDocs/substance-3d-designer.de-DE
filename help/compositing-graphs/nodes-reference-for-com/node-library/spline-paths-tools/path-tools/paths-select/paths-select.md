@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-select.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-select.html"
+breadcrumb-title: ""
 description: Verwenden Sie den Knoten "Pfade auswählen", um bestimmte Pfade aus einer Pfadliste anhand von Kriterien auszuwählen und zu filtern.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Select
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Pfade auswählen
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '266'
 ht-degree: 1%
-
 ---
-
 
 # Pfade auswählen
 
@@ -61,9 +59,9 @@ Isolieren Sie einen Pfad unter mehreren Pfaden, die in Pfaden enthalten sind.
 
 |  |  |
 |:---|:---|
-| <b>Auswahlmodus</b> <i>Integer</i> | Die zum Auswählen der Pfade verwendete Methode:<br>*- Nach ID:* Wählt den Pfad aus der Liste aus, dessen Index mit dem in <b>Pfad-ID</b>;<br>*- Nach Länge:* angegebenen Index übereinstimmt. Wählt die Pfade aus, deren Länge über oder unter dem in <b>Ziellänge</b> angegebenen Schwellenwert liegt. |
-| <b>Pfad-ID</b> <i>Integer</i> (verfügbar, wenn <b>Auswahlmodus</b> auf *Von ID* festgelegt ist) | Der Index des ausgewählten Pfads.<br>Ein Wert, der größer als die Anzahl der Pfade in <b>Pfaden *ist, führt zu einer leeren Ausgabe von*</b>. |
-| <b>Länge größer oder kleiner?</b> <i>Boolescher Wert</i> (verfügbar, wenn der <b>Auswahlmodus</b> auf *Länge* festgelegt ist) | Steuert, ob die Auswahl eine größere oder geringere Länge als die <b>Ziellänge</b> enthalten soll. |
+| <b>Auswahlmodus</b> <i>Ganzzahl</i> | Die zum Auswählen der Pfade verwendete Methode:<br>*- Nach ID:* Wählt den Pfad aus der Liste aus, dessen Index mit dem in <b>Pfad-ID</b>;<br>*- Nach Länge:* angegebenen Index übereinstimmt. Wählt die Pfade aus, deren Länge über oder unter dem in <b>Ziellänge</b> angegebenen Schwellenwert liegt. |
+| <b>Pfad-ID</b> <i>Ganzzahl</i> (verfügbar, wenn <b>Auswahlmodus</b> auf *Von ID* festgelegt ist) | Der Index des ausgewählten Pfads.<br>Ein Wert, der größer als die Anzahl der Pfade in <b>Pfaden *ist, führt zu einer leeren Ausgabe von*</b>. |
+| <b>Länge größer oder kleiner?</b> <i>Boolesche Wert</i> (verfügbar, wenn <b>Auswahlmodus</b> auf *Längenangabe* festgelegt ist) | Steuert, ob die Auswahl eine größere oder geringere Länge als die <b>Ziellänge</b> enthalten soll. |
 | <b>Ziellänge</b> <i>Fließkommazahl</i> (verfügbar, wenn <b>Auswahlmodus</b> auf *Länge* festgelegt ist) | Der Längenschwellenwert, der zum Auswählen von Splines verwendet wird. |
 
 ## Beispiele

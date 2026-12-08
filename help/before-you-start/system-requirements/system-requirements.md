@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/getting-started/system-requirements.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/system-requirements.html"
 breadcrumb-title: ""
 description: Überprüfen Sie die Systemanforderungen für Substance 3D Designer , um sicherzustellen, dass Ihr Computer die erforderlichen Spezifikationen erfüllt.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Systemanforderungen
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 9463bc7f8ff0056e1c1b958251f69a70873b2885
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '873'
 ht-degree: 0%
@@ -60,7 +59,7 @@ Im Folgenden finden Sie eine Liste der von der Anwendung unterstützten Hardware
 * Viele Substance-Apps sind für RHEL8/9-Kompatibilität auf OpenSSL 1.1.1 angewiesen. Bei Systemen mit neueren OpenSSL-Versionen müssen Sie diese manuell bereitstellen.
 * *Nur* Versionen **2019.x** und höher wurden zur Ausführung auf **macOS 10.15 Catalina** notariell beglaubigt.
 * **Remotedesktop** ist möglich, wenn ein OpenGL 3.3-Kontext verfügbar ist. Es funktioniert auf **Nvidia Quadro**, aber *nicht* auf Nvidia GeForce, da es nur einen OpenGL 1.4-Kontext bereitstellt. Wenn dies ein Problem ist, empfehlen wir die Verwendung alternativer Lösungen wie **VNC/Teamviewer**.
-* Benutzer der **Steam**-Version sollten *die **Steam-Überlagerung**&#x200B;für Designer deaktivieren*, da sie Leistungsprobleme verursachen kann, wenn sie aktiv sind.
+* Benutzer der **Steam**-Version sollten *die **Steam-Überlagerung**für Designer deaktivieren*, da sie Leistungsprobleme verursachen kann, wenn sie aktiv sind.
 
 ## Unterstützte GPUs
 
@@ -75,7 +74,7 @@ Im Folgenden finden Sie eine Liste der mit der Anwendung kompatiblen GPU:
 >
 > **TDR (nur Windows)**
 >
-> Für eine optimale Gesamtstabilität bei der Durchführung umfangreicher Berechnungen an der GPU - z. B. beim Rendern komplexer Graf, beim Rendern in der 3D-Ansicht, beim Exportieren einer Szene aus der 3D-Ansicht usw. - wird dringend empfohlen, sicherzustellen, dass die **Timeout Detection and Recovery (TDR)**-Werte mit den Empfehlungen in [dieser &#x200B;](https://experienceleague.adobe.com/de/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) unserer Dokumentation übereinstimmen.
+> Für eine optimale Gesamtstabilität bei der Durchführung umfangreicher Berechnungen an der GPU - z. B. beim Rendern komplexer Graf, beim Rendern in der 3D-Ansicht, beim Exportieren einer Szene aus der 3D-Ansicht usw. - wird dringend empfohlen, sicherzustellen, dass die **Timeout Detection and Recovery (TDR)**-Werte mit den Empfehlungen in [dieser ](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) unserer Dokumentation übereinstimmen.
 
 ## Nicht unterstützte Konfigurationen
 
@@ -105,7 +104,7 @@ Im Folgenden finden Sie eine Liste der mit der Anwendung kompatiblen GPU:
 
 Im Folgenden finden Sie eine Liste der erforderlichen Mindestversionen von GPU-Treibern, damit die Anwendung problemlos ausgeführt werden kann. Diese Liste kann mit der Veröffentlichung neuer Versionen geändert werden.
 
-Informationen zum Herunterladen neuer Treiber finden Sie unter: [GPU hat veraltete Treiber](https://experienceleague.adobe.com/de/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-has-outdated-drivers).
+Informationen zum Herunterladen neuer Treiber finden Sie unter: [GPU hat veraltete Treiber](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-has-outdated-drivers).
 
 | Betriebssystem | NVIDIA | AMD | Intel |
 | --- | --- | --- | --- |
@@ -122,7 +121,7 @@ Um GPU-Raytracing über Optix oder DXR zu aktivieren, müssen die oben empfohlen
 
 **DXR** erfordert die folgende Mindestkonfiguration:
 
-* **Windows 10** Version 1809. Weitere Informationen finden Sie auf [dieser Seite](https://experienceleague.adobe.com/de/docs/substance-3d/bakers/features/gpu-raytracing).
+* **Windows 10** Version 1809. Weitere Informationen finden Sie auf [dieser Seite](https://experienceleague.adobe.com/en/docs/substance-3d/bakers/features/gpu-raytracing).
 * **GPU mit Pascal-Architektur** (Nvidia GeForce 10XX)
 
 >[!TIP]
@@ -131,7 +130,7 @@ Um GPU-Raytracing über Optix oder DXR zu aktivieren, müssen die oben empfohlen
 
 ## Tablets verwenden
 
-Tablet-Benutzer unter **Windows** sollten die auf der folgenden Seite beschriebenen Einstellungen anwenden, um die zuverlässigste Erfahrung zu erzielen: [Konfigurieren von Stiften und Tablets](https://experienceleague.adobe.com/de/docs/substance-3d-painter/using/technical-support/configuring-pens-and-tablets).
+Tablet-Benutzer unter **Windows** sollten die auf der folgenden Seite beschriebenen Einstellungen anwenden, um die zuverlässigste Erfahrung zu erzielen: [Konfigurieren von Stiften und Tablets](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/configuring-pens-and-tablets).
 
 ## Sprachen
 

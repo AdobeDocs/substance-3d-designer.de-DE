@@ -1,24 +1,22 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/preview-paths.html"
-breadcrumb-title: ''
-description: Mit dem Knoten "Pfadevorschau" können Sie Pfaddaten in den 2D-Ansichten für das Debuggen und die Überprüfung anzeigen.
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/preview-paths.html"
+breadcrumb-title: ""
+description: Verwenden Sie den Pfadevorschauknoten, um Pfaddaten in den 2D-Ansichten zum Debuggen und zur Überprüfung anzuzeigen.
 helpx_creative_field: ""
-helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Preview Paths
+helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths preview
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
-title: Vorschau von Pfaden
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+title: Pfadvorschau
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '169'
 ht-degree: 2%
-
 ---
 
-
-# Vorschau von Pfaden
+# Pfadvorschau
 
 <table>
 <tr style="border: 0;">
@@ -56,9 +54,9 @@ Sie erhalten ein ähnliches Ergebnis wie die <b>Vorschau</b>-Ausgabe der [Maske 
 
 |  |  |
 |:---|:---|
-| <b>Ecken anzeigen</b> <i>Boolescher Wert</i> | Zeigt auf jedem Scheitelpunkt ein Quadrat an, das als Ecke markiert ist (additive Überblendung). |
-| <b>Scheitelpunkt anzeigen</b> <i>Boolescher Wert</i> | Zeigt auf jedem Scheitelpunkt eine Kreisform an (additive Füllmethode). Ecken werden weiterhin als Quadrate angezeigt. |
-| <b>Segments-Thickness (px)</b> <i>Gleitend</i> | Passt die Thickness gerenderter Segmente in Pixel an. |
+| <b>Ecken anzeigen</b> <i>Boolesche Wert</i> | Zeigt auf jedem Scheitelpunkt ein Quadrat an, das als Ecke markiert ist (additive Überblendung). |
+| <b>Scheitelpunkt anzeigen</b> <i>Boolesche Wert</i> | Zeigt auf jedem Scheitelpunkt eine Kreisform an (additive Füllmethode). Ecken werden weiterhin als Quadrate angezeigt. |
+| <b>Segments-Thickness (px)</b> <i>Fließkommazahl</i> | Passt die Thickness gerenderter Segmente in Pixel an. |
 
 ## Beispiele
 

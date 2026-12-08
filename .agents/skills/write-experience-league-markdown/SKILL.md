@@ -1,11 +1,11 @@
 ---
 name: write-experience-league-markdown
 description: |
-  Syntaxregeln, benutzerdefinierte Erweiterungen und Gotchas zum Schreiben von auf Adobe Experience League veröffentlichten Markdown-Inhalten. Verwenden Sie diese Fähigkeit beim Erstellen oder Bearbeiten einer Seite unter "help" oder in diesem Repo (oder in einem anderen Experience League-Inhalts-Repo) - Überschriften, Verknüpfungen, Bilder, Tabellen, Hinweis-/Warnblöcke, UICONTROL/DNL-Tags, Videoeinbettungen, Anker und bekannte Rendering-Fehler. Quelle: https://experienceleague.adobe.com/de/docs/contributor/contributor-guide/writing-essentials/markdown
-source-git-commit: ed17c57a1aa9669a602d4523bdef20cd7d82db75
+  Syntaxregeln, benutzerdefinierte Erweiterungen und Gotchas zum Schreiben von auf Adobe Experience League veröffentlichten Markdown-Inhalten. Verwenden Sie diese Fähigkeit beim Erstellen oder Bearbeiten einer Seite unter "help" oder in diesem Repo (oder in einem anderen Experience League-Inhalts-Repo) - Überschriften, Verknüpfungen, Bilder, Tabellen, Hinweis-/Warnblöcke, UICONTROL/DNL-Tags, Videoeinbettungen, Anker und bekannte Rendering-Fehler. Quelle: https://experienceleague.adobe.com/en/docs/contributor/contributor-guide/writing-essentials/markdown
+source-git-commit: e704973ca22166966ce2b9036f60f7770be4dbed
 workflow-type: tm+mt
-source-wordcount: '1263'
-ht-degree: 4%
+source-wordcount: '1265'
+ht-degree: 5%
 ---
 
 # Experience League Markdown wird geschrieben
@@ -49,10 +49,9 @@ Auszeichnungsstil, anstatt einen anderen einzufügen.
 Zieldatei `.md`: `[Overview](../../overview.md)`
 * Externe Verweise müssen **absolute** URLs sein.
 * Anker in Überschriften/Bereiche einer anderen Seite: &quot;`#anchor-id`&quot; anfügen, z. B.
-  `[Mesh](../../glossary/glossary.md#mesh)`.
+  `[loading 3D scenes](../../working-with-3d-scenes/working-with-3d-scenes.md#loading-a-scene)`.
 * Seitenanker werden entweder als Überschrift (mit automatischem Schrägstrich) oder als
-explizit `<span id="anchor-id"></span>` (HTML) / `{: #anchor-id}` (Markdown) unmittelbar vor dem Begriff —
-Das im gesamten Repo verwendete Muster finden Sie unter `help/glossary/glossary.md`.
+explizit `<span id="anchor-id"></span>` (HTML) / `{: #anchor-id}` (Markdown) unmittelbar vor dem Begriff.
 * `TOC.md`-Abschnittsanker verwenden `{#section-id}`-Syntax nach einer Überschrift/Liste.
 Bezeichnung, z. B. `Getting started{#getting-started}`
 
@@ -196,7 +195,7 @@ erforderlich ist. HTML Tabellen können keine verschachtelten Tabellen enthalten
 
 * Inline-Code: einzelne Backticks.
 * Umzäunte Blöcke: Triple Backticks, mit einer optionalen Syntaxsprache
-Markierung (` `&#x200B;``python `, ` ``&#x200B;`javascript ` usw.).
+Markierung (` ```python `, ` ```javascript ` usw.).
 
 ## Hinweis/Warnblöcke
 

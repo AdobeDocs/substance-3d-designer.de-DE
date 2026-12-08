@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/working-with-3d-scenes/extracting-materials-values-and-textures.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/working-with-3d-scenes/extracting-materials-values-and-textures.html"
 breadcrumb-title: ""
 description: Extrahieren Sie Material-Eigenschaften aus 3D-Szenen, um sie in Substance-Grafen für Workflows zur Erstellung von Materials zu verwenden.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Extrahieren von Werten und Texturen aus Materialien
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '853'
 ht-degree: 0%
@@ -139,7 +138,7 @@ Die Aktion &quot;Wert in Graf extrahieren&quot; erstellt einen neuen Knoten vom 
 Mit dieser Aktion können Sie u. a. Folgendes tun:
 
 * Im markierten Graf wird ein Knoten vom Typ [Wertprozessor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) für diesen Eigenschaftswert erstellt und automatisch mit einem Knoten vom Typ [Ausgabe](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) verbunden, der nach dieser Eigenschaft des Materials konfiguriert ist.
-* Im [Substance-Funktionsknoten des Wertprozessor-Grafen &#x200B;](../../../../function-graphs/function-graphs.md) wird ein [Konstantenknoten](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md) erstellt, der dem Werttyp entspricht, der auf den extrahierten Wert festgelegt ist, der als Ausgabe des Grafen festgelegt ist.
+* Im [Substance-Funktionsknoten des Wertprozessor-Grafen ](../../../../function-graphs/function-graphs.md) wird ein [Konstantenknoten](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md) erstellt, der dem Werttyp entspricht, der auf den extrahierten Wert festgelegt ist, der als Ausgabe des Grafen festgelegt ist.
 
 Wenn eine für die Knoteneigenschaft &quot;*&quot; konfigurierte Ausgabe bereits vorhanden ist* im Graf, werden *keine Material erstellt*.
 
@@ -149,7 +148,7 @@ Beispiel: Wenn Sie einen Wert für die Eigenschaft &quot;Anisotropy level&quot; 
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Wert in Graf extrahieren - Aktion im Eigenschaften-Dock &#x200B;](extracting-materials-values-and-textures.resources/extractValueAction.png "Wert in Graf extrahieren - Aktion im Eigenschaften-Dock "){zoomable="yes"}
+![Wert in Graf extrahieren - Aktion im Eigenschaften-Dock ](extracting-materials-values-and-textures.resources/extractValueAction.png "Wert in Graf extrahieren - Aktion im Eigenschaften-Dock "){zoomable="yes"}
 
 Aktion für die Eigenschaft &quot;Material&quot; im Eigenschaften-Dock
 

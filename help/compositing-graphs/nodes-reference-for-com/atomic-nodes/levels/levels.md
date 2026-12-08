@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/levels.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/levels.html"
 breadcrumb-title: ""
 description: Verwenden Sie den Knoten "Tonwertkorrektur", um Helligkeit, Kontrast und Tonwertbereich von Texturen für Farbkorrekturen und -verbesserungen anzupassen.
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: Tonwertkorrektur
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '552'
+source-wordcount: '551'
 ht-degree: 3%
 ---
 
@@ -58,14 +57,14 @@ Der Knoten bietet zwei Schnittstellen zur Anpassung seiner Werte: Histogramm und
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-Die hervorgehobene gelbe Schaltfläche schaltet die Schnittstelle zwischen den Schiebereglern für den Histogrammwert (oben) um (unten)
+Mit der Rahmenschaltfläche wechseln Sie zwischen den Schiebereglern für den Histogrammwert (oben) und den Werten (unten).
 
 </td>
 <td width="66.67%" style="border: 0;" valign="top">
 
-![](levels.resources/levels-2-1.png)
+![](levels.resources/button_hist.png)
 
-![](levels.resources/levels-1-1.png)
+![](levels.resources/button_sliders.png)
 
 </td>
 </tr>
@@ -88,7 +87,7 @@ Sehen Sie sich diese Videoübersicht über den Knoten &quot;Ebenen&quot; und sei
 
 In der Kopfzeile &quot;Spezifische Parameter&quot; finden Sie Schaltflächen, mit denen Sie auf praktische Funktionen des Histogramms zugreifen können:
 
-![Schnellzugriffe für Knoten auf Ebenen](levels.resources/levels-2.png "Schnellzugriffe für Knoten auf Ebenen")
+![Schnellzugriffe für Knoten auf Ebenen](levels.resources/specific_params.png "Schnellzugriffe für Knoten auf Ebenen")
 
 <b>1 - Umkehren:</b> Tauscht die Werte der Parameter &quot;Level out low&quot; und &quot;Lichter in Ausgabebild&quot; aus.
 
@@ -100,7 +99,7 @@ In der Kopfzeile &quot;Spezifische Parameter&quot; finden Sie Schaltflächen, mi
 
 Der Histogramm-Editor ist für visuelle, schnelle Anpassungen gedacht, bei denen präzise Werte nicht wirklich benötigt werden und der leg von Parametern nicht von Bedeutung ist. Dies ist in der Regel der schnellste und einfachste Weg, mit Tonwertkorrektur zu arbeiten.
 
-![](levels.resources/levels-histo.gif)
+![](levels.resources/histogram_usage.gif)
 
 Abhängig vom Eingabetyp (Farbe oder Graustufen) können Sie in der Dropdown-Liste über dem Histogramm auswählen, welchen Kanal Sie ändern möchten.
 

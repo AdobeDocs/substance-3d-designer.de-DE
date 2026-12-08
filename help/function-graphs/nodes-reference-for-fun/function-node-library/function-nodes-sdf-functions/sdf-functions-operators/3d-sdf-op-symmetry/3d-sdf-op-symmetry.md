@@ -1,24 +1,24 @@
 ---
 title: Symmetrie
 description: Designer > Substance-Compositing-Graf > Knotenreferenz für Substance-Compositing-Graf > Knotenbibliothek > SDF-Funktion > Operator > Symmetrie
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
-source-wordcount: '182'
-ht-degree: 2%
+source-wordcount: '184'
+ht-degree: 3%
 ---
 
 # Symmetrie
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Symmetrie-Symbol](./3d-sdf-op-symmetry.png "Symmetrie")
 
-<b>In:</b> SDF-Funktion > Operator
+**In:** SDF-Funktion > Operator
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Beschreibung
 
@@ -28,18 +28,16 @@ Spiegelt und dupliziert eine SDF-Form über eine Spiegelebene und gibt dann die 
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](../../working-with-sdf-functions.md)
+> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Eingaben
 
-|  |  |
+| Name | Beschreibung |
 | :--- | :--- |
-| <b>SDF</b> *Fließkommazahl* | Die Eingabe-SDF-Form. |
-| <b>Position der Spiegelebene</b> *Fließkommazahl3* | Die Position des Welt-Raums in der Mitte der Spiegelebene.<br>Diese Position wird von allen Spiegelebenen gemeinsam genutzt, wenn die Symmetrie auf mehrere Achsen angewendet wird.<br><br><i>Standard: (0, 0, 0)</i> |
-| <b>Spiegelachse</b> *Ganzzahl3* | Legt die gewünschten Spiegelachse fest.<br><br>Beispiel: (1, 0, 0) wendet Symmetrie auf die X-Achse an.<br><br><i>Standard: (1, 0, 0)</i> |
-| <b>Achse spiegeln</b> *Ganzzahl3* | Legt fest, welche Achsen gespiegelt werden sollen.<br><br>Beispiel: (1, 0, 0) spiegelt die Symmetrie auf der X-Achse.<br><br><i>Standard: (0, 0, 0)</i> |
-| <b>Vorversatz</b> *Fließkommazahl3* | Der Versatz auf der X-, Y-, Z-Achse, der auf die Form angewendet wurde, bevor der Operator &quot;Symmetrie&quot; angewendet wurde. |
+| **SDF** *Fließkommazahl* | Die Eingabe-SDF-Form. |
+| **Position der Spiegelebene** *Fließkommazahl3* | Die Position des Welt-Raums in der Mitte der Spiegelebene.<br>Diese Position wird von allen Spiegelebenen gemeinsam genutzt, wenn die Symmetrie auf mehrere Achsen angewendet wird.<br><br><i>Standard: (0, 0, 0)</i> |
+| **Spiegelachse** *Ganzzahl3* | Legt die gewünschten Spiegelachse fest.<br><br>Beispiel: (1, 0, 0) wendet Symmetrie auf die X-Achse an.<br><br><i>Standard: (1, 0, 0)</i> |
+| **Achse spiegeln** *Ganzzahl3* | Legt fest, welche Achsen gespiegelt werden sollen.<br><br>Beispiel: (1, 0, 0) spiegelt die Symmetrie auf der X-Achse.<br><br><i>Standard: (0, 0, 0)</i> |
+| **Vorversatz** *Fließkommazahl3* | Der Versatz auf der X-, Y-, Z-Achse, der auf die Form angewendet wurde, bevor der Operator &quot;Symmetrie&quot; angewendet wurde. |

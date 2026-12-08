@@ -10,9 +10,9 @@ helpx_tags: ""
 title: 3D-Ansicht - Popup "Versatz"
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 10be7678f386c925d4bff6d59e2b85ffc04becd8
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
-source-wordcount: '499'
+source-wordcount: '501'
 ht-degree: 2%
 ---
 
@@ -44,7 +44,7 @@ da es derzeit vom Graf angetrieben wird.
 
 >[!TIP]
 > 
->Verwenden Sie den Knoten [Height zu normalen weltweiten Einheiten &#x200B;](../../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/height-normal-world-units/height-to-normal-world-units.md), und der Parameter &#39;Height-Tiefe&#39; muss mit dem Wert &#39;Height-Skalierung&#39; übereinstimmen.
+>Verwenden Sie den Knoten [Height zu normalen weltweiten Einheiten ](../../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/height-normal-world-units/height-to-normal-world-units.md), und der Parameter &#39;Height-Tiefe&#39; muss mit dem Wert &#39;Height-Skalierung&#39; übereinstimmen.
 >, um die richtige Schattierung bei der Verwendung von Versatz sicherzustellen.
 
 ## Höhenebene
@@ -67,11 +67,11 @@ pro Mesh oder pro Material.
 
 ### Pro Mesh
 
-Bei Verwendung des Renderers [Rasterizer](../3d-renderers/3d-renderers.md#rasterizer) oder [GPU-Pathtracer](../3d-renderers/3d-renderers.md#gpu-pathtracer) weist jedes Mesh-Objekt in der Szene ein *separates Objekt auf.*
+Wenn der Renderer [Rasterizer](../3d-renderers/3d-renderers.md#rasterizer) oder [GPU-Pfadverfolgung](../3d-renderers/3d-renderers.md#gpu-path-tracer) verwendet wird, verfügt jedes Mesh-Objekt in der Szene über einen *separaten*
 Unterteilungswert.
 
 Unterteilung ist kontextabhängig: so optimiert, dass nur Flächen mit einem *ungleichmäßigen Height-Wert* oder
-Eine *nicht-flache Height-Map* wird unabhängig vom Parameterwert unterteilt.
+Ein *nicht-flacher Höhen-Map* wird unterteilt, unabhängig vom Parameterwert.
 
 >[!TIP]
 >
@@ -82,22 +82,22 @@ Eine *nicht-flache Height-Map* wird unabhängig vom Parameterwert unterteilt.
 
 ### Pro Material
 
-Wenn Sie den Renderer [OpenGL](../3d-renderers/3d-renderers.md#opengl) verwenden, weist jedes Material in der Szene einen Unterteilungswert *Separat* auf, der
-wird auf *alle Gesichter angewendet, die dieses Material verwenden*.
+Wenn Sie den Renderer [OpenGL](../3d-renderers/3d-renderers.md#opengl) verwenden, weist jedes Material in der Szene einen Unterteilungswert *Separate* auf, der
+wird auf *alle Flächen angewendet, die dieses Material* verwenden.
 
 Unterteilung ist nicht kontextabhängig: die Flächen werden unabhängig von ihrem Strom um die angegebene Zeit unterteilt
-Height oder Struktur.
+Height oder Textur.
 
-## Visualisierung der Tesselierung
+## Tessellation visualisieren
 
-Sie können das Ergebnis der Tesselierung anzeigen, indem Sie das **Drahtgitter** des Gitters überprüfen.<br>
+Sie können das Ergebnis der Tessellation anzeigen, indem Sie das **Drahtgitter** des Meshs überprüfen.<br>
 Die Schritte zum Anzeigen des Drahtgitter für jeden Renderer werden im Folgenden beschrieben:
 
-### Rastereffekt/GPU-Pathtracer
+### Raster-/GPU-Pfadverfolgung
 
 Verwenden Sie die <img src="../3d-view.resources/3d-view-scene-toolbar-render-settings.png" width="22" /> **Rendereinstellungen**
  Schaltfläche, gehen Sie dann im Eigenschaftendock zu **Rendereinstellungen > Diagnosemodus** und wählen Sie das **Drahtgitter
- (World Space)**-Option.
+ (Welt-Raum)**-Option.
 
 ### OpenGL
 

@@ -1,8 +1,7 @@
 ---
 title: Grundlegendes Wissen
 description: Designer > Learning Hub > Grundlegendes Wissen
-hold: true
-source-git-commit: 3e030048b00779c5f22145a39924613d51747b83
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '121'
 ht-degree: 0%
@@ -42,7 +41,7 @@ Eine Sammlung relevanter Begriffe und Definitionen für die Arbeit in Designer.
 </td>
 <td style="border: 0;" valign="top">
 
-[![PBR-Leitfaden](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/de/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+[![PBR-Leitfaden](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
 
 Verschaffen Sie sich einen genauen Überblick über physikalisch basiertes Rendering (PBR) und wie Sie seine Prinzipien beim Erstellen von Materialien anwenden können.
 

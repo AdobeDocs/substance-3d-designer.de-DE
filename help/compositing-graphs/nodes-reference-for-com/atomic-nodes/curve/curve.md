@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/curve.html"
 breadcrumb-title: ""
 description: Verwenden Sie den Kurvenknoten, um die Kurvenwerte mithilfe von anpassbaren Texturen anzupassen und so eine präzise Farb- und Helligkeitssteuerung zu ermöglichen.
 helpx_creative_field: ""
@@ -10,10 +10,9 @@ helpx_tags: ""
 title: Kurve
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '611'
+source-wordcount: '608'
 ht-degree: 2%
 ---
 
@@ -79,31 +78,29 @@ Um präzise Ergebnisse zu erzielen, bieten die Kurvenknoten für jeden Punkt unt
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-5-36.png)
+![](curve.resources/curvepointsmodes.gif){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-![](curve.resources/image2017-2-17-14-13-27.png) Setzen Sie den Punktmodus auf den Standardwert zurück.
+![](curve.resources/reset.png){width="20px"} Setzen Sie den Punktmodus auf den Standardwert zurück.
 
-![](curve.resources/image2017-2-17-14-12-6.png) Sperren/Entsperren der 2 Bézier-Handler, damit der Benutzer sie gemeinsam oder unabhängig verschieben kann.
+![](curve.resources/lock.png){width="20px"} Sperren/Entsperren der 2 Bézier-Handler, damit der Benutzer sie gemeinsam oder unabhängig verschieben kann.
 
-![](curve.resources/image2017-2-17-14-14-0.png) Beide Seiten des Punkts werden von einem Bézier-Handler gesteuert.
+![](curve.resources/bezier_both.png){width="20px"} Beide Seiten des Punkts werden von einem Bézier-Handler gesteuert.
 
-![](curve.resources/image2017-2-17-14-16-22.png) Die rechte Seite des Punkts wird von einem Bézier-Handler gesteuert, während die linke Seite flach bleibt.
+![](curve.resources/bezier_r.png){width="20px"} Die rechte Seite des Punkts wird von einem Bézier-Handler gesteuert, während die linke Seite flach bleibt.
 
-![](curve.resources/image2017-2-17-14-18-25.png) Die linke Seite des Punkts wird von einem Bézier-Handler gesteuert, während die rechte Seite flach bleibt.
+![](curve.resources/bezier_l.png){width="20px"} Die linke Seite des Punkts wird von einem Bézier-Handler gesteuert, während die rechte Seite flach bleibt.
 
-![](curve.resources/image2017-2-17-14-19-32.png) Die Punktseiten bleiben flach
-
-![](curve.resources/curvepointsmodes.gif)
+![](curve.resources/flat.png){width="20px"} Die Punktseiten bleiben flach
 
 ### Eingabehistogramm anzeigen
 
-Sie können das Histogramm Ihrer Eingabe ein- oder ausblenden, indem Sie einfach auf ![](curve.resources/image2017-2-17-14-50-13.png) klicken.
+Sie können das Histogramm Ihrer Eingabe ein- bzw. ausblenden, indem Sie auf ![](curve.resources/histogram.png){width="20px"} klicken.
 
-![](curve.resources/image2017-2-17-14-48-35.png)
+![](curve.resources/input_histogram.png)
 
 ### Jeden Kanal einzeln steuern (Farbeingabe)
 
@@ -118,44 +115,26 @@ Wählen Sie einfach in der Dropdown-Liste oben rechts die Kurve aus, die Sie anp
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/image2017-2-17-14-52-43.png)
+![](curve.resources/channels_curves.png){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-Im RGB-Kurvenmodus können Sie die einzelnen Kanalkurven durch Drücken/Deaktivieren von ![](curve.resources/image2017-2-17-14-55-0.png) ein- bzw. ausblenden:
+Im RGB-Kurvenmodus können Sie die einzelnen Kanalkurven umschalten, indem Sie auf &quot;![](curve.resources/channels.png){width="20px"}&quot; klicken.
 
-![](curve.resources/image2017-2-17-14-55-38.png)
+
 
 ### Ausrichten, Spiegeln und Spiegeln
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
 Wenn Sie mit der rechten Maustaste auf die Kurvenansicht klicken, werden einige weitere Optionen angezeigt.
 
-<b>Oben ausrichten:</b> Richten Sie die ausgewählten Punkte horizontal am höchsten aus.
-
-<b>Zentrieren:</b> Richten Sie die markierten Punkte horizontal am durchschnittlichen Height der Auswahl aus.
-
-<b>Unten ausrichten:</b> Richten Sie die ausgewählten Punkte horizontal an dem niedrigsten aus.
-
-</td>
-<td width="50.00%" style="border: 0;" valign="top">
-
-![](curve.resources/image2017-6-27-16-11-9.png)
-
-</td>
-</tr>
-</table>
-
-<b>Horizontal/vertikal verteilen:</b> Verteilen der Punkte auf der ausgewählten Achse
-
-<b>Horizontal/vertikal spiegeln:</b> Spiegeln Sie die markierten Punkte entsprechend der markierten Achse.
-
-<b>Horizontal/vertikal spiegeln:</b> Spiegeln Sie die gesamte Kurve gemäß der ausgewählten Achse
+* **Oben ausrichten:** Richten Sie die ausgewählten Punkte horizontal am höchsten aus.
+* **Zentrieren:** Richten Sie die markierten Punkte horizontal am durchschnittlichen Height der Auswahl aus.
+* **Unten ausrichten:** Richten Sie die ausgewählten Punkte horizontal an dem niedrigsten aus.
+* **Horizontal/vertikal verteilen:** Verteilen der Punkte auf der ausgewählten Achse
+* **Horizontal/vertikal spiegeln:** Spiegeln Sie die markierten Punkte entsprechend der markierten Achse.
+* **Horizontal/vertikal spiegeln:** Spiegeln Sie die gesamte Kurve gemäß der ausgewählten Achse
 
 ### Tastenkombinationen
 
@@ -170,7 +149,7 @@ Zeichnen Sie ein Auswahlfeld.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/ctrl.gif)
+![](curve.resources/lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -187,7 +166,7 @@ Beschränken Sie die Verschiebung auf der X- oder Y-Achse.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/shift.gif)
+![](curve.resources/shift_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
@@ -204,21 +183,33 @@ Unterbrechen Sie vorübergehend die Griffe, um sie unabhängig voneinander zu ve
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/altclick.gif)
+![](curve.resources/alt_lmb_drag.gif){zoomable="yes" align="right"}
 
 </td>
 </tr>
 </table>
 
+<table>
+<tr style="border: 0;">
+<td style="border: 0;" valign="top">
+
 ### Anpassen des Rahmens der Kurve
 
 Beim Anpassen der Handler kann es vorkommen, dass ein Handler die Kurvenansicht durchläuft.
 
-In diesem Fall können Sie die Größe mithilfe der Schaltfläche &quot;![](curve.resources/image2017-2-20-19-11-53.png)&quot; an den Inhalt anpassen.
+In diesem Fall können Sie die Größe mithilfe der Schaltfläche &quot;![](curve.resources/fit.png){width="20px"}&quot; an den Inhalt anpassen.
 
-Die Schaltfläche &quot;![](curve.resources/image2017-2-20-19-12-45.png)&quot; setzt den Zoomfaktor auf 1 zurück
+Die Schaltfläche &quot;![](curve.resources/frame.png){width="20px"}&quot; setzt den Zoomfaktor auf 1 zurück.
 
-![](curve.resources/viewzoom.gif)
+</td>
+<td style="border: 0;" valign="top">
+
+![](curve.resources/adjust_frame.gif){zoomable="yes" align="right"}
+
+</td>
+</tr>
+</table>
+
 
 ## Eingabe-Verbindungen
 

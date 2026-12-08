@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/substance-compositing-graph-key-concepts.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/substance-compositing-graph-key-concepts.html"
 breadcrumb-title: ""
 description: Lernen Sie die wichtigsten Konzepte von Substance-Compositing-Grafen kennen, einschließlich Knoten, Verbindungen und Workflow-Grundlagen.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Grundlagen zu Substance-Graphen
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 275f2886ffb55c83739d20ddb5842b9edb1acab6
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '861'
 ht-degree: 1%
@@ -23,7 +22,7 @@ Auf dieser Seite werden die wichtigen Konzepte zum Arbeiten mit Substance-Grafen
 
 ## Sub-Graf/Publishing
 
-[Das Veröffentlichen eines Grafen &#x200B;](../../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md) oder das Erstellen eines untergeordneten Grafen sind zwei sehr ähnliche, abstrakte Konzepte. Das bedeutet, dass jeder Graf oder jedes Knotennetzwerk gemeinsam &quot;verpackt&quot; und in eine wiederverwendbare, eigenständige Ressource umgewandelt werden kann. Das Erstellen von [Sub-Graf](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) erfolgt meist innerhalb der Anwendung, um bestimmte Inhalte in einem effizienten, intelligenten Workflow wiederverwendbar zu machen, da dadurch ein wiederholtes Duplizieren einer Knotengruppe vermieden wird. Das Veröffentlichen erfordert einen zusätzlichen Exportschritt im Substance 3D-Asset-Format (SBSAR), damit der Knotennetzwerk-Graf auch außerhalb der Anwendung verwendet werden kann, z. B. wenn Sie ein Material für Unreal Engine erstellen.
+[Das Veröffentlichen eines Grafen ](../../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md) oder das Erstellen eines untergeordneten Grafen sind zwei sehr ähnliche, abstrakte Konzepte. Das bedeutet, dass jeder Graf oder jedes Knotennetzwerk gemeinsam &quot;verpackt&quot; und in eine wiederverwendbare, eigenständige Ressource umgewandelt werden kann. Das Erstellen von [Sub-Graf](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) erfolgt meist innerhalb der Anwendung, um bestimmte Inhalte in einem effizienten, intelligenten Workflow wiederverwendbar zu machen, da dadurch ein wiederholtes Duplizieren einer Knotengruppe vermieden wird. Das Veröffentlichen erfordert einen zusätzlichen Exportschritt im Substance 3D-Asset-Format (SBSAR), damit der Knotennetzwerk-Graf auch außerhalb der Anwendung verwendet werden kann, z. B. wenn Sie ein Material für Unreal Engine erstellen.
 
 Eingänge, Ausgänge und Freigelegte Parameter sind für dieses Konzept extrem wichtig, da sie die einzigen Möglichkeiten darstellen, um mit dem Graf noch zu interagieren, wenn er als Sub-Graf oder als veröffentlichtes Substance 3D-Element verwendet wird. Die Gründe dafür sind folgende:
 
@@ -55,14 +54,14 @@ Im Folgenden finden Sie einige Dinge, die Sie über Eingaben wissen sollten:
 
 Wenn Bilder und Werte von Knoten an andere übergeben werden, werden einige *Attribute* dieser Bilder - d. h. ihre <b>Basisparameter</b> - ebenfalls *auf den Graf verteilt*, z. B. Auflösung, Genauigkeit (d. h. Bittiefe), Kachelung und Zufallswert.
 
-Diese Weitergabe wird durch die [Vererbung-Methoden &#x200B;](../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) definiert, die jeder Knoten für diese Attribute anwendet. Die Knoten können *Attribute* von anderen Knoten oder dem Graf, in dem sie vorhanden sind, erben.\
+Diese Weitergabe wird durch die [Vererbung-Methoden ](../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) definiert, die jeder Knoten für diese Attribute anwendet. Die Knoten können *Attribute* von anderen Knoten oder dem Graf, in dem sie vorhanden sind, erben.\
 Die Vererbung kann wie folgt erfolgen:
 
 * *Relativ zum übergeordneten Element*
 * *Relativ zur Eingabe*
 * *Absolut* - d. h. keine Vererbung
 
-Vererbungen können abstrakt und schwierig zu verwalten sein. Daher wird dringend empfohlen, dass Sie einen Blick auf die [Seite &#x200B;](../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) werfen, auf der sie ausführlich erläutert werden.
+Vererbungen können abstrakt und schwierig zu verwalten sein. Daher wird dringend empfohlen, dass Sie einen Blick auf die [Seite ](../../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) werfen, auf der sie ausführlich erläutert werden.
 
 ## Parameter offenlegen
 

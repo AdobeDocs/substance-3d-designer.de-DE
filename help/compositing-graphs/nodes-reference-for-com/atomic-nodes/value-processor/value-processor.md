@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/value-processor.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/value-processor.html"
 breadcrumb-title: ""
 description: Verwenden Sie den Wertprozessor, um die Werte der Texturen mithilfe mathematischer Operationen zu verarbeiten und zu bearbeiten, um benutzerdefinierte Anpassungen vorzunehmen.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Wertprozessor
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '170'
 ht-degree: 3%
@@ -32,7 +31,7 @@ ht-degree: 3%
 
 Berechnet einen [Substance-Funktionswert Graf](../../../../function-graphs/the-function-graph/the-function-graph.md) und gibt sein Ergebnis aus.
 
-Sie ist mit einem [Pixelprozessor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) vergleichbar, mit dem Unterschied, dass sie nicht für jeden Pixel eine Funktion berechnet, sondern einen einzigen Wert und ihn [&#x200B; in einem Substance-Graf &#x200B;](../../../../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md) verfügbar macht.
+Sie ist mit einem [Pixelprozessor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) vergleichbar, mit dem Unterschied, dass sie nicht für jeden Pixel eine Funktion berechnet, sondern einen einzigen Wert und ihn [ in einem Substance-Graf ](../../../../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md) verfügbar macht.
 
 </td>
 </tr>
@@ -59,7 +58,7 @@ Sie ist mit einem [Pixelprozessor](../../../../compositing-graphs/nodes-referenc
 
 |  |  |
 | --- | --- |
-| <b>Wertprozessor-Funktion</b> *Beliebiger verfügbarer Werttyp* | [Graf der Substance-Funktion &#x200B;](../../../../function-graphs/the-function-graph/the-function-graph.md) zur Berechnung des Ausgabewerts ausgewertet. |
+| <b>Wertprozessor-Funktion</b> *Beliebiger verfügbarer Werttyp* | [Graf der Substance-Funktion ](../../../../function-graphs/the-function-graph/the-function-graph.md) zur Berechnung des Ausgabewerts ausgewertet. |
 
 ## Eingabe-Verbindungen
 

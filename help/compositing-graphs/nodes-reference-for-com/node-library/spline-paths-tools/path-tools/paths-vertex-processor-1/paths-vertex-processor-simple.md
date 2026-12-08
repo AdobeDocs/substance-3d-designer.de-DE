@@ -1,24 +1,22 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-vertex-processor-simple.html"
-breadcrumb-title: ''
-description: Verwenden Sie den Knoten Pfade, Scheitelpunkt-Prozessor einfach , um Pfadscheitelpunkte mit vereinfachten Transformationsoptionen zu verarbeiten.
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-vertex-processor-simple.html"
+breadcrumb-title: ""
+description: Verwenden Sie den Scheitelpunkt "Pfade verarbeiten - Einfach", um Pfad-Scheitelpunkt mit vereinfachten Transformationsoptionen zu verarbeiten.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Vertex Processor Simple
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
-title: Pfade Scheitelpunktprozessor Einfach
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+title: Pfade Scheitelpunkt Prozessor Simple
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '327'
 ht-degree: 1%
-
 ---
 
-
-# Pfade Scheitelpunktprozessor Einfach
+# Pfade Scheitelpunkt Prozessor Simple
 
 <table>
 <tr style="border: 0;">
@@ -44,7 +42,7 @@ Wendet eine Transformation auf die Position des Scheitelpunkts der Eingabe <b>Pf
 </tr>
 </table>
 
-Sie können Eingabebilder verwenden und sie von der Funktion aufnehmen. Sie müssen zuerst einen Eingang verbinden, um ihn von der Funktion abtasten zu können. (Vorsicht, die erste Eingabe ist *Image 1*!)\
+Sie können Eingabebilder verwenden und von der Funktion aufnehmen. Sie müssen zuerst einen Eingang verbinden, um ihn von der Funktion abtasten zu können. (Vorsicht, die erste Eingabe ist *Image 1*!)\
 Sie können auch auf die Variablen *Scheitelpunkt.corner* (bool) und *path.id* (float) zugreifen.
 
 >[!TIP]
@@ -53,7 +51,7 @@ Sie können auch auf die Variablen *Scheitelpunkt.corner* (bool) und *path.id* (
 
 >[!NOTE]
 >
-> Siehe auch [Paths Vertex Processor](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md).
+> Siehe auch [Paths Scheitelpunkt Processor](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md).
 
 <a name="inputs"></a>
 
@@ -70,7 +68,7 @@ Sie können auch auf die Variablen *Scheitelpunkt.corner* (bool) und *path.id* (
 
 |  |  |
 |:---|:---|
-| <b>Pfade</b> <i>Farbe</i> | Die veränderten Pfade. Sie können entweder [Pfadevorschau](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) verwenden, um eine Vorstellung davon zu erhalten, was das Ergebnis darstellt, einen anderen Pfadeverarbeitungsknoten verwenden oder ihn in einen [Pfad zu Spline](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md) eingeben, um ihn als Splines weiter zu verarbeiten. |
+| <b>Pfade</b> <i>Farbe</i> | Die transformieren Pfade Sie können entweder [Pfadevorschau](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) verwenden, um eine Vorstellung davon zu erhalten, was das Ergebnis darstellt, einen anderen Pfadeverarbeitungsknoten verwenden oder ihn in einen [Pfad zu Spline](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md) eingeben, um ihn als Splines weiter zu verarbeiten. |
 
 <a name="parameters"></a>
 
@@ -78,8 +76,8 @@ Sie können auch auf die Variablen *Scheitelpunkt.corner* (bool) und *path.id* (
 
 |  |  |
 |:---|:---|
-| <b>Anzahl der Bildeingaben</b> <i>Integer</i> | Die Anzahl der sichtbaren <b>Eingabe-#</b>-Eingangsverbindungen zum Verbinden von Bildern, die in der Parameterfunktion <b>Funktion pro Vertex</b> abgetastet werden sollen.<br>Nachdem Sie alle gewünschten Beispiele eingerichtet haben, können Sie nicht verwendete Nadeln ausblenden, indem Sie den Wert dieses Parameters auf 0 zurücksetzen.<br>Wenn Sie weitere Eingaben benötigen, verwenden Sie stattdessen den [Pfade-Scheitelpunkt-Prozessor](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md). |
-| <b>Funktion pro Vertex</b> <i>Float2</i> | Funktion angewendet für jeden Scheitelpunkt. Die neue Scheitelpunktposition muss zurückgegeben werden.<br>Weitere Informationen finden Sie im Abschnitt <b>Beschreibung</b> auf dieser Seite. |
+| <b>Anzahl der Bildeingaben</b> <i>Ganzzahl</i> | Die Anzahl der sichtbaren <b>Eingabe-Verbindungen #</b> zum Verbinden von Bildern, die in der Parameterfunktion <b>Funktion pro Vertex</b> abgetastet werden sollen.<br>Nachdem Sie alle gewünschten Beispiele eingerichtet haben, können Sie nicht verwendete Nadeln ausblenden, indem Sie den Wert dieses Parameters auf 0 zurücksetzen.<br>Wenn Sie weitere Eingaben benötigen, verwenden Sie stattdessen den [Pfade-Scheitelpunkt-Prozessor](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md). |
+| <b>Funktion pro Vertex</b> <i>Fließkommazahl2</i> | Die Funktion wurde für jeden Scheitelpunkt angewendet. Die neue Position des Scheitelpunkts muss zurückgegeben werden.<br>Weitere Informationen finden Sie im Abschnitt <b>Beschreibung</b> auf dieser Seite. |
 
 ## Beispiele
 

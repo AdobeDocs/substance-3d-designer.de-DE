@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/getting-started/activation-and-licenses.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started/activation-and-licenses.html"
 breadcrumb-title: ""
 description: Hier erfahren Sie, wie Sie Substance 3D Designer aktivieren und Lizenzen für den Zugriff auf alle Funktionen verwalten.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: Aktivierung und Lizenzen
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: 9463bc7f8ff0056e1c1b958251f69a70873b2885
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '375'
 ht-degree: 0%
@@ -23,7 +22,7 @@ Der Aktivierungsprozess hängt davon ab, wo Sie Designer erworben haben oder Zug
 
 | Edition | Aktivierungsprozess |
 |:-----------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Creative Cloud Desktop (CCD) | Installieren Sie das Produkt über die CCD-App und starten Sie es. Gehen Sie zu diesen Seiten, wenn Sie Probleme mit Ihrer Lizenz haben: [Anwendungen werden aufgrund eines Abonnementfehlers nicht gestartet](https://helpx.adobe.com/de/creative-cloud/apps/troubleshoot/launch-issues/apps-wont-launch-due-to-subscription-error.html) / [Konto, Abonnements und Abrechnungshilfe](https://helpx.adobe.com/de/account/individual.html) |
+| Creative Cloud Desktop (CCD) | Installieren Sie das Produkt über die CCD-App und starten Sie es. Gehen Sie zu diesen Seiten, wenn Sie Probleme mit Ihrer Lizenz haben: [Anwendungen werden aufgrund eines Abonnementfehlers nicht gestartet](https://helpx.adobe.com/creative-cloud/apps/troubleshoot/launch-issues/apps-wont-launch-due-to-subscription-error.html) / [Konto, Abonnements und Abrechnungshilfe](https://helpx.adobe.com/account/individual.html) |
 | dämpfen | Starten Sie das Produkt direkt aus Ihrer Steam-Bibliothek. |
 | Substance (eigenständig) | Weitere Informationen finden Sie im unten beschriebenen Aktivierungsprozess. |
 

@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/svg.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/svg.html"
 breadcrumb-title: ""
 description: Verwenden Sie den SVG -Knoten, um SVG-Vektorgrafiken als Texturen zum Erstellen skalierbarer Grafikelemente zu importieren und zu rendern.
 helpx_creative_field: ""
@@ -10,8 +10,7 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-hold: true
-source-git-commit: dca782d34e74722a885501029add7863e005a53f
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
 source-wordcount: '425'
 ht-degree: 0%
@@ -75,7 +74,7 @@ Sie können den Knoten entweder von Grund auf neu erstellen oder indem Sie eine 
 |  |  |
 | --- | --- |
 | <b>Farbmodus</b> *Boolesche Wert* | Bestimmt den Ausgabetyp des Knotens, der entweder in Farbe oder in Graustufen zurückgegeben wird. |
-| <b>Hintergrundfarbe</b> *Farbe/Graustufen* | Legt die Hintergrundfarbe des Ausgabebilds fest, die für Bereiche verwendet werden soll, die nicht von einer Vektorform abgedeckt sind.   *Wird von der Eingabe &quot;[Hintergrund](#inputs)&quot; überschrieben, wenn diese Eingabe verbunden ist.* |
+| <b>Hintergrundfarbe</b> *Farbe/Graustufen* | Legt die Hintergrundfarbe des Ausgabebilds fest, die für Bereiche verwendet werden soll, die nicht von einer Vektorform abgedeckt sind.   *Wird von der Eingabe &quot;[Hintergrund](#input-connectors)&quot; überschrieben, wenn diese Eingabe verbunden ist.* |
 | <b>PKG-Ressourcenpfad</b> *Zeichenfolge* | Pfad zur [SVG-Ressource](../../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md), auf die vom Knoten verwiesen wird.   Es wird empfohlen, keine manuelle Eingabe vorzunehmen, sondern entweder eine Ressource vom Explorer zu kopieren und in das Parametertextfeld einzufügen, oder eine Bitmapressource direkt vom [Explorer](../../../../interface/the-explorer-window/the-explorer-window.md) auf den SVG-Knoten im Graf zu ziehen und abzulegen. |
 
 ## Werkzeuge zur Vektorbearbeitung.
