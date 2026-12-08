@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/output-size.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/output-size.html"
 breadcrumb-title: ""
 description: Konfigurieren Sie die Einstellungen der Ausgabegröße für Substance-Compositing-Grafen, um die Auflösung und Qualität der Textur zu steuern.
 helpx_creative_field: ""
@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Ausgabegröße
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
 source-wordcount: '1006'
 ht-degree: 5%
@@ -62,7 +62,7 @@ Dies gilt auch, wenn der Wert für die Ausgabegröße von einer [Funktion](../..
 >[!IMPORTANT]
 >
 > Durch Erhöhen oder Verringern der Auflösung in X und Y wird die Pixelanzahl mit *4* multipliziert oder dividiert, was sich erheblich auf die *Leistung* und den *Speicherbedarf* eines Grafen auswirkt.\
-> Daher wird dringend empfohlen, die *niedrigste Auflösung* zu verwenden, die tatsächlich benötigt wird, um das gewünschte Ergebnis zu erzielen. Lösungen unter Kontrolle zu halten ist einer von vielen unserer [Richtlinien zur Leistungsoptimierung](../../best-practices/performance-optimization/performance-optimization-guidelines.md).
+> Daher wird dringend empfohlen, die *niedrigste Auflösung* zu verwenden, die tatsächlich benötigt wird, um das gewünschte Ergebnis zu erzielen. Lösungen unter Kontrolle zu halten ist einer von vielen unserer [Richtlinien zur Leistungsoptimierung](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md).
 
 >[!NOTE]
 >
@@ -88,11 +88,11 @@ Beachten Sie, dass die Größe über 8196 *begrenzt* ist. Diese Obergrenze wird 
 
 ## Ändern der Vererbung
 
-In den meisten Fällen ist die standardmäßige [Vererbung-Methode &#x200B;](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) für die Eigenschaft &quot;Ausgabegröße&quot; folgende, je nach Element:
+In den meisten Fällen ist die standardmäßige [Vererbung-Methode ](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) für die Eigenschaft &quot;Ausgabegröße&quot; folgende, je nach Element:
 
 * Graf: *Relativ zum übergeordneten Element*
 * Knoten: *Relativ zur Eingabe*: Die von der [primären Eingabe](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md) des Knotens geerbten Werte werden in diesem Fall verwendet.
-* [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)-Knoten: *Absolut* - Lesen Sie die Seite [Bitmapressource](../../resources/bitmap-resource/bitmap-resource.md) und [Richtlinien zur Leistungsoptimierung](../../best-practices/performance-optimization/performance-optimization-guidelines.md), um zu erfahren, warum dies der Fall ist
+* [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)-Knoten: *Absolut* - Lesen Sie die Seite [Bitmapressource](../../resources/bitmap-resource/bitmap-resource.md) und [Richtlinien zur Leistungsoptimierung](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md), um zu erfahren, warum dies der Fall ist
 
 Zeigen Sie die Eigenschaften eines Knotens oder Grafen an, indem Sie auf dieses Element klicken. Suchen Sie dann im Bereich [Eigenschaften](../../interface/properties/properties.md) die Eigenschaft <b>Ausgabegröße</b> im Abschnitt <b>Basisparameter</b>. Wählen Sie im Dropdown-Menü Vererbung die gewünschte Vererbung aus.
 
@@ -100,7 +100,7 @@ Zeigen Sie die Eigenschaften eines Knotens oder Grafen an, indem Sie auf dieses 
 
 ## Beispielprobleme
 
-Wenn Sie ein neuer [Adobe Substance 3D Designer](https://www.adobe.com/de/products/substance3d-designer.html)-Benutzer sind, treten möglicherweise einige häufige Probleme auf. Im Folgenden finden Sie einige Beispiele sowie Lösungen.
+Wenn Sie ein neuer [Adobe Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html)-Benutzer sind, treten möglicherweise einige häufige Probleme auf. Im Folgenden finden Sie einige Beispiele sowie Lösungen.
 
 +++Problem 1
 **![(Fehler)](output-size.resources/error.svg) Problem**

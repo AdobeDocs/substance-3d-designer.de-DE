@@ -1,5 +1,5 @@
 ---
-helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/inheritance-in-substance-compositing-graphs.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/inheritance-in-substance-compositing-graphs.html"
 breadcrumb-title: ""
 description: Erfahre, wie du in Substance-Compositing-Grafen mit Vererbung wiederverwendbare Graf-Hierarchien und -Varianten gestalten kannst.
 helpx_creative_field: ""
@@ -10,25 +10,21 @@ helpx_tags: ""
 title: Vererbung bei Substance-Graphen
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 8822ab86999c970650785988f1fb7464fba9ae21
 workflow-type: tm+mt
-source-wordcount: '1681'
-ht-degree: 0%
+source-wordcount: '1668'
+ht-degree: 1%
 ---
 
 # Vererbung bei Substance-Graphen
 
-Auf dieser Seite wird beschrieben, wie die Vererbung in [Substance-Grafen](../../compositing-graphs/substance-compositing-graphs.md) innerhalb von [Substance 3D Designer](https://www.adobe.com/de/products/substance3d-designer.html) angewendet wird und welche Auswirkungen sie auf die Ausgabe des Grafen hat.
+Auf dieser Seite wird beschrieben, wie die Vererbung in [Substance-Grafen](../../compositing-graphs/substance-compositing-graphs.md) innerhalb von [Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html) angewendet wird und welche Auswirkungen sie auf die Ausgabe des Grafen hat.
 
-![Methoden zur Vererbung](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.jpg "Methoden zur Vererbung"){width="1400px"}
+![Methoden zur Vererbung](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.png "Methoden zur Vererbung"){zoomable="yes"}
 
 ## Überblick
 
 Alle Substance-Graf können *den Wert einiger Parameter von einer Quelle erben*. Vererbung bedeutet, dass die Änderung des Werts in der Quelle *diese Änderung* auf allen Knoten ausführt, die von ihr erben. Dies ist eines der Grundkonzepte, die Substance 3D Designer bei der Generierung parametrischer Elemente unterstützen.
-
->[!NOTE]
->
-> Eine kommentierte Projektdatei, die die Vererbung zeigt, ist im Abschnitt [Beispiel-Substance-Graf](../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) dieser Dokumentation verfügbar.
 
 ### Vererbung
 
@@ -36,7 +32,7 @@ Alle Substance-Graf können *den Wert einiger Parameter von einer Quelle erben*.
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Symbol für die Methode &quot;Absolute Vererbung&quot;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "Symbol für die Methode &quot;Absolute Vererbung&quot;"){width="128px"}
+![Symbol für die Methode &quot;Absolute Vererbung&quot;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "Symbol für die Methode &quot;Absolute Vererbung&quot;"){width="128"}
 
 <b>Absolut</b>
 
@@ -45,7 +41,7 @@ Keine Vererbung, der Wert ist *willkürlich und lokal* für den Parameter defini
 </td>
 <td style="border: 0;" valign="top">
 
-![Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; &#x200B;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; "){width="128px"}
+![Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; ](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; "){width="128"}
 
 <b>Relativ zur Eingabe </b>
 
@@ -54,7 +50,7 @@ Der Wert wird von den Daten geerbt, die mit dem *primären Eingang* des Knotens 
 </td>
 <td style="border: 0;" valign="top">
 
-![Symbol für die Methode &quot;Relativ zum übergeordneten Element Vererbung&quot;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Symbol für die Methode &quot;Relativ zum übergeordneten Element Vererbung&quot;"){width="128px"}
+![Symbol für die Methode &quot;Relativ zum übergeordneten Element Vererbung&quot;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Symbol für die Methode &quot;Relativ zum übergeordneten Element Vererbung&quot;"){width="128"}
 
 <b>Relativ zum übergeordneten Element</b>
 
@@ -64,7 +60,7 @@ Der Wert wird von *parent* des Knotens oder Grafen geerbt.
 </tr>
 </table>
 
-![Demonstration von Vererbung-Methoden](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "Demonstration von Vererbung-Methoden")
+![Demonstration von Vererbung-Methoden](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "Demonstration von Vererbung-Methoden"){zoomable="yes"}
 
 Vererbung-Methoden werden auf die [Basisparameter](../../compositing-graphs/graph-parameters/graph-parameters.md) eines Knotens angewendet. Dabei handelt es sich um den Satz allgemeiner Parameter, über die alle Knoten verfügen, die *fundamentale Aspekte* ihres Verhaltens steuern. Zu diesen Parametern gehören:
 
@@ -128,7 +124,7 @@ Das übergeordnete Element eines Grafen ist der *Kontext*, in dem er vorhanden i
 >[!WARNING]
 >
 > Die Elternschaft wird *wie vorhanden angewendet*, wenn ein Paket in Substance 3D-Elementdateien (SBSAR) veröffentlicht wird. Das bedeutet, dass beim Festlegen eines beliebigen Parameters für die *Absolute*-Vererbung dieser Parameter *gesperrt* wird, um den aktuellen Wert im veröffentlichten Asset zu erhalten.\
-> Dies ist zwar für [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)-Knoten oder [Optimierungszwecke](../../best-practices/performance-optimization/performance-optimization-guidelines.md) wünschenswert, aber wir empfehlen *dringend*, *Relative zu...*-Vererbungen beim Arbeiten in Substance-Grafen zu verwenden, es sei denn, es gibt einen *eindeutigen, absichtlichen Zweck*, etwas Anderes zu tun.
+> Dies ist zwar für [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)-Knoten oder [Optimierungszwecke](../../learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md) wünschenswert, aber wir empfehlen *dringend*, *Relative zu...*-Vererbungen beim Arbeiten in Substance-Grafen zu verwenden, es sei denn, es gibt einen *eindeutigen, absichtlichen Zweck*, etwas Anderes zu tun.
 
 ### KONTEXTBEARBEITUNG.
 
@@ -144,7 +140,7 @@ Wenn ein Graf über mehrere Eingänge verfügt, kann jede Eingabe je nach Vererb
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; &#x200B;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; "){width="128px"}
+![Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; ](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Symbol für die Vererbung &quot;Relativ zur Eingabe&quot; "){width="128"}
 
 <b>Relativ zur Eingabe </b>
 
@@ -153,7 +149,7 @@ Der Eingang erbt von seinen diskreten Eingangsdaten, unabhängig von den Base-Pa
 </td>
 <td style="border: 0;" valign="top">
 
-![Symbol für die Methode &quot;Relativ zum übergeordneten Element Vererbung&quot;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Symbol für die Methode &quot;Relativ zum übergeordneten Element Vererbung&quot;"){width="128px"}
+![Symbol für die Methode &quot;Relativ zum übergeordneten Element Vererbung&quot;](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Symbol für die Methode &quot;Relativ zum übergeordneten Element Vererbung&quot;"){width="128"}
 
 <b>Relativ zum übergeordneten Element</b>
 
@@ -172,24 +168,26 @@ Die Eingabe erbt vom Graf, und die empfangenen Daten werden entsprechend angepas
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![Farbe/Graustufen für primäre Eingabe](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="48px"}
-
-</td>
-<td style="border: 0;" valign="top">
-
-![Farbe für primäre Eingabe](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="48px"}
+![Farbe/Graustufen für primäre Eingabe](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="64"}
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![Graustufen für primäre Eingabe](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="48px"}
+![Farbe für primäre Eingabe](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="64"}
 
+</td>
+<td width="25%" style="border: 0;" valign="top">
+
+![Graustufen für primäre Eingabe](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="64"}
+
+</td>
+<td width="25%" style="border: 0;" valign="top">
 </td>
 </tr>
 </table>
@@ -197,9 +195,9 @@ Die Eingabe erbt vom Graf, und die empfangenen Daten werden entsprechend angepas
 Eine der Eingaben kann als **Primäreingabe** des Grafen festgelegt werden, indem Sie auf **RMB** auf diesem [Eingabeknoten](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md) klicken und die Option **Als Primäreingabe festlegen** im Kontextmenü auswählen.
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
-![Typen der Eingabe-Verbindung](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.jpg "Typen der Eingabe-Verbindung")
+![Typen der Eingabe-Verbindung](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.png "Typen der Eingabe-Verbindung"){zoomable="yes"}
 
 </td>
 </tr>
@@ -216,51 +214,43 @@ Die anderen Eingaben, die auf *Relativ zum übergeordneten Element* festgelegt s
 Im Folgenden finden Sie einige Beispiele, die verschiedene Fälle von Vererbung abdecken, sowie das Zusammenspiel der Vererbung-Methoden, die in den folgenden Akteuren von oben bis unten festgelegt wurden:
 
 1. Anwendung
-1. Host-Graf
-1. Instanzknoten im Host-Graf
-1. Untergeordneter Graf - d. h. der Graf, auf den der Instanzknoten verweist
-1. Nodes im Sub-Graf
+2. Host-Graf
+3. Instanzknoten im Host-Graf
+4. Untergeordneter Graf - d. h. der Graf, auf den der Instanzknoten verweist
+5. Nodes im Sub-Graf
 
 Die *Vererbung-Methode*, die für einen Darsteller festgelegt wurde, wird direkt darüber in Orange angezeigt. Der *-Fluss der Vererbung* zu ihrer Quelle wird mit orangefarbenen Linien angezeigt.
 
 Buchstaben stellen *separate Sätze* von Base-Parametern dar und sollten helfen, zu verfolgen, welche Daten von welchem Akteur geerbt werden.
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
++++ Beispiel A
 
-**Beispiel A**
+![Vererbung A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "Vererbung A"){zoomable="yes" align="center" width="60%"}
 
-![Vererbung A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "Vererbung A"){zoomable="yes"}
++++
 
-</td>
-<td style="border: 0;" valign="top">
++++ Beispiel B
 
-**Beispiel B**
+![Vererbungen-Diagramm B](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "Vererbungen-Diagramm B"){zoomable="yes" align="center" width="60%"}
 
-![Vererbungen-Diagramm B](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "Vererbungen-Diagramm B"){zoomable="yes"}
++++
 
-</td>
-</tr>
-</table>
++++ Beispiel C
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
+![Vererbung C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "Vererbung C"){zoomable="yes" align="center" width="60%"}
 
-**Beispiel C**
++++
 
-![Vererbung C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "Vererbung C"){zoomable="yes"}
++++ Beispiel D
 
-</td>
-<td style="border: 0;" valign="top">
+![Vererbungen-Diagramm D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "Vererbungen-Diagramm D"){zoomable="yes" align="center" width="60%"}
 
-**Beispiel D**
++++
 
-![Vererbungen-Diagramm D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "Vererbungen-Diagramm D"){zoomable="yes"}
+## Beispielprojekt
 
-</td>
-</tr>
+<table style="border: 0">
+{{sample-Vererbung}}
 </table>
 
 ## Fehlerbehebung bei Problemen mit der Vererbung
@@ -287,12 +277,12 @@ Sie können nun die Knotenkette im Graf nach oben gehen und versuchen, den *erst
 
 Wenn nichts falsch ist und der Instanzknoten ein Knoten ist, müssen Sie tiefer gehen und den Graf öffnen, auf den dieser Instanzknoten verweist. Wiederholen Sie diesen Vorgang, indem Sie die Ausgabeknoten des Grafen und den Upstream-Bereich beginnen.
 
-### EIN GEMEINSAMES BEISPIEL
+### Ein gängiges Beispiel
 
 Insbesondere ist das *Primäre Eingabe*-Konzept leicht *übersehen* und kann zu Problemen bei der Vererbung führen.
 
 Der Knoten [Überblendung](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) ist dafür sehr anfällig, da er sehr häufig verwendet wird. Die <b>Background</b>-Eingabe ist die primäre Eingabe.
 
-![Vererbung der Ausgabegröße](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.jpg "Vererbung der Ausgabegröße"){width="512px"}
+![Vererbung der Ausgabegröße](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.png "Vererbung der Ausgabegröße"){width="512px" zoomable="yes"}
 
 Sie müssen auf die Reihenfolge achten, in der Sie die beiden Eingaben mischen: Der Eingang, dessen Auflösung und Präzision Sie im Graf beibehalten möchten, sollte mit dem Eingang Hintergrund verbunden sein, wenn der benötigte Mischmodus dies ermöglicht. Andernfalls müssen Sie möglicherweise die Base-Parameter des Überblendung-Knotens und die Vererbung-Methode des Knotens anpassen, um dies zu kompensieren.
