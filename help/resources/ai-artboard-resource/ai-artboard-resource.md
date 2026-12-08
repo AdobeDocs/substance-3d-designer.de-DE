@@ -105,6 +105,6 @@ Wenn die Quelldatei &quot;`.ai`&quot; bearbeitet und in Illustrator gespeichert 
 
 ## Illustrator-Dateien in der Bibliothek
 
-Illustrator-Dateien können in der Designer Library aufgelistet werden, wenn sie an einem Speicherort vorhanden sind, der [ der Library ](../../interface/preferences-window/project-settings/project-settings.md#library) hinzugefügt wurde, und ein Bibliotheksfilter [eingerichtet wurde, um sie auffindbar zu machen](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md).
+Illustrator-Dateien können in der Designer Library aufgelistet werden, wenn sie an einem Speicherort vorhanden sind, der [&#x200B; der Library &#x200B;](../../interface/preferences-window/project-settings/project-settings.md#library) hinzugefügt wurde, und ein Bibliotheksfilter [eingerichtet wurde, um sie auffindbar zu machen](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md).
 
 Die Zeichenflächen der Illustrator-Datei werden auch aufgelistet, wenn die Einstellung **Ebenen in Photoshop-Dokumenten anzeigen** sich über der Liste der hinzugefügten Speicherorte in den Projekteinstellungen befindet.

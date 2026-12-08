@@ -111,7 +111,7 @@ Dies wird erzwungen, indem Sie Folgendes für jede Ausgabe aktivieren:
 <tr style="border: 0;">
 <td width="50%" style="border: 0;" valign="top">
 
-[Ausgabeknoten ](../nodes-reference-for-com/atomic-nodes/output/output.md) verfügen über ein `Usages`-Attribut, das definiert, mit welchen Material-Eigenschaften die Ausgabe verbunden werden soll.
+[Ausgabeknoten &#x200B;](../nodes-reference-for-com/atomic-nodes/output/output.md) verfügen über ein `Usages`-Attribut, das definiert, mit welchen Material-Eigenschaften die Ausgabe verbunden werden soll.
 
 Für OpenPBR werden die Identifizierungen dieser Eigenschaften [hier](../../interface/3d-view/material-properties/material-properties.md#openpbr) aufgelistet.
 
@@ -141,7 +141,7 @@ Die Reihenfolge der Ausgaben ist in den [Graf-Eigenschaften](../graph-parameters
 Der Wert einer Ausgabe wird durch den Knoten definiert, mit dem sie verbunden ist.
 
 Der Typ dieses Werts muss *kompatibel* mit dem Typ der Material-Eigenschaften sein, mit denen die Ausgabe verbunden ist.\
-Für OpenPBR sind diese Typen hier [](../../interface/3d-view/material-properties/material-properties.md#openpbr) aufgeführt.
+Für OpenPBR sind diese Typen hier [&#128279;](../../interface/3d-view/material-properties/material-properties.md#openpbr) aufgeführt.
 
 Bei Bildern können die Werte folgenden Typen zugeordnet werden:
 * Farbe: `float3`, `vector3`
