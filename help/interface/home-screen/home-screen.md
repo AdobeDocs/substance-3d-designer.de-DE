@@ -97,7 +97,7 @@ Unten links auf dem Bildschirm werden nützliche Links wie folgt aufgeführt:
 </td>
 <td width="40%" style="border: 0;" valign="top">
 
-![Substance 3D Designer-Bildschirm ](home-screen.resources/home-screen-about.jpg "Substance 3D Designer-Bildschirm "){zoomable="yes"}
+![Substance 3D Designer-Bildschirm &#x200B;](home-screen.resources/home-screen-about.jpg "Substance 3D Designer-Bildschirm "){zoomable="yes"}
 
 </td>
 </tr>

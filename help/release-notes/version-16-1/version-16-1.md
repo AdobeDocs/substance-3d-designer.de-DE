@@ -53,7 +53,7 @@ Das neue Design gilt für alle Grafen: Substance Graf, Funktions-Graf und FX-Map
 Die Suche wurde überarbeitet: Die [Suchleiste](../../interface/the-graph-view/node-finder/node-finder.md) ist jetzt **immer verfügbar** in der oberen rechten Ecke des Grafen, und die Fuzzy-Suche gibt relevantere Ergebnisse zurück.
 Einige Verbesserungen der Lebensqualität beschleunigen auch die tägliche Bearbeitung von Graf:
 
-* Mit Tastaturbefehlen hinzugefügte Knoten werden jetzt an der Cursorposition **** erstellt.
+* Mit Tastaturbefehlen hinzugefügte Knoten werden jetzt an der Cursorposition **&#x200B;**&#x200B;erstellt.
 * Elemente werden beim Bewegen des Mauszeigers hervorgehoben, und Knoten, bei denen der Mauszeiger bewegt wird, werden über überlappenden Knoten angezeigt.
 * Beim Framing mit der Taste &quot;`F`&quot; werden ausgewählte Verbindungen ignoriert und ausgewählte Knoten in den Mittelpunkt gestellt.
 * Neue Rahmen können mit einer **zufälligen Farbe** erstellt werden.
@@ -98,7 +98,7 @@ Nach der [OpenPBR-Unterstützung, die in Designer 16.0](../version-16-0/version-
 
 ## Import von Illustrator-Dateien
 
-Vektorgrafiken direkt in Designer importieren. Adobe Illustrator-Dateien (`.ai`) können jetzt [ als Bitmapressourcen ](../../resources/ai-artboard-resource/ai-artboard-resource.md) verwendet werden, genau wie [Photoshop-Dokumente](../../resources/psd-resource/psd-resource.md).
+Vektorgrafiken direkt in Designer importieren. Adobe Illustrator-Dateien (`.ai`) können jetzt [&#x200B; als Bitmapressourcen &#x200B;](../../resources/ai-artboard-resource/ai-artboard-resource.md) verwendet werden, genau wie [Photoshop-Dokumente](../../resources/psd-resource/psd-resource.md).
 
 Logos, Aufkleber, Etiketten, Muster... Arbeite an Projekten in Illustrator. Arbeite weiter mit Grafiken, die du für Materialvariationen verwenden kannst.
 
@@ -123,7 +123,7 @@ Logos, Aufkleber, Etiketten, Muster... Arbeite an Projekten in Illustrator. Arbe
 
 Zeichenflächen werden in Bitmap-Knoten gerastert, die mit der **nativen Auflösung** der Zeichenfläche erstellt werden und sie im **Format des Knotens** rendern. In Kombination mit den neuen [Bitmap-Größenänderungsoptionen](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md#parameters) wird Ihre Grafik genau so platziert, wie Sie es möchten.
 
-Da die `.ai`-Datei verknüpft ist, werden in Illustrator gespeicherte Änderungen in Designer automatisch **** neu geladen. So können Sie die Bearbeitung Ihrer Grafiken fortsetzen, ohne sie erneut zu importieren. Dasselbe gilt für Ebenen von Photoshop-Dokumenten.
+Da die `.ai`-Datei verknüpft ist, werden in Illustrator gespeicherte Änderungen in Designer automatisch **&#x200B;**&#x200B;neu geladen. So können Sie die Bearbeitung Ihrer Grafiken fortsetzen, ohne sie erneut zu importieren. Dasselbe gilt für Ebenen von Photoshop-Dokumenten.
 
 >[!NOTE]
 >

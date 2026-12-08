@@ -33,7 +33,7 @@ Alle anderen Substance-Graf-Knoten in der [Library](../../../interface/the-libra
 </td>
 <td style="border: 0;" valign="top">
 
-[![Elementare Knoten: Überblendung ](atomic-nodes.resources/comp_blend.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)
+[![Elementare Knoten: Überblendung &#x200B;](atomic-nodes.resources/comp_blend.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)
 
 [Überblenden](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md)
 
@@ -56,7 +56,7 @@ Alle anderen Substance-Graf-Knoten in der [Library](../../../interface/the-libra
 
 [![Elementare Knoten: Richtungsunschärfe](atomic-nodes.resources/comp_dirmotionblur.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)
 
-[Richtungsunschärfe](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)[](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)
+[Richtungsunschärfe](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md) [&#128279;](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/directional-blur/directional-blur.md)
 
 </td>
 </tr>
@@ -127,14 +127,14 @@ Alle anderen Substance-Graf-Knoten in der [Library](../../../interface/the-libra
 </td>
 <td style="border: 0;" valign="top">
 
-[![Elementare Knoten: Eingabefarbe ](atomic-nodes.resources/comp_inputcolor.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md)
+[![Elementare Knoten: Eingabefarbe &#x200B;](atomic-nodes.resources/comp_inputcolor.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md)
 
 [Eingabefarbe](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md)
 
 </td>
 <td style="border: 0;" valign="top">
 
-[![Elementare Knoten: Graustufen ](atomic-nodes.resources/comp_inputgrayscale.png) eingeben](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-grayscale/input-grayscale.md)
+[![Elementare Knoten: Graustufen &#x200B;](atomic-nodes.resources/comp_inputgrayscale.png) eingeben](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-grayscale/input-grayscale.md)
 
 [Eingabegraustufen](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-grayscale/input-grayscale.md)
 
@@ -146,7 +146,7 @@ Alle anderen Substance-Graf-Knoten in der [Library](../../../interface/the-libra
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Elementare Knoten: Eingabewert ](atomic-nodes.resources/comp_inputnumeric.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-value/input-value.md)
+[![Elementare Knoten: Eingabewert &#x200B;](atomic-nodes.resources/comp_inputnumeric.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-value/input-value.md)
 
 [Eingabewert](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-value/input-value.md)
 
@@ -167,7 +167,7 @@ Alle anderen Substance-Graf-Knoten in der [Library](../../../interface/the-libra
 </td>
 <td style="border: 0;" valign="top">
 
-[![Elementare Knoten: Ausgabe ](atomic-nodes.resources/comp_output.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)
+[![Elementare Knoten: Ausgabe &#x200B;](atomic-nodes.resources/comp_output.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)
 
 [Ausgabe](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md)
 
@@ -226,7 +226,7 @@ Alle anderen Substance-Graf-Knoten in der [Library](../../../interface/the-libra
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Elementare Knoten: Einheitliche Farbe ](atomic-nodes.resources/comp_uniform.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/uniform-color/uniform-color.md)
+[![Elementare Knoten: Einheitliche Farbe &#x200B;](atomic-nodes.resources/comp_uniform.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/uniform-color/uniform-color.md)
 
 [Gleichmäßige Farbe](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/uniform-color/uniform-color.md)
 

@@ -30,7 +30,7 @@ Sie wirken auf die <b> Knoten, die derzeit nur </b> ausgewählt sind.
 > 
 > Einige Aktionen verfügen über Tastaturbefehle für den schnellen Zugriff: H, V und S. Sie werden in der folgenden Aktionsliste zwischen Klammern angezeigt.
 > 
-> Beachten Sie, dass diese alle [-Tastaturknoten überschreiben, die Tastaturbefehlen ](../../../interface/preferences-window/preferences-window.md) zugewiesen sind.
+> Beachten Sie, dass diese alle [-Tastaturknoten überschreiben, die Tastaturbefehlen &#x200B;](../../../interface/preferences-window/preferences-window.md) zugewiesen sind.
 
 ## Ausrichtung
 
@@ -148,7 +148,7 @@ Die Aktion <b>Einrasten (S) ![](node-alignment-tools.resources/node-alignment-sn
 </td>
 <td width="40%" style="border: 0;" valign="top">
 
-![Knotenausrichtungstools: Raster einrasten ](node-alignment-tools.resources/node-alignment-snapping.gif "Knotenausrichtungstools: Raster einrasten"){zoomable="yes"}
+![Knotenausrichtungstools: Raster einrasten &#x200B;](node-alignment-tools.resources/node-alignment-snapping.gif "Knotenausrichtungstools: Raster einrasten"){zoomable="yes"}
 
 </td>
 </tr>

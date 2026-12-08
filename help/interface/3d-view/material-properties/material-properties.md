@@ -31,7 +31,7 @@ Designer verwendet standardmäßig das [OpenPBR](https://academysoftwarefoundati
 Die standardmäßigen [Graf-Vorlagen](../../../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md#graph-templates) und die [Material-Beispiele](../../../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md#material-samples), die in Designer enthalten sind, basieren alle auf dem OpenPBR-Modell.
 
 Die Eigenschaften dieses Shader folgen dem [OpenPBR-Parameterverweis](https://academysoftwarefoundation.github.io/OpenPBR/#parameterreference) und sind *für den Rasterbildner freigegeben*.
-GPU-Pfadverfolgung und OpenGL [3D-Renderer ](../3d-renderers/3d-renderers.md).
+GPU-Pfadverfolgung und OpenGL [3D-Renderer &#x200B;](../3d-renderers/3d-renderers.md).
 
 +++ UVs
 

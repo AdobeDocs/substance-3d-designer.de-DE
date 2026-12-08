@@ -60,7 +60,7 @@ Der Name der abgerufenen Variable wird im Eigenschaften-Dock festgelegt.
 >
 > Mehrere Get-Knoten bieten integrierte Variablen für den Zugriff auf vorhandene Werte entsprechend dem aktuellen Kontext an, z. B.: die aktuelle Pixelposition in einem Pixelprozessor, die aktuelle Kachelung eines Knotens, ...
 > 
-> Alle integrierten Variablen sind in [dieser dedizierten Seite ](../../../../function-graphs/variables/system-variables/system-variables.md) aufgeführt.
+> Alle integrierten Variablen sind in [dieser dedizierten Seite &#x200B;](../../../../function-graphs/variables/system-variables/system-variables.md) aufgeführt.
 
 ### Knoten abrufen
 
@@ -163,7 +163,7 @@ Der Name der abgerufenen Variable wird im Eigenschaften-Dock festgelegt.
 <tr style="border: 0;">
 <td width="25%" style="border: 0;" valign="top">
 
-![Festlegen: Knotensymbol ](get-nodes.resources/fn_variables_set.png "Festlegen: Knotensymbol "){width="200px"}
+![Festlegen: Knotensymbol &#x200B;](get-nodes.resources/fn_variables_set.png "Festlegen: Knotensymbol "){width="200px"}
 
 </td>
 <td width="75%" style="border: 0;" valign="top">
@@ -180,7 +180,7 @@ Beschreibung noch nicht verfügbar.
 <tr style="border: 0;">
 <td width="25%" style="border: 0;" valign="top">
 
-![&quot; ist definiert: Knotensymbol ](get-nodes.resources/fn_variables_isdefined.png "Ist definiert: Knotensymbol "){width="200px"}
+![&quot; ist definiert: Knotensymbol &#x200B;](get-nodes.resources/fn_variables_isdefined.png "Ist definiert: Knotensymbol "){width="200px"}
 
 </td>
 <td width="75%" style="border: 0;" valign="top">

@@ -22,7 +22,7 @@ ht-degree: 2%
 <tr style="border: 0;">
 <td width="30%" style="border: 0;" valign="top">
 
-![Hashknoten: Symbol ](hash-functions.resources/hash-icon.png "Hashknoten: Symbol "){width="200px"}
+![Hashknoten: Symbol &#x200B;](hash-functions.resources/hash-icon.png "Hashknoten: Symbol "){width="200px"}
 
 <b>In:</b> Funktionen > Zufällig
 

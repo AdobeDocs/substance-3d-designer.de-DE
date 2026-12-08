@@ -50,7 +50,7 @@ Substance-Grapheninstanzen können direkt in MDL-Diagramms platziert werden, ind
 
 
 
-*[Substance Graf ](../../compositing-graphs/substance-compositing-graphs.md)-Instanz aus [Substance 3D-Datei ](../../before-you-start/overview/overview.md) (SBS) in MDL-Diagramm*
+*[Substance Graf &#x200B;](../../compositing-graphs/substance-compositing-graphs.md)-Instanz aus [Substance 3D-Datei &#x200B;](../../before-you-start/overview/overview.md) (SBS) in MDL-Diagramm*
 
 +++
 

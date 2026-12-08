@@ -54,7 +54,7 @@ Es kann jedoch für bestimmte Anwendungen nicht perfekt geeignet sein, sodass di
 >
 > Deaktivieren der Kachelung
 > 
-> Legen Sie die [Vererbung-Methode](../../../../learning-tutorials/essentials/glossary/glossary.md#i) des [Basisparameters ](../../../../learning-tutorials/essentials/glossary/glossary.md#b) für den &#39;Kachelung-Modus&#39; auf &#39;Absolut&#39; fest. Dann können Sie den Parameterwert auf &#39;Keine Kachelung&#39; festlegen:
+> Legen Sie die [Vererbung-Methode](../../../../learning-tutorials/essentials/glossary/glossary.md#i) des [Basisparameters &#x200B;](../../../../learning-tutorials/essentials/glossary/glossary.md#b) für den &#39;Kachelung-Modus&#39; auf &#39;Absolut&#39; fest. Dann können Sie den Parameterwert auf &#39;Keine Kachelung&#39; festlegen:
 > 
 > ![](transformation-2d.resources/tilingmode.png)
 

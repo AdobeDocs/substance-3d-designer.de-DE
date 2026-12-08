@@ -50,7 +50,7 @@ Die 3D-Ansicht bietet vier Renderer:
 
 Der 3D-Renderer von Adobe wurde vom Boden bis zur Unterstützung moderner Technologien wie der Schattierung [MaterialX](https://materialx.org/) und der Beschreibung der [USD](https://openusd.org/release/index.html)-Szene erstellt und ist bereit, im gesamten Substance 3D-Ökosystem vollständige visuelle Konsistenz zu bieten.
 
-Dank seiner Abhängigkeit von USD kann es das [USDFileFormat-Plugin von Adobe ](https://github.com/adobe/USD-Fileformat-plugins) nutzen, um viele Datenformate wie FBX und GLTF zu importieren und diese Szenen vollständig zu rendern, einschließlich Materials, Texturen, Kameras und 3D-Szenen.
+Dank seiner Abhängigkeit von USD kann es das [USDFileFormat-Plugin von Adobe &#x200B;](https://github.com/adobe/USD-Fileformat-plugins) nutzen, um viele Datenformate wie FBX und GLTF zu importieren und diese Szenen vollständig zu rendern, einschließlich Materials, Texturen, Kameras und 3D-Szenen.
 
 +++ Import von Szenen: Rasterizer und OpenGL im Vergleich
 

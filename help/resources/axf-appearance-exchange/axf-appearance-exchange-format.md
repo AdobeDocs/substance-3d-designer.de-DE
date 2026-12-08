@@ -37,7 +37,7 @@ Substance 3D Designer unterstützt das Erscheinungsbild von [X-Rite im eXchange-
 
 Einfach gesagt, beherbergen AxF-Dateien eine Reihe von Texturen, die von der TAC7-Scannerhardware von X-Rite extrahiert wurden, zusammen mit Metadaten, die zusätzliche Eigenschaften des Materials beschreiben. Das bedeutet, dass ein AxF mehr ist als nur Textur Daten: es besitzt auch Eigenschaften der Schattierung.
 
-AxF-Dateien werden *nicht* als Paket [Ressource](../../resources/resources.md) importiert. Der [Importprozess ](#importing-axf-files) umfasst vielmehr das Extrahieren von Texturen und Metadaten aus der AxF-Datei und deren anschließende Verwendung zum Vorbereiten von Grafen, die aus [dedizierten Vorlagen](#graph-templates) erstellt wurden.
+AxF-Dateien werden *nicht* als Paket [Ressource](../../resources/resources.md) importiert. Der [Importprozess &#x200B;](#importing-axf-files) umfasst vielmehr das Extrahieren von Texturen und Metadaten aus der AxF-Datei und deren anschließende Verwendung zum Vorbereiten von Grafen, die aus [dedizierten Vorlagen](#graph-templates) erstellt wurden.
 
 Die verfügbaren Vorlagen richten sich an zwei AxF-Workflows:
 
@@ -108,7 +108,7 @@ Im Fall von [Substance-Grafen](../../compositing-graphs/substance-compositing-gr
 </td>
 <td style="border: 0;" valign="top">
 
-![AxF: Paketergebnis des Importprozesses ](axf-appearance-exchange-format.resources/axf_package.png "AxF: Paketergebnis des Importprozesses ")
+![AxF: Paketergebnis des Importprozesses &#x200B;](axf-appearance-exchange-format.resources/axf_package.png "AxF: Paketergebnis des Importprozesses ")
 
 </td>
 </tr>

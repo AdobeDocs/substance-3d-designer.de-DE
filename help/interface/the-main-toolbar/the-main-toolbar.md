@@ -79,7 +79,7 @@ Die Hauptsymbolleiste von Designer am oberen Rand des Hauptfensters besteht aus 
 | **Python-Editor** | Öffnet den Python-Editor, der zum [Auswerten und Erstellen von Skripts](../../scripting/scripting.md) verwendet wird. |
 | **Layout zurücksetzen** | Setzt den Arbeitsbereich auf das Standardlayout zurück. Alle Fenster werden neu angeordnet, und einige Fenster werden möglicherweise wieder ausgeblendet. Anwendung bei Problemen mit dem Programmlayout. |
 | **Fenster nicht maximieren** | Wenn ein Fenster *maximiert* ist, wird es durch diese Option nicht maximiert und das Layout wird wiederhergestellt, wie es *vor* war, als das Fenster maximiert wurde. |
-| **Explorer** | [Explorer ](../the-explorer-window/the-explorer-window.md) ein-/ausblenden. |
+| **Explorer** | [Explorer &#x200B;](../the-explorer-window/the-explorer-window.md) ein-/ausblenden. |
 | **Graf** | [Graf-Fenster anzeigen/ausblenden](../../interface/the-graph-view/the-graph-view.md)(s). |
 | **Parameter** | [Eigenschaften](../properties/properties.md) ein-/ausblenden. |
 | **Konsole** | Konsolenfenster ein-/ausblenden. |

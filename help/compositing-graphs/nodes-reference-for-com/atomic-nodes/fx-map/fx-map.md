@@ -57,7 +57,7 @@ Er ist einer der leistungsstärksten elementare Knoten und der komplexeste in de
 > Es wird empfohlen, sich mit allen Aspekten der Software vertraut zu machen und keine Probleme beim Erstellen von [mathematischen Funktionen](../../../../function-graphs/function-graphs.md) für Parameter zu haben, bevor Sie versuchen, den FX-Map-Knoten zu verwenden.
 
 
-Beachten Sie, dass im Gegensatz zu anderen Knoten der größte Teil des Verhaltens eines FX-Map nicht durch die Parameter bestimmt wird, sondern [ durch Bearbeiten der FX-Map-Funktionen](../../../../function-graphs/fxmaps/fxmaps.md), die sich darin befinden.
+Beachten Sie, dass im Gegensatz zu anderen Knoten der größte Teil des Verhaltens eines FX-Map nicht durch die Parameter bestimmt wird, sondern [&#x200B; durch Bearbeiten der FX-Map-Funktionen](../../../../function-graphs/fxmaps/fxmaps.md), die sich darin befinden.
 
 |  |  |
 | --- | --- |
@@ -65,7 +65,7 @@ Beachten Sie, dass im Gegensatz zu anderen Knoten der größte Teil des Verhalte
 | <b>Hintergrund</b> *Fließkommazahl/Fließkommazahl4* | Legt die Anfangsfarbe des Hintergrunds fest, mit der die Ergebnisse zusammengefügt werden. |
 | <b>Renderregion</b> *Fließkommazahl4* | Ermöglicht es Ihnen, den ersten Pixelbereich für jede Seite des FX-Map festzulegen, was zu einem dehnend Effekt führt. |
 | <b>Region der Kachelung</b> *Fließkommazahl4* | Ermöglicht das Versetzen der Kachelung des FX-Map. |
-| <b>Außerhalb abrufen</b> *Boolesche Wert* | Führt eine Optimierung durch [Auslesen von ](../../../../learning-tutorials/essentials/glossary/glossary.md#c) Mustern durch, die außerhalb des normalen Bereichs liegen. |
+| <b>Außerhalb abrufen</b> *Boolesche Wert* | Führt eine Optimierung durch [Auslesen von &#x200B;](../../../../learning-tutorials/essentials/glossary/glossary.md#c) Mustern durch, die außerhalb des normalen Bereichs liegen. |
 | <b>Rauheit</b> *Fließkommazahl* | Funktioniert als Tiefe- und Deckkraftmultiplikator. Es wendet eine Voreinstellung auf den FX-Map-Mischprozess an. |
 | <b>Globale Deckkraft</b> *Fließkommazahl* | Legt die globale Deckkraft der Ausgabe der FX-Map fest. |
 

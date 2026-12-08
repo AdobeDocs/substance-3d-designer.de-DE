@@ -42,7 +42,7 @@ Gibt den ersten Eingang zurück, der mit der Leistung des zweiten Eingangs erhö
 <tr style="border: 0;">
 <td width="25%" style="border: 0;" valign="top">
 
-![Knotensymbol ](function-nodes.resources/2Pow_Node.jpg "2Knotensymbol ")
+![Knotensymbol &#x200B;](function-nodes.resources/2Pow_Node.jpg "2Knotensymbol ")
 
 </td>
 <td width="75%" style="border: 0;" valign="top">

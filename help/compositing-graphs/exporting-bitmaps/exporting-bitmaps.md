@@ -22,7 +22,7 @@ ht-degree: 2%
 <tr style="border: 0;">
 <td width="30%" style="border: 0;" valign="top">
 
-Auf dieser Seite wird erläutert, wie Substance 3D Designer in viele verschiedene Bitmap-Dateiformate exportieren kann und wie mehrere UV-Tiles stapelweise exportiert werden.Wenn Sie [ in PSD-Dateien ](../exporting-psd-files/exporting-psd-files.md) exportieren möchten, gibt es eine separate dedizierte Seite dafür.
+Auf dieser Seite wird erläutert, wie Substance 3D Designer in viele verschiedene Bitmap-Dateiformate exportieren kann und wie mehrere UV-Tiles stapelweise exportiert werden.Wenn Sie [&#x200B; in PSD-Dateien &#x200B;](../exporting-psd-files/exporting-psd-files.md) exportieren möchten, gibt es eine separate dedizierte Seite dafür.
 
 </td>
 <td width="70%" style="border: 0;" valign="top">

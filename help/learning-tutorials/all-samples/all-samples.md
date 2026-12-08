@@ -13,7 +13,7 @@ Dies ist der vollständige Katalog mit Projektbeispielen, der vom Substance 3D D
 
 >[!TIP]
 >
-> Der [Substance 3D Assets-Katalog ](https://substance3d.adobe.com/assets/allassets?assetType=SubstanceMaterial) enthält die **SBS** für viele seiner Material.\
+> Der [Substance 3D Assets-Katalog &#x200B;](https://substance3d.adobe.com/assets/allassets?assetType=SubstanceMaterial) enthält die **SBS** für viele seiner Material.\
 > Suchen Sie das `SBSAR & SBS`-Tag auf den Elementen nach Verfügbarkeit und erkunden Sie die Graf!
 
 <table style="border: 0; table-layout:auto">

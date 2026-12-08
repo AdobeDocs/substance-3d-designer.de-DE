@@ -26,7 +26,7 @@ Darüber hinaus enthält diese Seite einige zusätzliche Informationen zu jedem 
 
 Konstante Ganzzahlen generieren ganze Zahlen und haben eine Stufe von 1.
 
-[Sie können in eine Fließkommazahl konvertiert werden, ](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/cast-nodes/cast-nodes.md). Dies wird empfohlen, wenn ein Vorgang ausgeführt wird, der komplexer ist als Additionen, Subtraktionen und einfache Vergleiche.
+[Sie können in eine Fließkommazahl konvertiert werden, &#x200B;](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/cast-nodes/cast-nodes.md). Dies wird empfohlen, wenn ein Vorgang ausgeführt wird, der komplexer ist als Additionen, Subtraktionen und einfache Vergleiche.
 
 <table style="border: 0">
 <tr style="border: 0;">
@@ -198,7 +198,7 @@ Zwei zusätzliche Datentypen sind in Substance-Funktions-Grafen vorhanden: boole
 **Boolesche Wert**
 
 Ein Boolesche Wert ist der einfachste Datentyp, den es gibt, da er nur zwei Status kennt: `True` oder `False`, `1` oder `0`.\
-Sie wird durch die Farbe Weiß dargestellt. Es ist nicht möglich, zwischen Boolesche Wert und Ganzzahl zu wechseln, ohne [ ](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/cast-nodes/cast-nodes.md) Werfen oder [logische Knoten](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/logical-nodes/logical-nodes.md) zu verwenden.
+Sie wird durch die Farbe Weiß dargestellt. Es ist nicht möglich, zwischen Boolesche Wert und Ganzzahl zu wechseln, ohne [&#x200B; &#x200B;](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/cast-nodes/cast-nodes.md) Werfen oder [logische Knoten](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/logical-nodes/logical-nodes.md) zu verwenden.
 
 Dies ist eine hervorragende Möglichkeit, den Fluss einer Funktion oder eines Grafen mithilfe eines [If/Else-Knotens](../control-nodes/control-nodes.md#ifelse) zu steuern.
 

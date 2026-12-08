@@ -44,7 +44,7 @@ SVG-Ressourcen in einem Paket verfügen über eine Reihe von Attributen, die Sie
 | **Autoren-URL** | Wird zum [Sortieren und Kuratieren der Ressource](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) in der [Bibliothek](../../interface/the-library/the-library.md) verwendet. |
 | **Tags** | Wird zum [Sortieren und Kuratieren der Ressource](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) in der [Bibliothek](../../interface/the-library/the-library.md) verwendet. |
 | **Benutzerdaten** | Optionale zusätzliche Daten, nicht für Vektorgrafiken verwendet. |
-| **In Bibliothek anzeigen** | Bestimmt, ob die SVG-Ressource in [ der Bibliotheksansicht ausgeblendet werden soll.](../../interface/the-library/the-library.md) |
+| **In Bibliothek anzeigen** | Bestimmt, ob die SVG-Ressource in [&#x200B; der Bibliotheksansicht ausgeblendet werden soll.](../../interface/the-library/the-library.md) |
 | **Qualität der Vektorgrafiken** | Beeinträchtigt die Rendering-Qualität. Der Bereich ist nicht linear und die beste Qualität wird bei 0,5 erreicht. |
 
 

@@ -61,7 +61,7 @@ Standardkategorien und Filter enthalten alle Elemente, die im Lieferumfang von D
 Zu den Standardkategorien gehören:
 
 * Favoriten: sammelt alle Assets, die Sie als &quot;Favoriten&quot; markiert haben
-* [Graf ](../../interface/the-graph-view/graph-items/graph-items.md): listet spezielle Objekte zum Organisieren von Grafen auf
+* [Graf &#x200B;](../../interface/the-graph-view/graph-items/graph-items.md): listet spezielle Objekte zum Organisieren von Grafen auf
 * [Elementare Knoten](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/atomic-nodes.md): listet elementare Knoten für [Substance Graf](../../compositing-graphs/substance-compositing-graphs.md) auf
 * [FX-Map-Knoten](../../function-graphs/fxmaps/fxmaps.md): umfasst Knoten, die für Graf spezifisch sind, die von [FX-Map](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)-Knoten berechnet werden.
 * [Funktionsknoten](../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/atomic-function-nodes.md): listet elementare Knoten für [Funktions-Graf](../../function-graphs/function-graphs.md) auf.

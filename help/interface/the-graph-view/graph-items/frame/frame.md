@@ -169,7 +169,7 @@ Halten Sie die Taste <b>Strg</b> (Windows) bzw. <b>Cmd</b> (macOS) gedrückt, um
 </td>
 <td width="40%" style="border: 0;" valign="top">
 
-![Rahmen: Raster einrasten ](frame.resources/graph-frames_grid-snapping.gif "Rahmen: Raster einrasten"){zoomable="yes"}
+![Rahmen: Raster einrasten &#x200B;](frame.resources/graph-frames_grid-snapping.gif "Rahmen: Raster einrasten"){zoomable="yes"}
 
 </td>
 </tr>
@@ -185,7 +185,7 @@ Der **Titel**, der oben links auf dem Rahmen liegt. Die Sichtbarkeit des Titels 
 
 Die Titelgröße kann bei einer Mindestbildschirmgröße gesperrt werden, damit die Anzeige beim Verkleinern des Grafen lesbar bleibt. Sie können dies tun, indem Sie die Option &quot;Rahmen titles&quot; in der **Information**-Dropdownliste der [Graphansicht](../../../../interface/the-graph-view/the-graph-view.md)-Symbolleiste aktivieren.
 
-![Rahmen: Rahmen: Titel"){zoomable="yes"}](frame.resources/graph_frames_title.gif "
+![Rahmen: Rahmen: Titel"){zoomable="yes"}] (frame.resources/graph_frames_title.gif "
 
 +++
 

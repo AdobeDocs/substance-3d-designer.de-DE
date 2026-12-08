@@ -76,7 +76,7 @@ Dadurch werden Streuungen ermöglicht, die dynamischer, vielfältiger und glaubw
 [Shape-Splatter v2 Mapper](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2-mapper-color/shape-splatter-v2-mapper-color.md)-Knoten ermöglichen die Projektion von Texturen für die gestreuten 3D-Formen, mit Unterstützung für *triplanare Projektion* und *Material-IDs* für die Zuordnung mehrerer Texturen. Die Ergebnisse können global oder pro Form angepasst werden, um Textur-Offsets und Farbvariationen zu ermöglichen.\
 Auch hier können erweiterte Benutzer *benutzerdefinierte Funktionszuordnungen* einrichten, die durch einen Graf definiert sind.
 
-[Der Formspritzer v2 zum Maskieren von ](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2-to-mask/shape-splatter-v2-to-mask.md) erstellt Masken für eine bestimmte Auswahl von Formen und/oder Material-IDs, wodurch eine granularere Verwendung von Formen im Graf nachgelagert ermöglicht wird.
+[Der Formspritzer v2 zum Maskieren von &#x200B;](../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2-to-mask/shape-splatter-v2-to-mask.md) erstellt Masken für eine bestimmte Auswahl von Formen und/oder Material-IDs, wodurch eine granularere Verwendung von Formen im Graf nachgelagert ermöglicht wird.
 
 <table style="margin-top: 32px; margin-bottom: 32px; border: none">
     <tr style="border: 0">

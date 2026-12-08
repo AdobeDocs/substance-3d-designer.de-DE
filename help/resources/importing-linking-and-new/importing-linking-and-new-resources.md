@@ -87,4 +87,4 @@ Beim Löschen einer Ressource aus einem Paket wird das Dialogfeld **Entfernen de
 > Wir empfehlen daher, beim Löschen von Ressourcen und beim Ergreifen von Maßnahmen darauf zu achten, dass Abhängigkeiten in anderen Paketen nicht aufgehoben werden.
 > Diese Aktionen umfassen *Entfernen aller Benutzer* dieser Ressourcen vor dem Löschen.
 
-![ &#39;Gelöschte verwendete Ressource&#39; Warnung](importing-linking-and-new-resources.resources/confirm-item-removal.png " &#39;Gelöschte verwendete Ressource&#39; Warnung"){width="512px" align="center" zoomable="yes"}
+![&#x200B; &#39;Gelöschte verwendete Ressource&#39; Warnung](importing-linking-and-new-resources.resources/confirm-item-removal.png " &#39;Gelöschte verwendete Ressource&#39; Warnung"){width="512px" align="center" zoomable="yes"}
