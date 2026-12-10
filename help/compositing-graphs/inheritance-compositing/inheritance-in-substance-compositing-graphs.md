@@ -250,7 +250,7 @@ Buchstaben stellen *separate Sätze* von Base-Parametern dar und sollten helfen,
 ## Beispielprojekt
 
 <table style="border: 0">
-{{sample-Vererbung}}
+{{sample-inheritance}}
 </table>
 
 ## Fehlerbehebung bei Problemen mit der Vererbung
