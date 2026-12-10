@@ -88,5 +88,5 @@ Für alle, die es gewohnt sind, [Shader](../../../../learning-tutorials/essentia
 {{sample-pixel-processor}}
 {{sample-pixel-processor-convolution}}
 {{sample-pixel-processor-loop}}
-{{sample-functions-in-sbs-Grafen}}
+{{sample-functions-in-sbs-graphs}}
 </table>
