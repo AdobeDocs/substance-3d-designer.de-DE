@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Funktionsknoten Library
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 12f97d696789296c9e85fc19a5926e72fc405fbf
 workflow-type: tm+mt
 source-wordcount: '689'
 ht-degree: 6%
@@ -22,17 +22,15 @@ Zusätzlich zu [elementaren Knoten](../../../function-graphs/nodes-reference-for
 
 Diese Werkzeuge sind in mehrere Kategorien unterteilt:
 
-<a name="sdf-functions"></a>
-
 ## SDF-Funktionen
 
 Mit diesen Knoten können Sie SDF-Funktionen erstellen, die zum Generieren von 3D-Formen in den Knoten [Shape splatter v2](../../../compositing-graphs/nodes-reference-for-com/node-library/texture-generators/patterns/shape-splatter-v2/shape-splatter-v2.md) und [3d viewer](../../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/3d-viewer/3d-viewer.md) verwendet werden können, und zwar mithilfe der dedizierten **SDF-Funktion**-Parameter.
 
 >[!INFO]
 > 
-> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](function-nodes-sdf-functions/working-with-sdf-functions.md)
+> Weitere Informationen zu Konzepten und Workflows mit SDF-Funktionen finden Sie auf der entsprechenden Seite: [Arbeiten mit SDF-Funktionen](../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -148,14 +146,14 @@ Mit diesen Knoten können Sie SDF-Funktionen erstellen, die zum Generieren von 3
 [Rauheit festlegen](function-nodes-sdf-functions/sdf-functions-material/set-roughness/set-roughness.md)
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
-
-<a name="comparison"></a>
 
 ## Vergleich
 
@@ -177,8 +175,6 @@ Ungleich float4
 
 </td>
 <td style="border: 0;" valign="top">
-
-<a name="conversion"></a>
 
 ## Konversion
 
@@ -209,15 +205,11 @@ Dreht sich in Grad um
 </td>
 <td style="border: 0;" valign="top">
 
-<a name="constant"></a>
-
 ## Konstanten
 
 2 Pi
 
 Pi
-
-<a name="parity"></a>
 
 ## Parität
 
@@ -228,14 +220,14 @@ ungerade Anzahl
 Paritätstest
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<a name="maths"></a>
-
 ## Mathematik
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -312,14 +304,14 @@ Schritt
 Float abschneiden
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<a name="color"></a>
-
 ## Color
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -398,14 +390,14 @@ Agx Tonemapper (ca.)
 Hejl Tonemapper
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
-
-<a name="transformation"></a>
+<td style="border: 0;" valign="top">
 
 ## Transformation
 
@@ -430,13 +422,11 @@ Skalierungsmatrix
 Kachelmatrix
 
 </td>
-<td width="66.67%" style="border: 0;" valign="top">
-
-<a name="random"></a>
+<td style="border: 0;" valign="top">
 
 ## Zufallswert
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -478,14 +468,14 @@ Zufallsgleichmäßiges Float4 &lbrack;a, b&lbrack;
 </table>
 
 </td>
+<td style="border: 0;" valign="top">
+</td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
-
-<a name="easings"></a>
+<td style="border: 0;" valign="top">
 
 ## Erleichterungen
 
@@ -532,13 +522,11 @@ Langsam ausschwenken
 Langsam ausschwenken
 
 </td>
-<td width="66.67%" style="border: 0;" valign="top">
-
-<a name="various"></a>
+<td style="border: 0;" valign="top">
 
 ## Diverse
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -603,6 +591,8 @@ Ganzzahl4 8 Eingänge umschalten
 </tr>
 </table>
 
+</td>
+<td style="border: 0;" valign="top">
 </td>
 </tr>
 </table>

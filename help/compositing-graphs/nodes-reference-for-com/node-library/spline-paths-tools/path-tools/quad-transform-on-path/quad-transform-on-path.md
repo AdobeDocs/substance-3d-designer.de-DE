@@ -1,24 +1,22 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/quad-transform-on-path.html"
-breadcrumb-title: ''
-description: Verwenden Sie den Knoten "Quad-Transformation auf Pfad", um Elemente entlang von Pfadkurven quadratisch zu transformieren.
+breadcrumb-title: ""
+description: Verwenden Sie den Knoten "Quad Transformieren on Path", um Elemente entlang von Pfadkurven mit quadratischen Transformationen zu versehen.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Quad Transform on Path
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
-title: Quad-Transformation auf Pfad
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 29dd2e6adc826f63ee26defc0032b0e52d4e30fb
+title: Quad Transformieren auf Pfad
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '182'
 ht-degree: 2%
-
 ---
 
-
-# Quad-Transformation auf Pfad
+# Quad Transformieren auf Pfad
 
 <table>
 <tr style="border: 0;">
@@ -53,7 +51,7 @@ Deformieren Sie einen Pfad mit 4 Griffen.
 
 |  |  |
 |:---|:---|
-| <b>Pfade</b> <i>Farbe</i> | Die veränderten Pfade. Sie können entweder [Pfadevorschau](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) verwenden, um eine Vorstellung davon zu erhalten, was das Ergebnis darstellt, einen anderen Pfadeverarbeitungsknoten verwenden oder ihn in einen [Pfad zu Spline](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md) eingeben, um ihn als Splines weiter zu verarbeiten. |
+| <b>Pfade</b> <i>Farbe</i> | Die transformieren Pfade Sie können entweder [Pfadevorschau](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) verwenden, um eine Vorstellung davon zu erhalten, was das Ergebnis darstellt, einen anderen Pfadeverarbeitungsknoten verwenden oder ihn in einen [Pfad zu Spline](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md) eingeben, um ihn als Splines weiter zu verarbeiten. |
 
 <a name="parameters"></a>
 
@@ -61,10 +59,10 @@ Deformieren Sie einen Pfad mit 4 Griffen.
 
 |  |  |
 |:---|:---|
-| <b>p00</b> <i>Float2</i> | Die Position des oberen linken Handles. |
-| <b>p01</b> <i>Float2</i> | Die Position des oberen rechten Handles. |
-| <b>p02</b> <i>Float2</i> | Die Position des linken unteren Griffs. |
-| <b>p03</b> <i>Float2</i> | Die Position des rechten unteren Griffs. |
+| <b>p00</b> <i>Fließkommazahl2</i> | Die Position des oberen linken Handles. |
+| <b>p01</b> <i>Fließkommazahl2</i> | Die Position des oberen rechten Handles. |
+| <b>p02</b> <i>Fließkommazahl2</i> | Die Position des linken unteren Griffs. |
+| <b>p03</b> <i>Fließkommazahl2</i> | Die Position des rechten unteren Griffs. |
 
 ## Beispiele
 

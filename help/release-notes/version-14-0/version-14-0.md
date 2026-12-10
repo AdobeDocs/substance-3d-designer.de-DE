@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Version 14.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '1626'
 ht-degree: 0%
@@ -129,11 +129,11 @@ Normales Aufheben der Kombinationsfunktion
 
 ## Verbesserung der Lebensqualität
 
-* <b>Die Leistung </b> und die Reaktionsfähigkeit <b></b> bei der Arbeit an großen Projekten wurden verbessert. Das Entfernen von Knoten kann beispielsweise bis zu 75 Mal schneller sein. Die [Zeit für das Kochen](../../glossary/glossary.md) wurde für Graf, die mehrmals auf dieselbe Bitmap verweisen, ebenfalls verringert.
-* <b>Geerbte Parameter</b>: Wenn ein Parameter [geerbt](../../glossary/glossary.md) ist, wird jetzt der geerbte Wert angezeigt, sodass Sie den aktuell verwendeten Wert kennen, anstatt den Standardwert anzuzeigen. Weitere Informationen zur Vererbung in [dieser speziellen Seite unserer Dokumentation](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md).
+* <b>Die Leistung </b> und die Reaktionsfähigkeit <b></b> bei der Arbeit an großen Projekten wurden verbessert. Das Entfernen von Knoten kann beispielsweise bis zu 75 Mal schneller sein. Die [Zeit für das Kochen](../../learning-tutorials/essentials/glossary/glossary.md#c) wurde für Graf, die mehrmals auf dieselbe Bitmap verweisen, ebenfalls verringert.
+* <b>Geerbte Parameter</b>: Wenn ein Parameter [geerbt](../../learning-tutorials/essentials/glossary/glossary.md#i) ist, wird jetzt der geerbte Wert angezeigt, sodass Sie den aktuell verwendeten Wert kennen, anstatt den Standardwert anzuzeigen. Weitere Informationen zur Vererbung in [dieser speziellen Seite unserer Dokumentation](../../compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md).
 * Die <b>Unterstützung für Trackpad</b> auf MacOS wurde vollständig überarbeitet, um natürlicher zu sein und mit anderer Software in Einklang zu stehen. Das Verschieben von Knoten über die Grenzen der [Graphansicht](../../interface/the-graph-view/the-graph-view.md) hinaus wurde ebenfalls überdacht, um auf allen Betriebssystemen reibungsloser und konsistenter zu sein.
 
-* <b>2D-Ansicht: </b>Wenn die gekachelte Anzeige in der [2D-Ansicht](../../interface/2d-view/2d-view.md) aktiviert ist, können Sie jetzt Werte auch für Pixel abrufen, die sich nicht in der Originalkachel befinden: Es hilft sehr dabei, [Sampling](../../glossary/glossary.md) und Wertübergänge zwischen Kacheln zu überprüfen.
+* <b>2D-Ansicht: </b>Wenn die gekachelte Anzeige in der [2D-Ansicht](../../interface/2d-view/2d-view.md) aktiviert ist, können Sie jetzt Werte auch für Pixel abrufen, die sich nicht in der Originalkachel befinden: Es hilft sehr dabei, [Sampling](../../learning-tutorials/essentials/glossary/glossary.md#t) und Wertübergänge zwischen Kacheln zu überprüfen.
 
 ![2d Ansicht](version-14-0.resources/2dview.gif){width="320px" zoomable="yes"}
 
@@ -170,7 +170,7 @@ Die [VFX Reference Platform](https://vfxplatform.com/) veröffentlicht jedes Jah
 
 Beachten Sie, dass diese Aktualisierungen zwei wichtige Folgen haben:
 
-* <b>Die Linux-Anforderungen</b> haben sich geändert, und Designer benötigt jetzt RHEL Version 8 oder 9 (CentOS wird nicht mehr unterstützt). Alle Details finden Sie auf der Seite [Systemanforderungen](../../getting-started/system-requirements/system-requirements.md).
+* <b>Die Linux-Anforderungen</b> haben sich geändert, und Designer benötigt jetzt RHEL Version 8 oder 9 (CentOS wird nicht mehr unterstützt). Alle Details finden Sie auf der Seite [Systemanforderungen](../../before-you-start/system-requirements/system-requirements.md).
 * <b>Plug-Ins für Designer müssen aktualisiert werden </b>, da einige Funktionen in Qt6 veraltet sind. Sie finden alle erforderlichen Informationen zum Aktualisieren Ihrer Plug-ins im [Community-Forum](https://community.adobe.com/t5/substance-3d-designer-discussions/plugins-required-updates-in-designer-14-0/td-p/14768559).
 
 ## Versionshinweise

@@ -10,15 +10,92 @@ helpx_tags: ""
 title: Alle Änderungen
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 323708f930162cdc9f1a8df90f191e447e888797
+source-git-commit: 16afd1130a180f5332750922621e8efa87981a4e
 workflow-type: tm+mt
-source-wordcount: '32210'
+source-wordcount: '32856'
 ht-degree: 0%
 ---
 
 # Alle Änderungen
 
 ## Version 16
+
+### 16.1.0
+
+*(veröffentlicht am 8. Dezember 2026)*
+
+**Hinzugefügt:**
+
+* [3D-Ansicht] Halten Sie die Szene beim Schwenken der Kamera unter dem Mauszeiger
+* [3D-Ansicht] Laden von Szene-Dateien mit OpenPBR-Materialien anstelle von ASM
+* [3D-Ansicht] Umbenennen von &quot;GPU-Pathtracer&quot; in &quot;GPU-Pfadverfolgung&quot;
+* [Bitmap] Hinzufügen von Größenänderungsoptionen zum Bitmap-Knoten (Größenänderungsmodus, Ausrichtung, Auffüllungsfarbe)
+* [Bitmap] Bitmap-Knotenparameter aktualisieren, Beschreibungen
+* [Engine] Update auf Version 9.7.0
+* [Exportieren] Exportieren von Substance-Grafen als MaterialX
+* [Exportieren] Ausblenden des Farbraum-Kombinationsfelds
+* [Exportieren] Registerkarte &quot;Stapel&quot; in &quot;Stapel-Texturen&quot; umbenennen
+* [Exportieren] Registerkarte &quot;Vom Graf&quot; in &quot;Texturen&quot; umbenennen
+* [Graf] Modernisieren Sie den Look und die Interaktionen von Grafen
+* [Graf] Aussehen des Substance-Grafen aktualisieren
+* [Graf] Funktion Graf Look aktualisieren
+* [Graf] FX-Map Graf-Look aktualisieren
+* [Graf] Hinzufügen von Knoten an der Cursorposition, wenn Tastaturbefehle verwendet werden
+* [Graf] Zulassen, dass beim Erstellen von Rahmen eine zufällige Farbe (Farbton) verwendet wird
+* [Graf] Anzeigen der vollständigen Statusfarbe des Elements, wenn verkleinert
+* [Graf] Zeigen Sie Knoten mit Mauszeiger über anderen an
+* [Graf] Fügen Sie keine Rahmen in Auswahlfelder ein, wenn Sie Alt gedrückt halten.
+* [Graf] Elemente beim Bewegen des Mauszeigers hervorheben
+* [Graf] Ausgewählte Verbindungen ignorieren, wenn Objekte mit der Taste &quot;F&quot; eingerahmt werden
+* [Graf] Suchleiste immer oben rechts angezeigt
+* [Graf] Aktivieren Sie die Option &quot;Verbindung-Namen anzeigen&quot; für Graf mit FX-Map-Grafen.
+* [Importieren] Importieren von Illustrator-AI-Dateien und Rastern von Zeichenflächen in Bitmapknoten
+* [Importieren] Verwenden Sie das Knotenformat beim Rendern einer Illustrator Zeichenfläche
+* [Importieren] Konsistentes Verknüpfen von Bitmap-Ressourcen in der Benutzeroberfläche
+* [Importieren] Erweitern der Einstellung &quot;Ebenen in Photoshop-Dokumenten anzeigen&quot; auf Illustrator-Zeichenflächen
+* [Importieren] Verbessern des Explorer-Layouts für über-/untergeordnete Ressourcen (Photoshop-Ebenen, Illustrator-Zeichenflächen)
+* [Importieren] Illustrator-Zeichenfläche und Photoshop-Ebenenressourcen werden automatisch neu geladen, wenn sich die Quelldatei ändert
+* [Parameter] Parallele Schaltflächen für Enumerationsparameter zulassen
+* [Player] Ressourcen für den Support für Illustrator
+* [Eigenschaften] Hinzufügen einer QuickInfo zum Graf-Symbol für eine größere Vorschau
+* [Eigenschaften] Generieren von Graf-Symbolen mit dem neuen 3D-Ansicht-Renderer
+* [Eigenschaften] Benennen Sie das Farbraumattribut &quot;NormalXYZ&quot; in &quot;DirectX/OpenGL&quot; um
+* [Suche] Die Suchwerkzeuge immer im Graf sichtbar machen
+* [SVG] Cursor-Feedback für das Transformations-Gizmo
+* [SVG] Verbesserter Pfadgenerator
+* [SVG] Verbesserter Formgenerator
+* [SVG] Vollständige Unterstützung für das Sperren des Seitenverhältnisses der Formen
+* [Drittanbieter] Update auf Qt 6.8.9
+* [USD Export] Verwenden Sie den Ursprung der Texturen, um exportierte Texturen anstelle eines generischen Namens zu benennen.
+
+**Fest:**
+
+* [2D-Ansicht] Die Option &quot;Zoom beibehalten&quot; wurde nicht ordnungsgemäß wiederhergestellt.
+* [2D-Ansicht] Absturz beim Wechseln der UDIM für nicht verfügbaren Bitmapsatz
+* [3D-Ansicht] Werte von &quot;Pegel verbessern&quot; von 0 und 1 führen zu identischen Ergebnissen
+* [3D-Ansicht] Absturz beim Schließen von Designer
+* [3D-Ansicht] Exportierte GLB/GLTF-Szenen sind defekt
+* [3D-Ansicht] Ressourcen, die mit &quot;3D-Ressource aus aktueller Szene erstellen&quot; erstellt wurden, werden nicht in &quot;&lt;pkg>/Resources&quot; platziert.
+* [3D-Ansicht] Viewport wird mit Speichermangel während der Initialisierung in einem bestimmten Fall gezeichnet
+* [Barrierefreiheit] Statusmeldung wird nicht automatisch im Dialogfeld &quot;Exportausgaben&quot; angekündigt (nur Windows)
+* [Barrierefreiheit] Menüschaltfläche neben &quot;Muster&quot; fehlt eine Beschriftung im Dialogfeld &quot;Exportausgaben&quot; (nur Windows)
+* [Inhalt] Höhenextrusionen: Der Parameter &quot;Normales Format&quot; hat einen falschen Editortyp.
+* [Absturz] Absturz beim Starten beim Importieren von Python-Builtingmodulen (nur Windows)
+* [Engine] Überblendung: HDR. Die Maske ist auf GPU-Enginen mit bearbeitetem Zuschneidebereich eingespannt
+* [Explorer] &#39;Neue &lt;Ressource>&#39; erstellt die Ressource in &#39;Ressourcen&#39;, unabhängig vom angeklickten Ordner.
+* [Export] Dialogfeld &quot;Ausgaben exportieren&quot; zeigt beim Öffnen die Meldung &quot;Laden fehlgeschlagen&quot; an
+* [Graf] Falsches Ergebnis auf Bitmapknoten mit Leistung von zwei Ressourcen, wenn die Größenänderungsmethode &quot;Nächstliegend&quot; ist
+* [Graf] Das Rückgängigmachen einer Umbenennung kann das Dialogfeld &quot;Pfad aktualisieren&quot; in der Instanz des Phantoms auslösen
+* [I/O] Keine Miniaturansichten für .webp- und .surface-Dateien im Dialogfeld &quot;Bilder auswählen&quot;
+* [Importieren] Miniaturansichten werden im Dialogfeld &quot;Bilder auswählen&quot; nicht zentriert (nur macOS)
+* [Library] Zufälliger Absturz, wenn Graf-Miniaturansichten berechnet werden
+* [PSD] Dateien mit der Erweiterung .PSD (Großbuchstaben) werden nicht als .psd importiert
+* [Ressourcen] Das Verknüpfen eines Pakets als Ressource verknüpft auch dessen Inhalt.
+* [Suche] Beheben von Fuzzy-Suchproblemen
+* [SVG] Die Vorschau für Form- und Pfadzeichnungen ignoriert die aktuellen Flächen- und Konturfarben
+* [UI] Dialogfeld &quot;Plug-in-Manager&quot; hat keine Titelleiste und kann nicht verschoben werden (nur macOS)
+* [UI] Kurventasten bleiben beim Bearbeiten im Kontext hängen
+
 
 ### 16.0.7
 
@@ -127,7 +204,7 @@ ht-degree: 0%
 
 **Fest:**
 
-* [3D-Ansicht] VRAM in GPU-Pfadverfolgung, wenn Versatz aktiviert ist
+* [3D-Ansicht] Leak of VRAM in GPU-Pathtracer, wenn Versatz aktiviert ist
 * [3D-Ansicht] Hauptthread bleibt belegt, wenn die 3D-Ansicht vorhanden ist
 * [3D-Ansicht]&#x200B;[OpenPBR] OpenGL: Widgets vom Typ &quot;Gewicht&quot; scheinen festgeklemmt zu sein, akzeptieren aber Werte außerhalb des zulässigen Bereichs
 * [Absturz] Absturz beim Verschieben referenzierter Eingaben um mehrere Stellen gleichzeitig
@@ -3849,7 +3926,7 @@ ht-degree: 0%
 * [Explorer] Das Paket ist als unmittelbar nach dem Öffnen zu speichern markiert
 * [3D-Ansicht] IBL Diffuse Reflexion ist zu stark
 * [3D-Ansicht] Absturz beim Ziehen und Ablegen eines 8-Bit-Bildes von Explorer in 3D-Ansicht
-* Bewerbungs-Absturz seit 2016 1. Januar
+* Bewerbungs-Abstürze seit 2016 Januar 1
 
 ### 5.3.3
 

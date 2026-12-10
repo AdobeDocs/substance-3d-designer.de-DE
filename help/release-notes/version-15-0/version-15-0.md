@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Version 15.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '1894'
 ht-degree: 0%
@@ -53,16 +53,16 @@ Darüber hinaus wurde der Hotkey zum Drehen des Umgebungslichts entsprechend den
 
 ## Asset-Edition im Kontext.
 
-Wenn Sie an Ihren Materialien arbeiten, möchten Sie möglicherweise eine [Vorschau im Kontext einer bestimmten 3D-Szene anzeigen](../../working-with-3d-scenes/working-with-3d-scenes.md). Deshalb haben wir die Möglichkeit hinzugefügt, eine vollständige Szene mit all ihren Texturen, Kameras und Lichtern zu importieren und zu rendern. Und Kirsche oben, wenn diese Szene MaterialX-Shader referenziert, werden sie korrekt mit dem Rasterprogramm gerendert!
+Wenn Sie an Ihren Materialien arbeiten, möchten Sie möglicherweise eine [Vorschau im Kontext einer bestimmten 3D-Szene anzeigen](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md). Deshalb haben wir die Möglichkeit hinzugefügt, eine vollständige Szene mit all ihren Texturen, Kameras und Lichtern zu importieren und zu rendern. Und Kirsche oben, wenn diese Szene MaterialX-Shader referenziert, werden sie korrekt mit dem Rasterprogramm gerendert!
 
 ![USD Szene geladen und in Designer gerendert](version-15-0.resources/feature_2.png)
 
-Nach dem Import können Sie an Ihrer Szene arbeiten, indem Sie einen Mesh auswählen (mit einem Klick bei gedrückter UMSCHALTTASTE oder dank des Szene-Browsers) und [alle Material überschreiben](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md). Sie können dann:
+Nach dem Import können Sie an Ihrer Szene arbeiten, indem Sie einen Mesh auswählen (mit einem Klick bei gedrückter UMSCHALTTASTE oder dank des Szene-Browsers) und [alle Material überschreiben](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md). Sie können dann:
 
 * Erstellen oder laden Sie einen Graf und wenden Sie ihn auf ein Szene-Material an.
-* Nehmen Sie Anpassungen an einem bestehenden Material vor, indem [die Texturen &#x200B;](../../working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md) in einen neuen Graf extrahiert werden.
+* Nehmen Sie Anpassungen an einem bestehenden Material vor, indem [die Texturen &#x200B;](../../learning-tutorials/workflows/working-with-3d-scenes/extracting-materials/extracting-materials.md) in einen neuen Graf extrahiert werden.
 
-Nachdem Sie Ihre 3D-Szene bearbeitet haben, können Sie [die Datei &#x200B;](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md) als neue Datei oder als neue Ebene der Originaldatei exportieren, um Datenverluste (nur bei USD) zu vermeiden.
+Nachdem Sie Ihre 3D-Szene bearbeitet haben, können Sie [die Datei &#x200B;](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md) als neue Datei oder als neue Ebene der Originaldatei exportieren, um Datenverluste (nur bei USD) zu vermeiden.
 
 Nicht zuletzt werden jetzt weitere 3D-Formate sowohl für den Import als auch den Export unterstützt: USD (+ usda, usdc, usdz), STL, PLY und GLTF, zusätzlich zu den bereits verfügbaren Formaten FBX und OBJ.
 

@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Exponieren von Parametern
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '2267'
 ht-degree: 4%
@@ -20,7 +20,7 @@ ht-degree: 4%
 
 Der leg von Parametern ist eines der leistungsfähigsten Tools und der Schlüssel zum Öffnen Ihrer Graf für andere Anwendungen wie Substance 3D Painter, Substance 3D Sampler und Substance Integrationen für Maya und 3DS Max.
 
-Auf dieser Seite werden alle für den leg erforderlichen Konzepte erläutert. Es wird empfohlen, [&#x200B; zuerst zu erfahren, was eine Grapheninstanz ist](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md), bevor Sie mit dieser Seite fortfahren. Es ist auch gut, den Unterschied zwischen Publish und &quot;Exportieren&quot; sowie die betroffenen Dateitypen zu erfassen[.](../../../getting-started/overview/overview.md)
+Auf dieser Seite werden alle für den leg erforderlichen Konzepte erläutert. Es wird empfohlen, [&#x200B; zuerst zu erfahren, was eine Grapheninstanz ist](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md), bevor Sie mit dieser Seite fortfahren. Es ist auch gut, den Unterschied zwischen Publish und &quot;Exportieren&quot; sowie die betroffenen Dateitypen zu erfassen[.](../../../before-you-start/overview/overview.md)
 
 ![Vereinfachter Leg von Parametern](exposing-a-parameter.resources/parameters-5.png "Vereinfachter Leg von Parametern")
 
@@ -102,7 +102,7 @@ Es gibt einige Einschränkungen in Bezug auf den leg von Parametern, wie in der 
 | --- | --- |
 | [Verlaufsbalken](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md), [Kurveneditor](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/curve/curve.md), [Schrift](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/text/text.md), [Tonwertkorrektur-Histogramm](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/levels/levels.md) | Widgets erforderlich, die für vom Benutzer erstellte Parameter nicht verfügbar sind. |
 
-Eine weitere wichtige Einschränkung betrifft [statische Parameter](../../../glossary/glossary.md). Diese können in einem [veröffentlichten Substance 3D-Asset (SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md) nicht geändert werden.
+Eine weitere wichtige Einschränkung betrifft [statische Parameter](../../../learning-tutorials/essentials/glossary/glossary.md#s). Diese können in einem [veröffentlichten Substance 3D-Asset (SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md) nicht geändert werden.
 
 Statische Parameter - im Gegensatz zu dynamischen Parametern - *können nicht sofort bearbeitet werden*, nachdem der Graf *gekocht* wurde, d. h. verarbeitet werden, um den Algorithmus schnell und effizient auszuführen. In Designer wird jedes Mal gekocht, wenn der Graf *bearbeitet* oder *veröffentlicht* ist.
 

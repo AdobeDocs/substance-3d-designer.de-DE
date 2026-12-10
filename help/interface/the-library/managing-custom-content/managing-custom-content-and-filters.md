@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/interface/the-library/managing-custom-content-and-filters.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Hier erfahren Sie, wie Sie benutzerdefinierte Inhalte und Filter in der Substance 3D Designer-Bibliothek für den organisierten Zugriff auf Elemente verwalten.
 helpx_creative_field: ""
 helpx_description: Designer > Interface > The Library > Managing custom content and filters
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Verwalten benutzerdefinierter Inhalte und Filter
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 2a6e26cc03e887569a518cadd171ae1b51ae6abd
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 6fd5e0c050832186f4395b8b2e99b252b47d6c4b
 workflow-type: tm+mt
 source-wordcount: '912'
 ht-degree: 0%
-
 ---
-
 
 # Verwalten benutzerdefinierter Inhalte und Filter
 
@@ -26,7 +24,7 @@ Auf dieser Seite wird die Methode zum Erstellen von Kategorien und Filtern zum V
 
 Nachdem [der Bibliothek &#x200B;](../../../interface/preferences-window/project-settings/project-settings.md) benutzerdefinierte Inhalte hinzugefügt wurden, müssen Sie diese *auffindbar* machen.
 
-Die Bibliothek verwendet eine Anzahl von *Datenpunkten*, um Inhalte zu identifizieren, sie zu filtern und in Suchvorgängen anzuzeigen. Zu diesen Datenpunkten gehören:
+Die Library verwendet eine Anzahl von *Datenpunkten*, um Inhalte zu identifizieren, sie zu Filterungen zu machen und in Suchvorgängen anzuzeigen. Zu diesen Datenpunkten gehören:
 
 * Name
 * Erweiterung
@@ -42,7 +40,7 @@ Das bedeutet, dass Sie mit einer oder mehreren Projektdateien die Ordner festleg
 
 ## Diagrammattribute
 
-Diagramme, die in [SBS](../../../getting-started/overview/overview.md)- und [SBSAR](../../../getting-started/overview/overview.md)-Dateien enthalten sind, können mithilfe des Datensatzes im Abschnitt [Attribute](../../../compositing-graphs/graph-parameters/graph-parameters.md) der Diagrammeigenschaften *gefiltert und durchsucht* werden. Einige dieser Attribute können auch für andere [Ressourcentypen](../../../resources/resources.md) festgelegt werden.
+Graf, die in [SBS](../../../before-you-start/overview/overview.md) und [SBSAR](../../../before-you-start/overview/overview.md)-Dateien enthalten sind, können *gefiltert und* in der Bibliothek durchsucht werden, indem der Datensatz im Abschnitt [Attribute](../../../compositing-graphs/graph-parameters/graph-parameters.md) der Eigenschaften des Grafen verwendet wird. Einige dieser Attribute können auch für andere [Ressourcentypen](../../../resources/resources.md) festgelegt werden.
 
 ## Benutzerdefinierte Filter und Ordner
 
@@ -97,9 +95,9 @@ Sie können *Bedingungen hinzufügen oder entfernen* mithilfe der Schaltflächen
 
 * Die allgemeine Regel für die Standardbibliothek ist, dass der <b>Ordner</b> im Attribut <b>Kategorie</b> aufgeführt ist, während der Name <b>Filter</b> durch das Attribut <b>Tag</b> bestimmt wird
 * Erstellen Sie keine benutzerdefinierten Knoten, die sich mit der Standardbibliothek vermischen, es sei denn, *explizit* möchten, dass sie dies tun. Ihre Knoten *werden* unter Standardfiltern angezeigt, wenn sie übereinstimmen. Sie müssen daher sicherstellen, dass Sie ein *anderes Tagging-/Benennungssystem* verwenden, um dies zu vermeiden.
-* Verwenden Sie *eindeutige*, *pro Projekt* Bezeichner. Diese können an beliebigen Stellen platziert werden (z. B. <b>Beschreibung</b>, <b>Kategorie</b> oder <b>Benutzerdaten</b>), solange Sie zwischen allen Projekten *konsistent* sind. Dadurch wird das Suchen und Filtern von Inhalt *nach Projekt* viel einfacher.
-* Verwenden Sie das Attribut <b>Autor</b>, um die Person zu verfolgen, die ursprünglich für den Inhalt verantwortlich war, ohne die Versionskontrolldatensätze durchsuchen zu müssen.
-* Eine effiziente Methode zum Erstellen von <b>Icons</b> besteht entweder darin, die Option <b>Generieren</b> des Diagrammattributs [Icon](../../../compositing-graphs/graph-parameters/graph-parameters.md) zu verwenden oder ein Diagramm [Vorlage](../../../interface/preferences-window/project-settings/project-settings.md) zum Generieren zu erstellen. Auf diese Weise könnt ihr Konsistenz sicherstellen und wertvolle Arbeit bei der Gestaltung sparen. Alle Standardbibliothekssymbole wurden auf diese Weise in Designer erstellt!
+* Verwenden Sie *eindeutige*, *pro Projekt* Identifizierungen. Diese können an beliebigen Stellen platziert werden (z. B. <b>Beschreibung</b>, <b>Kategorie</b> oder <b>Benutzerdaten</b>), solange Sie zwischen allen Projekten *konsistent* sind. Dadurch wird die Suche und Filterung von Inhalt *nach Projekt* wesentlich erleichtert.
+* Verwenden Sie das Attribut <b>Autor</b>, um die Person zu verfolgen, die ursprünglich für den Inhalt verantwortlich war, ohne die Datensätze der Versionskontrolle durchsuchen zu müssen.
+* Eine effiziente Methode zum Erstellen von <b>Icons</b> besteht darin, entweder die Option <b>Generieren</b> des [Icon](../../../compositing-graphs/graph-parameters/graph-parameters.md)-Graf-Attributs zu verwenden oder einen Graf [Vorlage](../../../interface/preferences-window/project-settings/project-settings.md) zum Generieren zu erstellen. Auf diese Weise könnt ihr Konsistenz sicherstellen und wertvolle Arbeit bei der Gestaltung sparen. Alle Standardbibliothekssymbole wurden auf diese Weise in Designer erstellt!
 
 ### Verwalten von Inhalten mit unterschiedlichem Umfang
 

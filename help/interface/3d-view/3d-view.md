@@ -10,9 +10,9 @@ helpx_tags: ""
 title: 3D-Ansicht
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 674869263a4c5baf7d33a619299035e974106518
 workflow-type: tm+mt
-source-wordcount: '3549'
+source-wordcount: '3559'
 ht-degree: 1%
 ---
 
@@ -22,7 +22,7 @@ Anhand der 3D-Ansichten können Sie Ihre Materials mit benutzerdefinierten Meshs
 
 Die 3D-Ansicht bietet außerdem zwei Hauptmethoden zum Rendern von Materialien in 3D-Szenen:
 * Schnelle Visualisierung in Echtzeit mit den Renderern **Rasterizer** und **OpenGL**
-* Raytraced-Renderer mit hoher Qualität mit **GPU-Pathtracer**-Renderer
+* Raytraced-Renderer von hoher Qualität mit **GPU-Pfadverfolgung**-Renderer
 
 Weitere Informationen: [3D-Renderer](3d-renderers/3d-renderers.md)
 
@@ -78,7 +78,7 @@ Sie können mit Meshs direkt im Viewport interagieren:
 
 <b>Drücken Sie F, um sich auf einen ausgewählten Mesh zu konzentrieren</b>. Wenn Sie einen Mesh fokussieren, wird die Kamera in den Rahmen verschoben und umkreisen sie.
 
-<b>Klicken Sie auf RMB, während ein Mesh ausgewählt ist</b>, um auf seine [Material-Aktionen](#material-actions) in einem Kontextmenü zuzugreifen.
+<b>Klicken Sie auf RMB, während ein Mesh ausgewählt ist</b>, um auf seine Material-Aktionen in einem Kontextmenü zuzugreifen.
 
 <b>Drücken Sie die Esc-Taste, um die Auswahl aufzuheben.</b> Der Cursor muss sich nicht auf dem Mesh befinden.
 
@@ -157,13 +157,13 @@ Sie können jede individuelle Graphausgabe anzeigen, indem Sie die Graf-Ressourc
 Designer bietet eine Vielzahl an Meshs. Diese Meshs haben einheitliche, verwendbare UV-Koordinaten und dienen den meisten Szenarien für Kachelung-Texturen. Auch das Importieren und Anzeigen eigener 3D-Meshs ist möglich.\
 Wählen Sie einen der standardmäßigen Mesh über das Dropdown-Menü <b>Szene</b> in der oberen Leiste aus.
 
-Für benutzerdefinierte 3D-Szenen gehen Sie zum Abschnitt [Arbeiten mit 3D-Szenen](../../working-with-3d-scenes/working-with-3d-scenes.md).
+Für benutzerdefinierte 3D-Szenen gehen Sie zum Abschnitt [Arbeiten mit 3D-Szenen](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md).
 
 ![Material-Eigenschaften ändern](3d-view.resources/3d-materials.gif "Material-Eigenschaften ändern")
 
 ## Shader-Eigenschaften ändern
 
-In Designer sind standardmäßig einige verschiedene [Shader](../../glossary/glossary.md) verfügbar, und jeder Shader verfügt über Optionen, die über die reinen Textur-Kanäle hinausgehen. Sie können einzeln konfiguriert werden.
+In Designer sind standardmäßig einige verschiedene [Shader](../../learning-tutorials/essentials/glossary/glossary.md#s) verfügbar, und jeder Shader verfügt über Optionen, die über die reinen Textur-Kanäle hinausgehen. Sie können einzeln konfiguriert werden.
 
 Beachten Sie, dass sich die Shader in den [3D-Renderern von Designer](../../interface/3d-view/3d-renderers/3d-renderers.md) unterscheiden, und beim Wechseln der Renderer werden nur die mit einer Bezeichnung &quot;Allgemein&quot; markierten Einstellungen übernommen.
 
@@ -180,14 +180,14 @@ Schattierungen können mit den Aktionen &#39;Material zurücksetzen&#39; oder &#
 > Die Tessellation eines Meshs kann mithilfe des Parameters **Tessellation** im Popup-Fenster [Versatz](displacement/displacement.md#tessellation) angepasst werden.
 > Die spezifische Eigenschaft, die von diesem Parameter gesteuert wird, hängt vom aktuellen 3D-Renderer ab:
 > 
-> * **Rasterizer/GPU-Pathtracer:** Eigenschaft pro Objekt mit dem Namen **Ebene verbessern**. Wählen Sie ein `Mesh`-Objekt im [Szene-Browser &#x200B;](scene-browser/scene-browser.md) aus, um seine Eigenschaften anzuzeigen und direkt zu bearbeiten.
+> * **Rasterizer/GPU-Pfadverfolgung:** Eigenschaft pro Objekt mit dem Namen **Ebene verbessern**. Wählen Sie ein `Mesh`-Objekt im [Szene-Browser &#x200B;](scene-browser/scene-browser.md) aus, um seine Eigenschaften anzuzeigen und direkt zu bearbeiten.
 > * **OpenGL:** Eigenschaft pro Material mit dem Namen **Tessellation**. Wechseln Sie zu den [Material-Eigenschaften](#change-shader-properties), um sie direkt zu bearbeiten.
 
 ![Exportieren der Szene](3d-view.resources/3d-view-export-scene.gif "Exportieren der Szene")
 
 ## Szene exportieren
 
-Erfahren Sie mehr über das Exportieren von 3D-Szenen in [dieser Seite](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
+Erfahren Sie mehr über das Exportieren von 3D-Szenen in [dieser Seite](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
 
 ### Tessellierten Mesh exportieren (nur OpenGL-Renderer)
 
@@ -220,7 +220,7 @@ Um den 3D-Ansicht-Mesh zu exportieren, gehen Sie zu <b>Szene > Tessellierten Mes
 >
 > **TDR (nur Windows)**
 > 
-> Für diese Funktion muss die <b>Zeitüberschreitungserkennung und -wiederherstellung (TDR)</b> mit den empfohlenen Werten in [dieser Seite](https://experienceleague.adobe.com/de/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) unserer Dokumentation übereinstimmen, wie in den [technischen Anforderungen](../../getting-started/system-requirements/system-requirements.md) von Designer angegeben.
+> Für diese Funktion muss die <b>Zeitüberschreitungserkennung und -wiederherstellung (TDR)</b> mit den empfohlenen Werten in [dieser Seite](https://experienceleague.adobe.com/de/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) unserer Dokumentation übereinstimmen, wie in den [technischen Anforderungen](../../before-you-start/system-requirements/system-requirements.md) von Designer angegeben.
 
 ## Menüleiste
 
@@ -269,18 +269,18 @@ Das Menü <b>Szene</b> behandelt die angezeigte Geometrie (3D-Ressource) und die
 
 <b>3D-Ressource aus aktueller Szene erstellen...:</b> Erstellt eine neue [3D-Szene-Ressource](../../resources/3d-scene-resource/3d-scene-resource.md) in einem Paket aus der aktuellen Szene.
 
-<b>Statusdatei laden..: </b>Lädt eine extern gespeicherte [Szene-Statusdatei](../../working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn). Ersetzt den 3D-Mesh nicht, lädt nur Einstellungen für 3D-Renderer, Kamera und Lichter.
+<b>Statusdatei laden..: </b>Lädt eine extern gespeicherte [Szene-Statusdatei](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn). Ersetzt den 3D-Mesh nicht, lädt nur Einstellungen für 3D-Renderer, Kamera und Lichter.
 
-<b>Statusdatei mit Mesh laden...:</b> Lädt eine extern gespeicherte [Szenen-Statusdatei &#x200B;](../../working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn). Lädt die Einstellungen für den 3D-Renderer, die Kamera, die Lichter sowie die Referenzinformationen in der 3D-Szene. .
+<b>Statusdatei mit Mesh laden...:</b> Lädt eine extern gespeicherte [Szenen-Statusdatei &#x200B;](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn). Lädt die Einstellungen für den 3D-Renderer, die Kamera, die Lichter sowie die Referenzinformationen in der 3D-Szene. .
 
-<b>Statusdatei speichern..: </b>Speichern Sie den aktuellen Status der 3D-Ansicht in einer [Szene-Statusdatei](../../working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn).
+<b>Statusdatei speichern..: </b>Speichern Sie den aktuellen Status der 3D-Ansicht in einer [Szene-Statusdatei](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) (\*.sbsscn).
 
-<b>Aktuellen Status als Standard speichern: </b>Legen Sie den aktuellen Status der 3D-Ansicht als [Szene-Statusdatei](../../working-with-3d-scenes/working-with-3d-scenes.md) fest, die standardmäßig beim Erstellen neuer 3D- verwendet werden soll. Diese Datei wird bei jedem Zurücksetzen oder Initialisieren der 3D-Ansicht geladen und kann in den [Projekteinstellungen](../../interface/preferences-window/project-settings/project-settings.md) festgelegt werden.
+<b>Aktuellen Status als Standard speichern: </b>Legen Sie den aktuellen Status der 3D-Ansicht als [Szene-Statusdatei](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) fest, die standardmäßig beim Erstellen neuer 3D- verwendet werden soll. Diese Datei wird bei jedem Zurücksetzen oder Initialisieren der 3D-Ansicht geladen und kann in den [Projekteinstellungen](../../interface/preferences-window/project-settings/project-settings.md) festgelegt werden.
 
-<b>Szene exportieren:</b> *(Nur Rasterizer/GPU-Pathtracer-Renderer)* Exportiert die aktuelle Szene als [abgeflachte Szene](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md), in der nur die Ergebnis-Szene geschrieben wird und alle Verweise auf die Original-Szene verloren gehen. Der Inhalt der exportierten Szene hängt von den Funktionen ab, die vom ausgewählten Exportformat unterstützt werden.\
+<b>Szene exportieren:</b> *(Nur Renderer für Renderer für Rastereffekt-/GPU-Pfadverfolgung)* Exportiert die aktuelle Szene als [abgeflachte Szene](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), wobei nur die Ergebnis-Szene geschrieben wird und alle Verweise auf die Original-Szene verloren gehen. Der Inhalt der exportierten Szene hängt von den Funktionen ab, die vom ausgewählten Exportformat unterstützt werden.\
 Verfügbare Formate: STL, FBX, GLB, GLTF, PLY, USDC, USD, USDA, USDZ, OBJ.
 
-<b>Szene mit Ebenen exportieren:</b> *(Nur Rasterbildausgabe/GPU-Pathtracer-Renderer)*Exportiert die aktuelle Szene als [Szene mit Ebenen](../../working-with-3d-scenes/exporting-scenes/exporting-scenes.md), wobei alle Änderungen an der Originaldatei in separaten Szenen in einem nicht destruktiven Arbeitsablauf gespeichert werden. Dies ist nur für USD Dateiformate verfügbar.\
+<b>Szene mit Ebenen exportieren:</b> *(Nur Renderer für Rastereffekt-/GPU-Pfadverfolgung)*Exportiert die aktuelle Szene als [Szene mit Ebenen](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), wobei alle Änderungen an der Originaldatei in separaten Szenen in einem nicht destruktiven Arbeitsablauf gespeichert werden. Dies ist nur für USD Dateiformate verfügbar.\
 Verfügbare Formate sind: USDC, USD, USDA.
 
 <b>Tesselierte Geometrie exportieren:</b> *(Nur OpenGL-Renderer)* Exportiert die aktuelle Szene mit der Tessellation als Rohgeometrie (siehe Abschnitt &quot;Szene exportieren&quot;).
@@ -300,19 +300,19 @@ Das Menü &quot;Materials&quot; enthält eine Liste aller Materials, die einem M
 
 <b>Bearbeiten</b> - Einstellungen des aktuellen Materials im Eigenschaftenfenster bearbeiten.
 
-<b>Shaders-Liste</b> - Alle [Shaders](../../glossary/glossary.md), die für den aktuellen [3D-Renderer &#x200B;](../../interface/3d-view/3d-renderers/3d-renderers.md) verfügbar sind.
+<b>Shaders-Liste</b> - Alle [Shaders](../../learning-tutorials/essentials/glossary/glossary.md#s), die für den aktuellen [3D-Renderer &#x200B;](../../interface/3d-view/3d-renderers/3d-renderers.md) verfügbar sind.
 
 <b>Definition laden..: </b>(Nur OpenGL-Renderer) Ermöglicht das Laden eigener benutzerdefinierter [GLSLFX-Shader.](../../interface/3d-view/glslfx-shaders/glslfx-shaders.md) Der Shader wird der obigen Liste hinzugefügt.
 
-<b>Allgemeine Parameter zurücksetzen:</b> Setzt alle Parameter zurück, die für alle Shader gelten. Wenn Sie beispielsweise zwischen Rasterprogramm/GPU-Pathtracer und OpenGL-Renderer wechseln, werden mehrere Parameterwerte im [Adobe Standard Material](https://experienceleague.adobe.com/de/docs/substance-3d/general-knowledge/asm/adobe-standard-material) übertragen.
+<b>Allgemeine Parameter zurücksetzen:</b> Setzt alle Parameter zurück, die für alle Shader gelten. Wenn Sie beispielsweise zwischen Rasterprogramm/GPU-Pfadverfolgung und OpenGL-Renderern wechseln, werden mehrere Parameterwerte im [Adobe Standard Material](https://experienceleague.adobe.com/de/docs/substance-3d/general-knowledge/asm/adobe-standard-material) übertragen.
 
 <b>Umbenennen:</b> Ändern Sie die Beschriftung für dieses Material.
 
 <b>Material zurücksetzen:</b> Setzt alle Shader-Parameter auf ihre Standardwerte zurück. Wenn Texturen an einen der Sampler des Shader angeschlossen sind, werden sie getrennt.
 
-<b>Material auf Szene zurücksetzen: </b>*(nur Rasterbildner/GPU-Pathtracer-Renderer)* Setzt alle Eigenschaften für [überschriebene Materialien](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) auf ihre Originalwerte aus der Szene zurück, einschließlich der Originalwerte (falls vorhanden) der Texturen.
+<b>Material auf Szene zurücksetzen: </b>*(Nur Renderer für Renderer/GPU-Pfadverfolgung)* Setzt alle Eigenschaften für [überschriebene Material](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) auf ihre Originalwerte aus der Szene zurück, einschließlich der Originalwerte (falls vorhanden) der Texturen.
 
-<b>Hinzufügen: </b>Fügt der Liste ein neues Material hinzu. Er ist standardmäßig nicht verwendet und kann [&#x200B; mit einem Szene-Material &#x200B;](../../working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md) über den [Szene-Browser &#x200B;](../../interface/3d-view/scene-browser/scene-browser.md) verbunden sein.
+<b>Hinzufügen: </b>Fügt der Liste ein neues Material hinzu. Er ist standardmäßig nicht verwendet und kann [&#x200B; mit einem Szene-Material &#x200B;](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) über den [Szene-Browser &#x200B;](../../interface/3d-view/scene-browser/scene-browser.md) verbunden sein.
 
 +++
 
@@ -382,7 +382,7 @@ Mit dem Anzeigemenü können Sie Ansichtsmodi, Helfer und Informationen für die
 
 <b>Renderzeit:</b> Die Zeit zum Berechnen eines Beispiels für das gesamte Bild.
 
-<b>Samples:</b> Die Anzahl von Pixelproben, die für Akkumulations-Antialiasing (Rasterizer) oder Pfadverfolgung (GPU-Pathtracer) berechnet wurden.
+<b>Samples:</b> Die Anzahl von Pixelproben, die für das Akkumulations-Antialiasing (Rasterizer) oder die Pfadverfolgung (GPU-Pfadverfolgung) berechnet wurden.
 
 <b>Rückseiten-Ausblendung:</b> Wenn Sie diese Option deaktivieren, wird eine Fläche des Meshs von *beiden Seiten* angezeigt. Die Option funktioniert in Kombination mit Drahtgitter
 
@@ -477,7 +477,7 @@ Zeigt die Einstellungen des aktuellen Renderers im Dock [Eigenschaften](../prope
 
 <img src="3d-view.resources/3d-view-scene-toolbar-pathtracer.png" width="24" /> <b>Pathtracer aktivieren</b>
 
-Schaltet die Auswahl des [GPU-Pathtracer](3d-renderers/3d-renderers.md#gpu-pathtracer)-Renderers um.
+Schaltet die Auswahl des Renderers [GPU-Pfadverfolgung](3d-renderers/3d-renderers.md#gpu-path-tracer) um.
 
 <br>
 
@@ -489,7 +489,7 @@ Schaltet das Rendern von Echtzeitschatten im [Rasterizer](3d-renderers/3d-render
 
 <img src="3d-view.resources/3d-view-scene-toolbar-ground-plane.png" width="24" /> <b>Boden-Ebene aktivieren</b>
 
-Schaltet das Rendern der Boden-Ebene in den Renderern [Rasterizer](3d-renderers/3d-renderers.md#rasterizer) und [GPU-Pathtracer](3d-renderers/3d-renderers.md#gpu-pathtracer) um.
+Schaltet das Rendern der Boden-Ebene in den Renderern [Rasterizer](3d-renderers/3d-renderers.md#rasterizer) und [GPU-Pfadverfolgung](3d-renderers/3d-renderers.md#gpu-path-tracer) um.
 
 <br>
 
@@ -560,10 +560,10 @@ Mit der Symbolleiste <b>Anzeigen</b>, die sich standardmäßig am *unteren* des 
 <table style="margin-top: 32px; margin-bottom: 32px">
     <tr style="border: 0; vertical-align: top">
         <td style="border: 0">
-            <p>Sie können verschiedene <a href="../../glossary/glossary.md#aov">AOVs</a> mit der Schaltfläche <img src="./3d-view.resources/aov/aov-icon.png" alt="3D-Render-AOVs-Symbol" style="padding-left: 5px; padding-right: 5px" /> <b>3D-Rendering-AOVs</b> anzeigen.</p>
+            <p>Sie können verschiedene <a href="../../learning-tutorials/essentials/glossary/glossary.md#a">AOVs</a> mit der Schaltfläche <img src="./3d-view.resources/aov/aov-icon.png" alt="3D-Render-AOVs-Symbol" style="padding-left: 5px; padding-right: 5px" /> <b>3D-Rendering-AOVs</b> anzeigen.</p>
             <p>Mithilfe von AOVs können Sie Mesh- und Material-Informationen isoliert für fokussierte Arbeit und Debugging auswerten.</p>
             <p>Einige AOVs enthalten <i>HDR. Werte</i>, die im Viewport auf 1 (reinweiß) oder 0 (rein schwarz) festgelegt sind.<br>Um den gesamten Wertebereich zu überprüfen, können Sie ein 3D-Rendering des AOV in ein Bilddateiformat exportieren, das HDR unterstützt, z. B. <code>.exr</code>.<br>Verwenden Sie die Menüoption <code>Camera > Save render...</code>, um den aktuellen AOV zu exportieren.</p>
-            <p><i>Hinweis:</i> AOVs sind nur verfügbar, wenn der Rasterbildmodus und der GPU-Pathtracer <a href="./3d-renderers/3d-renderers.md">3D-Renderer verwendet werden</a>.</p>
+            <p><i>Hinweis:</i> AOVs sind nur verfügbar, wenn die Rastern- und GPU-Pfadverfolgung <a href="./3d-renderers/3d-renderers.md">3D-Renderer</a> verwendet werden.</p>
         </td>
         <td style="width: 33%; border: 0">
             <img src="3d-view.resources/aov/aov-composited.jpg" alt="3D-Rendering AOVs kombiniert" />

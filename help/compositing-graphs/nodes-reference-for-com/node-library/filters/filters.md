@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/filters.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Greifen Sie in Substance 3D Designer auf Filterknoten zu, um Effekte, Korrekturen, transformieren und Verarbeitungsvorgänge auf Texturen anzuwenden.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Filters
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Filter
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 6c55ac0f1f6da5bc5683a34a4eca174f978eac64
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 26b8fdac084dab153d72a29e520f7ede751ddfd3
 workflow-type: tm+mt
-source-wordcount: '185'
+source-wordcount: '169'
 ht-degree: 1%
-
 ---
-
 
 # Filter
 
@@ -34,13 +32,15 @@ Filter sind eine der am häufigsten verwendeten Hauptkategorien. Außer der Kate
   Erweiterte Kanalmischknoten.
 * [Effekte](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/effects/effects.md)\
   Texturierungsorientierte Bildeffekte sowie Effekte vom Typ &quot;Ebenenstil&quot;.
-* [Normale Karte](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-map.md)\
+* [Normalen-Map](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/normal-map/normal-map.md)\
   Normalen-Map-spezifische Operationen.
-* [Kacheln](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/tiling/tiling.md)\
+* [Kachelung](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/tiling/tiling.md)\
   Nodes mit Schwerpunkt auf der Korrektur und Verbesserung der Kachelung.
 * [Transformieren](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/transforms.md)\
   Erweiterte (mathematische) 2D-Raum-Transformationsvorgänge.
 
->[!NOTE]
->
-> Eine Projektdatei, die eine einfache Einrichtung für einen *benutzerdefinierten*-Filter zeigt, ist im Abschnitt [Beispiele für Substance-Kompositionsgrafiken](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) dieser Dokumentation verfügbar.
+## Beispielprojekt für benutzerdefinierte Filter
+
+<table style="border: 0">
+{{sample-filters}}
+</table>

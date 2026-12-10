@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/paths-warp.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Verwenden Sie den Knoten "Pfadverkrümmung", um Texturen entlang Pfadkurven zu verkrümmen, um gekrümmte und organische Muster zu erstellen.
 helpx_creative_field: ""
 helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths Warp
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Pfadverkrümmung
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: f9ae596767e754b5c0f62ed6bdb6f16dd33bb799
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '215'
 ht-degree: 2%
-
 ---
-
 
 # Pfadverkrümmung
 
@@ -62,8 +60,8 @@ Verformen Sie die Eingabepfade entsprechend der <b>Verlaufseingabe</b>. (Derselb
 
 |  |  |
 |:---|:---|
-| <b>Intensität</b> <i>Gleitend</i> | Der Parameter <b>Intensität</b> legt die Intensität der Verformung fest. |
-| <b>Anzahl der Schritte</b> <i>Integer</i> | Verwenden Sie einen höheren Wert, um die Eingabepfade in mehreren kleinen Schritten zu verkrümmen.<br>Dies kann verhindern, dass sich der Pfad selbst kreuzt, insbesondere wenn hohe <b>Intensitätswerte</b> verwendet werden. |
+| <b>Intensität</b> <i>Fließkommazahl</i> | Der Parameter <b>Intensität</b> legt die Intensität der Verformung fest. |
+| <b>Anzahl der Schritte</b> <i>Ganzzahl</i> | Verwenden Sie einen höheren Wert, um die Eingabepfade in mehreren kleinen Schritten zu verkrümmen.<br>Dies kann verhindern, dass sich der Pfad selbst kreuzt, insbesondere wenn hohe <b>Intensitätswerte</b> verwendet werden. |
 
 ## Beispiele
 

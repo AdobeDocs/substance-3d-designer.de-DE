@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/technical-issues/application-does-not-start.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Beheben Sie Probleme, die den Start von Substance 3D Designer verhindern, und finden Sie Lösungen zum Starten der Anwendung.
 helpx_creative_field: ""
 helpx_description: Designer > Technical issues > Application does not start
@@ -8,25 +8,23 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Anwendung kann nicht gestartet werden
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 734525cdd187aac666168f8a9e1f9e49f3dad03e
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 4ca3aaa4c93c8923641a521ebb09d596e59a7b7c
 workflow-type: tm+mt
 source-wordcount: '828'
 ht-degree: 1%
-
 ---
-
 
 # Anwendung kann nicht gestartet werden
 
 Auf dieser Seite werden häufige Ursachen aufgeführt, warum Substance 3D Designer nicht ordnungsgemäß gestartet wurde, und es werden für jeden Benutzer Fehlerbehebungsschritte angezeigt, die nach Betriebssystem gruppiert sind:
 
-[Designer 15.0 und höher](#version-15-0)
+[Designer 15.0 und höher](#designer-150-and-higher)
 
-[Windows 10/11](#windows-10-11)
+[Windows 10/11](#windows-1011)
 
-[Windows 7/8/8.1](#windows-7-8)
+[Windows 7/8/8.1](#windows-7881)
 
 [Linux](#linux)
 
@@ -61,7 +59,7 @@ Sie können versuchen, die Bibliothek durch eine *aktualisierte Version* zu erse
 >
 > Nicht unterstützte Konfigurationen
 > 
-> Windows 10 wird nicht unterstützt. Weitere Informationen finden Sie auf der Seite [Systemanforderungen](../../getting-started/system-requirements/system-requirements.md).
+> Windows 10 wird nicht unterstützt. Weitere Informationen finden Sie auf der Seite [Systemanforderungen](../../before-you-start/system-requirements/system-requirements.md).
 > 
 > Versionen von Designer, deren Wartungszeitraum bereits abgelaufen ist, werden nicht unterstützt. Diese Versionen werden möglicherweise nicht mehr zuverlässig ausgeführt, wenn wesentliche Änderungen am System vorgenommen werden, z. B. Betriebssystem-Upgrades.
 
@@ -82,13 +80,13 @@ Wenn ein Upgrade auf Windows 10 nicht möglich ist, *aktualisieren Sie* Ihre Ins
 >
 > Nicht unterstützte Konfigurationen
 > 
-> Hinweis: Windows 7, Windows 8 und Windows 8.1 werden *nicht offiziell unterstützt*. Weitere Informationen finden Sie auf der Seite [Systemanforderungen](../../getting-started/system-requirements/system-requirements.md).
+> Hinweis: Windows 7, Windows 8 und Windows 8.1 werden *nicht offiziell unterstützt*. Weitere Informationen finden Sie auf der Seite [Systemanforderungen](../../before-you-start/system-requirements/system-requirements.md).
 
 ## Linux
 
 <b>![(Fehler)](application-does-not-start.resources/error.svg) Problem</b>
 
-Absturz beim Schließen des Startbildschirms und Anzeigen des Hauptfensters.
+Absturz beim Schließen des Startbildschirms und beim Anzeigen des Hauptfensters.
 
 <b>![(tick)](application-does-not-start.resources/check.svg) Empfohlene Schritte</b>
 
@@ -125,7 +123,7 @@ Die Steam-Edition von Designer kann nicht gestartet werden und gibt keine Fehler
 
 Sie können Fehlermeldungen erhalten, indem Sie stattdessen die Steam-Anwendung protokollieren.
 
-Wie empfohlen [hier](https://github.com/ValveSoftware/steam-for-linux/issues/7114#issuecomment-629634260), schließen Sie Steam vollständig und führen Sie dann den folgenden Befehl von einem Terminal aus (oder erstellen Sie eine Verknüpfung für diesen Befehl):
+Schließen Sie Steam wie empfohlen [hier](https://github.com/ValveSoftware/steam-for-linux/issues/7114#issuecomment-629634260) vollständig, und führen Sie dann den folgenden Befehl von einem Terminal aus (oder erstellen Sie einen Tastaturbefehl für diesen Befehl):
 
 ```
 steam 2>&1 | tee /path/to/logfile
@@ -210,4 +208,4 @@ Beachten Sie, dass `progl` möglicherweise instabil ist. Dies sollte daher als *
 
 >[!WARNING]
 >
-> Beachten Sie, dass archbasierte Distributionen von Linux *nicht unterstützt werden*. Weitere Informationen finden Sie auf der Seite [Systemanforderungen](../../getting-started/system-requirements/system-requirements.md).
+> Beachten Sie, dass archbasierte Distributionen von Linux *nicht unterstützt werden*. Weitere Informationen finden Sie auf der Seite [Systemanforderungen](../../before-you-start/system-requirements/system-requirements.md).

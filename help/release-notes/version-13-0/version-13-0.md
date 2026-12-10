@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Version 13.0
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: c430e734c4e1174e6e2be3d59d2eca894de84264
 workflow-type: tm+mt
 source-wordcount: '1671'
 ht-degree: 2%
@@ -35,7 +35,7 @@ Diese Version 13.0 bringt eine Menge neuer Inhalte. Sie finden hauptsächlich zw
 * [Spline-Werkzeuge](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-tools.md) sind eine Knotensammlung zum Generieren und Anpassen von Splines sowie zum Zuordnen, Verteilen oder Verformen von Bildern.
 * [Pfadwerkzeuge](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-tools.md) sind eine weitere Gruppe von Knoten, die in Form einer Liste von Segmenten Konturen aus einer Maske extrahiert und dann bearbeitet und verbessert werden.
 
-All diese Nodes bieten eine Menge Möglichkeiten und sie werden sicherlich eine Menge kreativer Anwendungen haben. Lesen Sie den Abschnitt über [das Arbeiten mit Pfaden und Spline-Werkzeugen](../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md), um sich einen Überblick über die wichtigen Konzepte zu verschaffen, die Sie verstehen müssen, um sich mit diesem Toolset vertraut zu machen.
+All diese Nodes bieten eine Menge Möglichkeiten und sie werden sicherlich eine Menge kreativer Anwendungen haben. Lesen Sie den Abschnitt über [das Arbeiten mit Pfaden und Spline-Werkzeugen](../../learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md), um sich einen Überblick über die wichtigen Konzepte zu verschaffen, die Sie verstehen müssen, um sich mit diesem Toolset vertraut zu machen.
 
 ![Material mit Splines](version-13-0.resources/Splines.png "Material mit Splines")
 

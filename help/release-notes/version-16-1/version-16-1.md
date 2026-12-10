@@ -1,10 +1,9 @@
 ---
-hold: true
 title: Version 16.1
 description: Lesen Sie die Versionshinweise für Substance 3D Designer 16.1, um mehr über neue Funktionen, Verbesserungen und Fehlerbehebungen zu erfahren.
-source-git-commit: 2edba2729962f6fcca089e1657a65f15931c4e51
+source-git-commit: c388146ea8751b2e33126d66a0a7c9543103de0b
 workflow-type: tm+mt
-source-wordcount: '1724'
+source-wordcount: '1737'
 ht-degree: 0%
 ---
 
@@ -12,7 +11,7 @@ ht-degree: 0%
 
 Diese Version 16.1 bietet ein brandneues Graf-Design für bessere Lesbarkeit, einen nativen MaterialX-Export für die Verwendung Ihrer Materialien in jeder kompatiblen Pipeline und den Import von Illustrator-Dateien zur Wiederverwendung Ihrer Vektorgrafiken direkt in Ihren Grafen. Außerdem werden neue Größenänderungsoptionen für Bitmaps eingeführt.
 
-*Freigabedatum: 20. November*
+*Freigabedatum: 8. Dezember 2026*
 
 <img src="./version-16-1.resources/version-16-1-banner.png" alt="Banner für Substance 3D Designer Version 16.1" style="margin-top: 32px; margin-bottom: 32px">
 
@@ -185,7 +184,7 @@ Graf-Symbole werden jetzt mit unseren neuen internen [3D-Renderern](../../interf
 
 ### 16.1.0
 
-*(veröffentlicht am 20. November)*
+*(veröffentlicht am 8. Dezember 2026)*
 
 ### Hinzugefügt
 
@@ -194,6 +193,7 @@ Graf-Symbole werden jetzt mit unseren neuen internen [3D-Renderern](../../interf
 * [3D-Ansicht] Umbenennen von &quot;GPU-Pathtracer&quot; in &quot;GPU-Pfadverfolgung&quot;
 * [Bitmap] Hinzufügen von Größenänderungsoptionen zum Bitmap-Knoten (Größenänderungsmodus, Ausrichtung, Auffüllungsfarbe)
 * [Bitmap] Bitmap-Knotenparameter aktualisieren, Beschreibungen
+* [Engine] Update auf Version 9.7.0
 * [Exportieren] Exportieren von Substance-Grafen als MaterialX
 * [Exportieren] Ausblenden des Farbraum-Kombinationsfelds
 * [Exportieren] Registerkarte &quot;Stapel&quot; in &quot;Stapel-Texturen&quot; umbenennen
@@ -223,7 +223,7 @@ Graf-Symbole werden jetzt mit unseren neuen internen [3D-Renderern](../../interf
 * [Eigenschaften] Generieren von Graf-Symbolen mit dem neuen 3D-Ansicht-Renderer
 * [Eigenschaften] Benennen Sie das Farbraumattribut &quot;NormalXYZ&quot; in &quot;DirectX/OpenGL&quot; um
 * [Suche] Die Suchwerkzeuge immer im Graf sichtbar machen
-* [SVG] Vokabular für kosmetische Konstruktion hinzufügen und Form- und Pfadmodifizierer umgestalten
+* [SVG] Cursor-Feedback für das Transformations-Gizmo
 * [SVG] Verbesserter Pfadgenerator
 * [SVG] Verbesserter Formgenerator
 * [SVG] Vollständige Unterstützung für das Sperren des Seitenverhältnisses der Formen
@@ -252,6 +252,7 @@ Graf-Symbole werden jetzt mit unseren neuen internen [3D-Renderern](../../interf
 * [Importieren] Miniaturansichten werden im Dialogfeld &quot;Bilder auswählen&quot; nicht zentriert (nur macOS)
 * [Library] Zufälliger Absturz, wenn Graf-Miniaturansichten berechnet werden
 * [PSD] Dateien mit der Erweiterung .PSD (Großbuchstaben) werden nicht als .psd importiert
+* [Ressourcen] Das Verknüpfen eines Pakets als Ressource verknüpft auch dessen Inhalt.
 * [Suche] Beheben von Fuzzy-Suchproblemen
 * [SVG] Die Vorschau für Form- und Pfadzeichnungen ignoriert die aktuellen Flächen- und Konturfarben
 * [UI] Dialogfeld &quot;Plug-in-Manager&quot; hat keine Titelleiste und kann nicht verschoben werden (nur macOS)

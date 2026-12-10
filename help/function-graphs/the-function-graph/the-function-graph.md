@@ -1,32 +1,30 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/function-graphs/the-function-graph.html"
-breadcrumb-title: ''
-description: Erfahren Sie mehr über das Substance von Funktionsdiagrammen in Designer zum Erstellen benutzerdefinierter Funktionen und wiederverwendbarer Knotennetzwerke.
+breadcrumb-title: ""
+description: Erfahren Sie mehr über das Substance von Grafen in Designer zum Erstellen benutzerdefinierter Funktionen und wiederverwendbarer Knotennetzwerke.
 helpx_creative_field: ""
 helpx_description: Designer > Substance function graphs > The Substance function graph
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
-title: Das Funktionsdiagramm von Substance
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 81c39001686736d41614fd59247d53e6d8438def
+title: Der Substance-Funktions-Graf
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: 5dace66171739a8e00f6272f2698c3e293365bb1
 workflow-type: tm+mt
 source-wordcount: '395'
 ht-degree: 0%
-
 ---
 
+# Ähnlichkeiten mit einem Substance-Graf
 
-# Ähnlichkeiten mit einem Substance-Diagramm
+Auf den ersten Blick ähnelt der Substance-Funktions-Graf einem Substance-Graf und der Arbeitsablauf ist fast der gleiche.
 
-Auf den ersten Blick ähnelt das Substance-Funktionsdiagramm einem Substance-Diagramm und der Arbeitsablauf ist fast der gleiche.
-
-![Substance-Funktionsgraph](the-function-graph.resources/image2015-12-18-11-29-28.png "Substance-Funktionsgraph")
+![Substance, Funktion Graf](the-function-graph.resources/image2015-12-18-11-29-28.png "Substance, Funktion Graf")
 
 ## Navigation ist ähnlich
 
-Im Substance-Funktionsdiagramm können Sie Ihre Knoten genauso wie in einem Substance-Diagramm erstellen und organisieren.
+Im Substance-Funktionsknoten können Sie Ihre Graf genauso wie in einem Substance-Graf erstellen und organisieren.
 
 können Sie auf dieselbe Weise auf die Knoten zugreifen:
 
@@ -36,75 +34,52 @@ können Sie auf dieselbe Weise auf die Knoten zugreifen:
 
 ### Workflow ist ähnlich
 
-Wie in der Substance-Grafik werden Sie Ihre Funktion aufbauen, indem Sie eine Reihe von Knoten verketten, die jeweils das Ergebnis verwenden, das von der/den vorherigen(n) generiert wurde.
+Wie im Substance-Graf werden Sie Ihre Funktion aufbauen, indem Sie eine Reihe von Knoten verketten, die jeweils das Ergebnis verwenden, das von der/den vorherigen(n) generiert wurde.
 
-Die Ausgabe definiert entweder den Wert eines Parameters oder die Ausgabe des Pixelprozessorknotens.
+Die Ausgabe definiert entweder den Wert eines Pixelprozessors oder die Ausgabe des Parameterknotens.
 
-## Unterschiede bei einem Substance-Diagramm
-
-<table>
-<tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+## Unterschiede bei einem Substance-Graf
 
 ### Die Knoten
 
-Die verfügbaren Knoten im Funktionsdiagramm von Substance unterscheiden sich vollständig von denen, die in einem Substance-Diagramm auftreten würden.
-
-</td>
-<td width="25.00%" style="border: 0;" valign="top">
-
-![Substance-Funktionsdiagrammknotenliste &#x200B;](the-function-graph.resources/image2015-12-18-13-46-55.png "Substance-Funktionsdiagrammknotenliste ")
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
+Die im Substance-Funktionsknoten verfügbaren Graf unterscheiden sich vollständig von denen, die in einem Substance-Graf auftreten würden. Sie können sich den Katalog [hier](../nodes-reference-for-fun/nodes-reference-for-function-graphs.md) ansehen.
 
 ### Die Ausgabe
 
-Im Gegensatz zu Substance-Graphen kann eine Funktion nur einen Ausgang haben.
+Im Gegensatz zu Substance-Grafen kann eine Funktion nur einen Ausgang haben.
 
 Beachten Sie außerdem, dass es keinen bestimmten Ausgabeknoten gibt, an den Sie das Endergebnis anschließen können. Stattdessen können Sie die Ausgabe direkt als Ausgabe markieren. Dabei handelt es sich um den Knoten, der das erwartete Ergebnis generiert:
 
-</td>
-<td style="border: 0;" valign="top">
+Ausgabeknoten der ![Substance-Funktion Graf](the-function-graph.resources/image2015-12-18-13-49-43.png "Ausgabeknoten der Substance-Funktion Graf"){width="80%" align="center" zoomable="yes"}
 
-Ausgabeknoten des ![Substance-Funktionsdiagramms](the-function-graph.resources/image2015-12-18-13-49-43.png "Ausgabeknoten des Substance-Funktionsdiagramms")
-
-</td>
-</tr>
-</table>
 
 #### Wie wird der Ausgabeknoten definiert?
 
 Klicken Sie zum Definieren der Ausgabe einfach mit der rechten Maustaste auf den Knoten, der die erwartete Ausgabe generiert, und klicken Sie auf *Als Ausgabeknoten festlegen:*
 
-![Ausgabeknoten definieren](the-function-graph.resources/setoutputnode.gif "Ausgabeknoten definieren")
+![Ausgabeknoten definieren](the-function-graph.resources/setoutputnode.gif "Ausgabeknoten definieren"){width="80%" align="center" zoomable="yes"}
 
 >[!WARNING]
 >
-> <b>Erneutes Überprüfen des generierten Ergebnistyps </b>
+> **Erneutes Überprüfen des generierten Ergebnistyps**
 > 
 > Wenn Sie bemerken, dass *Als Ausgabeknoten* festgelegt ausgegraut ist, bedeutet dies, dass der vom Knoten generierte Wert sich von dem vom Parameter oder vom Pixelprozessor erwarteten Wert unterscheidet.
 
-<table>
+<table border="0">
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
-Wie beim Substance von Graphen können Sie Funktionen importieren, die in einem anderen Graphen erstellt wurden. Sie können das Referenzdiagramm öffnen, indem Sie mit der rechten Maustaste darauf klicken und &quot;Referenz öffnen&quot; wählen:
+Wie bei Substance-Grafen können Sie Funktionen importieren, die in einem anderen Graf erstellt wurden. Sie können den Referenz-Graf öffnen, indem Sie mit der rechten Maustaste darauf klicken und &quot;Referenz öffnen&quot; auswählen:
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
-![Öffnen des referenzierten Substance-Funktionsdiagramms](the-function-graph.resources/image2017-6-27-10-44-55.png "Öffnen des referenzierten Substance-Funktionsdiagramms")
+![Graf der referenzierten Substance-Funktion öffnen](the-function-graph.resources/image2017-6-27-10-44-55.png "Graf der referenzierten Substance-Funktion öffnen"){zoomable="yes"}
 
 </td>
 </tr>
 </table>
 
-Wenn Sie ein SBS mit mehreren Funktionen haben, können Sie es direkt in ein Substance-Funktionsdiagramm ziehen und ablegen und in der angezeigten Liste die Funktion auswählen, die Sie importieren möchten:
+Wenn Sie ein SBS mit mehreren Funktionen haben, können Sie es direkt in einen Substance-Funktionsmodus ziehen und ablegen und in der angezeigten Liste die Graf auswählen, die Sie importieren möchten:
 
-![Substance-Funktionsdiagramm aus Paket ablegen](the-function-graph.resources/sbsdrag.gif "Substance-Funktionsdiagramm aus Paket ablegen")
+![Substance-Funktion-Graf aus Paket löschen](the-function-graph.resources/sbsdrag.gif "Substance-Funktion-Graf aus Paket löschen"){width="80%" align="center" zoomable="yes"}

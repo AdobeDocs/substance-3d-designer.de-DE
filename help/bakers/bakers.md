@@ -1,6 +1,6 @@
 ---
 helpx_url: "https://helpx.adobe.com/de/substance-3d-designer/bakers.html"
-breadcrumb-title: ''
+breadcrumb-title: ""
 description: Erfahren Sie, wie Sie mit Substance 3D Designer Baker Mesh-basierte Informationen in Textur-Dateien berechnen können.
 helpx_creative_field: ""
 helpx_description: Designer > Bakers
@@ -8,15 +8,13 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Baker
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 583588c4e12e3d0857c2b16200945e36ea523151
+user-guide-description: ""
+user-guide-title: ""
+source-git-commit: d570940b578528008f7924aa66dc339fb468e76a
 workflow-type: tm+mt
 source-wordcount: '597'
 ht-degree: 0%
-
 ---
-
 
 # Baker
 
@@ -28,12 +26,12 @@ Baking bezieht sich auf die Aktion **Übertragen von Mesh-basierten Informatione
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
-Auf das Baking führend Fenster kann über die Meshdatei im Fenster [Explorer](../interface/the-explorer-window/the-explorer-window.md) zugegriffen werden. Klicken Sie mit der rechten Maustaste auf den Namen des Meshs, und wählen Sie &quot;**Modellinformationen Baking geführt**&quot; aus, um das Baking führend Fenster zu öffnen.
+Auf das Fenster &quot;Baking&quot; kann über die Meshdatei im Fenster &quot;[Explorer](../interface/the-explorer-window/the-explorer-window.md)&quot; zugegriffen werden. Klicken Sie mit der rechten Maustaste auf den Namen des Meshs, und wählen Sie &quot;**Baking Model Information**&quot; aus, um das Fenster &quot;Baking&quot; zu öffnen.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 Option ![&#x200B; &#39;Baking-Modus-Informationen&#39; im Kontextmenü der 3D-Szene-Ressource](bakers.resources/sd-mesh-right-click.png " &#39;Baking-Modus-Informationen&#39; im Kontextmenü der 3D-Szene-Ressource")
 
@@ -45,7 +43,7 @@ Option ![&#x200B; &#39;Baking-Modus-Informationen&#39; im Kontextmenü der 3D-Sz
 
 ## Überblick
 
-Das Baking führend Fenster von ist in mehrere Bedienfelder unterteilt, die im Folgenden beschrieben werden.
+Das Baking-Fenster von ist in mehrere Bedienfelder unterteilt, die im Folgenden beschrieben werden.
 
 <table>
 <tr style="border: 0;">
@@ -53,9 +51,9 @@ Das Baking führend Fenster von ist in mehrere Bedienfelder unterteilt, die im F
 
 ### Zu Baking führend Elemente
 
-Dieses Bedienfeld steuert, welcher Teil des Low-Poly-Meshs für den Baking führ verwendet wird.
+Dieses Bedienfeld steuert, welcher Teil des Meshs mit wenig Poly für das Baking verwendet wird.
 
-Es listet die Geometrie auf, die in der Meshdatei mit niedriger Poly zu finden ist. Standardmäßig basiert die Liste auf den einzelnen Materialien, die in der Datei gefunden wurden, kann jedoch bei Bedarf auf Unter-Mesh umgestellt werden. Sie können Elemente deaktivieren, die beim Baking führ ignoriert werden sollen.
+Es listet die Geometrie auf, die in der Meshdatei mit niedriger Poly zu finden ist. Standardmäßig basiert die Liste auf den einzelnen Materialien, die in der Datei gefunden wurden, kann jedoch bei Bedarf auf Unter-Mesh umgestellt werden. Sie können Elemente deaktivieren, die beim Baking ignoriert werden sollen.
 
 </td>
 <td style="border: 0;" valign="top">

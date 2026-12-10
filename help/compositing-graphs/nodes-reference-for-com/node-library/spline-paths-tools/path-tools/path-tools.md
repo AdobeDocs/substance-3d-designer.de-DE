@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Pfadwerkzeuge
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 7226507e2d8cca84ec61fb479e77ad998e3d27d9
 workflow-type: tm+mt
 source-wordcount: '135'
 ht-degree: 1%
@@ -26,7 +26,7 @@ Sehen Sie sich dieses Tutorial an, um gleich loszulegen:
 
 >[!TIP]
 >
-> Es wird empfohlen, [mit Pfad und Spline-Werkzeugen](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md) zu arbeiten, um die Toolset optimal zu nutzen.
+> Es wird empfohlen, [mit Pfad und Spline-Werkzeugen](../../../../../learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md) zu arbeiten, um die Toolset optimal zu nutzen.
 > 
 > Für fortgeschrittene Benutzer wird in der [Paths Format Specification](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-format-spe/paths-format-specifications.md) erläutert, wie die Daten von Pfaden in Farbbildern codiert werden, und es werden Tipps zum direkten Bearbeiten dieser Daten bereitgestellt.
 
@@ -40,7 +40,7 @@ Sehen Sie sich dieses Tutorial an, um gleich loszulegen:
 
 [Pfade-Polygon](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)
 
-[Vorschau von Pfaden](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
+[Pfadvorschau](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
 
 [Pfadverkrümmung](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md)
 
