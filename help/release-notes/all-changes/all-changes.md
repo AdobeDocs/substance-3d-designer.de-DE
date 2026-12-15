@@ -10,15 +10,35 @@ helpx_tags: ""
 title: Alle Änderungen
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 16afd1130a180f5332750922621e8efa87981a4e
+source-git-commit: 8bbaab9bd3f9f1e38e695dca991e5eba9837041c
 workflow-type: tm+mt
-source-wordcount: '32856'
+source-wordcount: '32988'
 ht-degree: 0%
 ---
 
 # Alle Änderungen
 
 ## Version 16
+
+### 16.1.1
+
+*(Release 15. Dezember 2026)*
+
+**Hinzugefügt:**
+
+* [Engine] Update Substance Engine auf Version 9.8.0
+* [Exportieren]&#x200B;[MaterialX] Reduzieren Sie die exportierte Graf-Struktur, um die Bearbeitung in Drittanbieteranwendungen zu vereinfachen.
+
+**Fest:**
+
+* [3D-Ansicht]&#x200B;[MacOS] Speicherverlust beim Aktualisieren von Texturen mit dem Rasterprogramm oder dem GPU-Pfadverfolgung
+* [Export]&#x200B;[MaterialX] Ausgabe der Height-Skalierung fehlt im Graf des exportierten Versatzes
+* [Export]&#x200B;[MaterialX] Normalen-Map-Nodes verwenden einen falschen Eingabetyp
+* [Library] Illustrator-Zeichenflächen werden nur angezeigt, nachdem die Quelldatei in ein Paket importiert wurde
+* [Library] Miniaturansichten werden für Dateinamen, die bestimmte nicht-kanonische Unicode-Zeichen enthalten, nicht aktualisiert
+* [Eigenschaften] Aufeinander folgende Änderungen an Enumerationsparametern für Grapheninstanzen werden nicht einzeln im Rückgängig-Verlauf aufgezeichnet
+* [Ressourcen] Photoshop-Dateien mit Sonderzeichen im Dateinamen können nicht importiert werden
+* [Ressourcen] Illustrator-Dateien mit Sonderzeichen im Dateinamen können nicht importiert werden
 
 ### 16.1.0
 

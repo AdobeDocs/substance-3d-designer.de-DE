@@ -1,9 +1,9 @@
 ---
 title: Zu MaterialX exportieren
 description: Designer > Substance-Compositing-Graf > Nach MaterialX exportieren
-source-git-commit: 9df21860b983579a237f73a2de3cf3cec43f02e5
+source-git-commit: 6f3e9950e0e1c167d959d40cd07d9994c03c0f8a
 workflow-type: tm+mt
-source-wordcount: '1243'
+source-wordcount: '1372'
 ht-degree: 1%
 ---
 
@@ -164,30 +164,39 @@ Für RAW-Werte (z. B. von einem [Constant](../nodes-reference-for-com/node-libra
 
 Designer verwendet MaterialX **Version 1.38**.
 
-Das Material wird mithilfe eines Materials &quot;`surfacematerial`&quot; mit einer Oberfläche &quot;`surfaceshader`&quot; als Eingabe definiert.\
-Dieser Shader verfügt über eine dedizierte `SurfaceGraph` als Eingabe, die die exportierten Ausgaben enthält.
+Das Material ist in der Verzweigung &quot;`surfaceshader`&quot; eines `surfacematerial`-Stammelements definiert.
+
+Diese Verzweigung verwendet einen `SurfaceShader_ND_open_pbr_surface_surfaceshader`-Knoten zum Beschreiben eines OpenPBR-Materials.\
+Versatz ist in einer dedizierten `displacementshader`-Verzweigung desselben `surfacematerial`-Stammelements definiert, [siehe unten](#displacement).
+
++++ Surface Material Root-Beispiel
+
+```
+<surfacematerial name="Material" type="material">
+  <input name="surfaceshader" type="surfaceshader" nodename="SurfaceShader_ND_open_pbr_surface_surfaceshader" />
+  <input name="displacementshader" type="displacementshader" nodename="geometry_height_displacement" />
+</surfacematerial>
+```
+
++++
 
 ### Texturen und Werte
 
-Für jede Graphausgabe wird ein `input` zu `surfaceshader` hinzugefügt und entsprechend der Material-Eigenschaft eingegeben.
+Die Ausgänge des Grafen sind entsprechend ihrer [Verwendung](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md#attributes) mit den Eingängen dieses Knotens verbunden. (Die Liste der Zuordnung zwischen Benutzern und OpenPBR-Material-Eigenschaften finden Sie auf [dieser Seite](../../interface/3d-view/material-properties/material-properties.md#openpbr).)
 
 Wenn die Graphausgabe mit einer *Textur* versehen ist, ist diese Eingabe mit einem `UsdUVTexture`-Knoten in einem `SurfaceShader_ND_open_pbr_surface_surfaceshader`-Untergraph verbunden, der auf diese Textur verweist.
 
 +++ Beispiel für die Eingabe von Texturen
 
 ```
-<open_pbr_surface name="Surface" type="surfaceshader">
-    <input name="base_color" type="color3" output="base_color_rgb" nodegraph="SurfaceShader_ND_open_pbr_surface_surfaceshader" />
+<open_pbr_surface name="SurfaceShader_ND_open_pbr_surface_surfaceshader" type="surfaceshader" nodedef="ND_open_pbr_surface_surfaceshader">
+  <input name="base_color" type="color3" output="rgb" nodename="base_color_ImageTexture" />
+  <input name="base_metalness" type="float" output="r" nodename="base_metalness_ImageTexture" />
+  <input name="geometry_coat_tangent" type="vector3" nodename="geometry_coat_tangent_tangentmap" />
+  <input name="geometry_normal" type="vector3" nodename="geometry_normal_normalmap" />
+  <input name="geometry_tangent" type="vector3" nodename="geometry_tangent_tangentmap" />
+  <input name="specular_roughness" type="float" output="r" nodename="specular_roughness_ImageTexture" />
 </open_pbr_surface>
-<nodegraph name="SurfaceShader_ND_open_pbr_surface_surfaceshader">
-<UsdUVTexture name="base_color_ImageTexture" type="multioutput" nodedef="ND_UsdUVTexture_23">
-    <input name="file" type="filename" value="openpbr_coat/baseColor.png" />
-    <input name="st" type="vector2" nodename="base_color_PrimvarReader" />
-</UsdUVTexture>
-<geompropvalue name="base_color_PrimvarReader" type="vector2" nodedef="ND_geompropvalue_vector2">
-    <input name="geomprop" type="string" value="st" />
-</geompropvalue>
-<output name="base_color_rgb" type="color3" output="rgb" nodename="base_color_ImageTexture" />
 ```
 
 +++
@@ -197,8 +206,9 @@ Wenn die Graphausgabe mit einem *Raw-Wert* versehen ist, wird diese Eingabe dire
 +++ Beispiel für die Werteingabe
 
 ```
-<open_pbr_surface name="Surface" type="surfaceshader">
-    <input name="base_metalness" type="float" value="0.65" />
+<open_pbr_surface name="SurfaceShader_ND_open_pbr_surface_surfaceshader" type="surfaceshader" nodedef="ND_open_pbr_surface_surfaceshader">
+  <input name="base_metalness" type="float" value="0.65" />
+  <input name="geometry_coat_normal" type="vector3" value="0.5, 0.5, 1" />
 </open_pbr_surface>
 ```
 
@@ -206,41 +216,50 @@ Wenn die Graphausgabe mit einem *Raw-Wert* versehen ist, wird diese Eingabe dire
 
 ### Verschiebung
 
-Wenn ein Graf eine Ausgabe mit der `height`-Verwendung hat und sein Wert eine *Textur* ist, verfügt das `surfacematerial`-Material über eine zusätzliche `displacementshader`-Eingabe für &quot;Geometrie&quot;.\
-Dieser Shader verfügt über eine dedizierte `DisplacementGraph`-Eingabe, die die exportierten Ausgaben mit der `height`-Verwendung enthält.
+Wenn ein Graf eine Ausgabe mit der `height`-Verwendung hat und sein Wert eine *Textur* ist, verwendet das `surfacematerial`-Material seine `displacementshader`-Eingabe zur Beschreibung des Versatzes.
 
-+++ DisplacementGraph-Beispiel
+Dieser Eingang ist mit einem `geometry_height_displacement`-Knoten verbunden (Definition: `ND_displacement_float`), der die Graf **Height** (Verwendung:`height`) und **Height-Skalierung** (Verwendung: `heightScale`).
+Diese Ausgänge sind mit den Eingängen `displacement` und `scale` des Knotens verbunden.
+
++++ Beispiel für Versatz-Eingänge
 
 ```
-  <displacement name="Geometry" type="displacementshader" nodedef="ND_displacement_float">
-    <input name="displacement" type="float" output="displacement_out" nodegraph="DisplacementGraph" />
-  </displacement>
-  <nodegraph name="DisplacementGraph">
-    <subtract name="geometry_height_subtract" type="float" nodedef="ND_subtract_float">
-      <input name="in2" type="float" value="0.5" />
-      <input name="in1" type="float" output="r" nodename="geometry_height_ImageTexture" />
-    </subtract>
-    <UsdUVTexture name="geometry_height_ImageTexture" type="multioutput" nodedef="ND_UsdUVTexture_23">
-      <input name="file" type="filename" value="openpbr_coat/height.png" />
-      <input name="st" type="vector2" nodename="geometry_height_Place2d" />
-    </UsdUVTexture>
-    <place2d name="geometry_height_Place2d" type="vector2" nodedef="ND_place2d_vector2">
-      <input name="offset" type="vector2" value="0, 0" />
-      <input name="pivot" type="vector2" value="0, 0" />
-      <input name="rotate" type="float" value="0" />
-      <input name="scale" type="vector2" value="1, 1" />
-      <input name="texcoord" type="vector2" nodename="geometry_height_PrimvarReader" />
-    </place2d>
-    <texcoord name="geometry_height_PrimvarReader" type="vector2" nodedef="ND_texcoord_vector2" />
-    <output name="displacement_out" type="float" nodename="geometry_height_subtract" />
-  </nodegraph>
+<displacement name="geometry_height_displacement" type="displacementshader" nodedef="ND_displacement_float">
+  <input name="displacement" type="float" nodename="geometry_height_subtract" />
+  <input name="scale" type="float" value="2.5" />
+</displacement>
 ```
 
 +++
 
->[!NOTE]
+Der `displacement`-Eingang (Height-Textur) ist mit einem `geometry_height_subtract`-Knoten verbunden (Definition: `ND_subtract_float`), wodurch die Ausgabe der **Height-Ebene des Grafen** (Verwendung:`heightLevel`) an die Height-Textur subtrahiert wird.
+Wenn eine Ausgabe mit dieser Verwendung nicht im Graf vorhanden ist, wird der Standardwert 0,5 verwendet.
+
++++ Beispiel für Height-Subtraktion
+
+```
+<subtract name="geometry_height_subtract" type="float" nodedef="ND_subtract_float">
+  <input name="in1" type="float" output="r" nodename="geometry_height_ImageTexture" />
+  <input name="in2" type="float" value="0.5" />
+</subtract>
+```
+
++++
+
+>[!INFO]
+> 
+> Solange der Graf eine &#39;Height&#39;-Ausgabe aufweist, ist die `displacementshader`-Verzweigung in der MaterialX-Datei vorhanden.
+> 
+> Die Ausgaben &quot;Height scale&quot; und &quot;Height level&quot; sind jedoch *nicht erforderlich*, damit der Versatz exportiert werden kann.\
+> In diesen Fällen werden die Standardwerte 1,0 bzw. 0,5 verwendet:
 >
->Die `Height scale`-Eigenschaft des Materials, die zur Steuerung der Stärke des Materialeffekts verwendet wird, wird derzeit nicht nach VersatzX exportiert (siehe [Einschränkungen](#limitations) weiter unten).
+> * Der Graf enthält keine Ausgaben mit einer `heightScale`/`heightLevel`-Verwendung.
+> * Der Graf verfügt über Ausgaben mit den erwarteten Verwendungen, aber ihr Wert ist eine *Textur*, die derzeit nicht unterstützt wird.
+
+Im Folgenden finden Sie ein Beispiel für Graphausgaben, die die Versatz-Einstellungen explizit über die `height`-, `heightScale`- und `heightLevel`-Verwendung festlegen:
+
+![materialx-export-Height-outputs.png](export-materialx.resources/materialx-export-height-outputs.png){align="center" width="80%" zoomable="yes"}\
+*Beachten Sie, dass die `heightScale`-Verwendung für die Ausgabe &quot;Height Scale&quot; eingerichtet ist.*
 
 ### Farbmanagement
 
@@ -293,11 +312,3 @@ Zusammenfassung der in exportierten MaterialX-Dateien verwendeten Farbräume:
 |:--|:--|:--|:--|
 | **Veraltet** | `lin_rec709_scene` | `raw` | `srgb_rec709_scene` |
 | **OCIO** | Aus der Konfigurationsdatei | `raw` | Aus der Konfigurationsdatei |
-
-
-### Einschränkungen
-
-**Height-Skalierung**
-
-Wenn ein Graf eine Ausgabe mit der `heightScale`-Verwendung definiert, kann Designer diesen Wert derzeit nicht in die `scale`-Eingabe von &#39;Geometry&#39; `displacementshader` exportieren.\
-Daher sollte dieser Wert vorerst manuell in der Datei oder im MaterialX-Graf-Editor festgelegt werden, der die Datei verwendet.

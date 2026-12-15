@@ -10,7 +10,7 @@ helpx_tags: ""
 title: Exportieren in Substance 3D-Asset-Dateien (SBSAR)
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: c3acf6cdb931126827d2a35dec1135800788ed81
+source-git-commit: 690c13636931baf27895640648dd4a90b10c5d08
 workflow-type: tm+mt
 source-wordcount: '1238'
 ht-degree: 2%
@@ -30,7 +30,7 @@ Beim Veröffentlichen eines Substance-Grafen sollten Sie Folgendes beachten:
 
 * Sie <b> veröffentlichen ein Paket </b> mit dem gesamten Inhalt, nicht einen individuellen [Substance-Graf &#x200B;](../../compositing-graphs/substance-compositing-graphs.md). Mit einem Substance 3D-Element können Sie dann Inhalte aus allen Substance-Grafen innerhalb dieses Pakets generieren.
 * Veröffentlichte Pakete sind <b>vollständig eigenständig</b>: alle erforderlichen Ressourcen in die Datei eingebettet sind. Das bedeutet, dass sie viel einfacher zu teilen sind als SBS Dateien.
-* Die Ausgabe aus Substance 3D-Assets kann <b>vollständig dynamisch</b> sein. [Die Auflösung ist nicht festgelegt. freigelegte Parameter können geändert werden.](../../compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md) Die Bearbeitung des Grafen ist jedoch nicht mehr möglich.
+* Die Ausgabe aus Substance 3D-Assets kann <b>vollständig dynamisch</b> sein. [Die Auflösung ist nicht festgelegt. freigelegte Parameter können geändert werden.](../../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md) Die Bearbeitung des Grafen ist jedoch nicht mehr möglich.
 * Substance 3D-Medienelemente können außerhalb von Designer in allen Adobe Substance 3D-Produkten, Adobe Dimension sowie in jeder anderen Anwendung mit [Substance-Integration](https://experienceleague.adobe.com/de/docs/substance-3d/ecosystem/home) verwendet werden.
 * Das Veröffentlichen unterscheidet sich von [Exportieren](../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md). Vergewissern Sie sich, dass Sie den Unterschied gut verstehen.
 
