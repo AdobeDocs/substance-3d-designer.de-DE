@@ -10,15 +10,24 @@ helpx_tags: ""
 title: Alle Änderungen
 user-guide-description: ""
 user-guide-title: ""
-source-git-commit: 8bbaab9bd3f9f1e38e695dca991e5eba9837041c
+source-git-commit: e66ca92ae60f76c6ac4991a1af1407e73a692a2c
 workflow-type: tm+mt
-source-wordcount: '32988'
+source-wordcount: '33027'
 ht-degree: 0%
 ---
 
 # Alle Änderungen
 
 ## Version 16
+
+### 16.1.2
+
+*(Release 18. Dezember 2026)*
+
+**Fest:**
+
+* [Graf] Graf Typ- und Materialmodell-Attribute werden nicht korrekt gespeichert, wenn sie in den Eigenschaften bearbeitet werden
+* [Graf] Reduzierte Rahmen-Rate beim Schwenken oder Zoomen von Funktionsknoten mit ca. 50 oder mehr Graf
 
 ### 16.1.1
 
